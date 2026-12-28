@@ -15,7 +15,7 @@ from ..base import ControlDef, SetupContext
 
 def _device(control: dict, ctx: SetupContext):
     """Return the Intercom device of this control, or None."""
-    from ...intercom.entities import devices_by_action
+    from .entities import devices_by_action
 
     # The device list is built once per platform setup, not once per control.
     devices = ctx.cached("intercom_devices", lambda: devices_by_action(ctx.hass, ctx.config_entry))
@@ -29,49 +29,49 @@ def _identity(control: dict, ctx: SetupContext):
 
 
 def _binary_sensors(control: dict, ctx: SetupContext) -> list:
-    from ...intercom.entities import device_binary_sensors
+    from .entities import device_binary_sensors
 
     device = _device(control, ctx)
     return device_binary_sensors(device) if device else []
 
 
 def _sensors(control: dict, ctx: SetupContext) -> list:
-    from ...intercom.entities import device_sensors
+    from .entities import device_sensors
 
     device = _device(control, ctx)
     return device_sensors(device) if device else []
 
 
 def _switches(control: dict, ctx: SetupContext) -> list:
-    from ...intercom.entities import device_switches
+    from .entities import device_switches
 
     device = _device(control, ctx)
     return device_switches(device) if device else []
 
 
 def _texts(control: dict, ctx: SetupContext) -> list:
-    from ...intercom.entities import device_texts
+    from .entities import device_texts
 
     device = _device(control, ctx)
     return device_texts(device) if device else []
 
 
 def _selects(control: dict, ctx: SetupContext) -> list:
-    from ...intercom.entities import device_selects
+    from .entities import device_selects
 
     device = _device(control, ctx)
     return device_selects(device) if device else []
 
 
 def _numbers(control: dict, ctx: SetupContext) -> list:
-    from ...intercom.entities import device_numbers
+    from .entities import device_numbers
 
     device = _device(control, ctx)
     return device_numbers(device) if device else []
 
 
 def _buttons(control: dict, ctx: SetupContext) -> list:
-    from ...intercom.entities import device_buttons
+    from .entities import device_buttons
 
     device = _device(control, ctx)
     return device_buttons(ctx.hass, device, ctx.async_add_entities) if device else []

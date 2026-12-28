@@ -753,7 +753,7 @@ async def async_setup_entry(hass, config_entry):
 
     # One-time rename of unique IDs that moved to the "-" separator. Runs
     # before the platforms add their entities so the registry keeps them.
-    from .intercom.device import intercom_devices
+    from .controls.intercom_v2.device import intercom_devices
     from .unique_id_migration import migrate_config_entry, move_audio_zone_volumes, move_ventilation_sensors
 
     migrate_config_entry(hass, config_entry, [d.key for d in intercom_devices(coordinator, config_entry)])

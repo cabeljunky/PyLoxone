@@ -4,9 +4,9 @@ from typing import Any
 from homeassistant.components.light import ColorMode, LightEntity
 from homeassistant.const import STATE_UNKNOWN
 
-from ..const import SENDDOMAIN
-from ..controls.base import ControlEntity
-from ..helpers import get_or_create_device, light_circuit_device
+from ...const import SENDDOMAIN
+from ..base import ControlEntity
+from ...helpers import get_or_create_device, light_circuit_device
 
 
 class LoxoneLightSwitch(ControlEntity, LightEntity):

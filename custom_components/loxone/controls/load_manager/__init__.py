@@ -12,13 +12,13 @@ from ..base import ControlDef, SetupContext
 
 
 def _sensors(control: dict, ctx: SetupContext) -> list:
-    from ...load_manager import sensors_for
+    from .entities import sensors_for
 
     return sensors_for(control)
 
 
 def _binary_sensors(control: dict, ctx: SetupContext) -> list:
-    from ...load_manager import binary_sensors_for
+    from .entities import binary_sensors_for
 
     return binary_sensors_for(control)
 

@@ -19,13 +19,13 @@ from ..base import ControlDef, SetupContext
 
 def _contacts(ctx: SetupContext) -> list:
     """All monitored contacts, computed once per platform setup."""
-    from ...window_monitor import window_contacts
+    from .entities import window_contacts
 
     return ctx.cached("window_contacts", lambda: window_contacts(ctx.loxconfig))
 
 
 def _contact_sensors(control: dict, ctx: SetupContext) -> list:
-    from ...window_monitor import LoxoneWindowContactSensor, LoxoneWindowMonitorSensor, contacts_fed_by, monitor_for
+    from .entities import LoxoneWindowContactSensor, LoxoneWindowMonitorSensor, contacts_fed_by, monitor_for
 
     # The monitor first: its device is the parent of the windows' devices.
     entities = []
@@ -37,7 +37,7 @@ def _contact_sensors(control: dict, ctx: SetupContext) -> list:
 
 
 def _position_and_count_sensors(control: dict, ctx: SetupContext) -> list:
-    from ...window_monitor import (
+    from .entities import (
         LoxoneWindowPositionSensor,
         contacts_fed_by,
         monitor_for,

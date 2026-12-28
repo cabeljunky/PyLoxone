@@ -60,7 +60,7 @@ import voluptuous as vol
 from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 
-from .const import SENDDOMAIN
+from ...const import SENDDOMAIN
 
 # The web interface sends id 9 for every new mood and the Miniserver hands out
 # the first free id itself (it answered 3 twice). We send the first free id from

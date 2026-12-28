@@ -10,7 +10,6 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 
 from .const import CONF_VERIFY_SSL, DEFAULT_VERIFY_SSL
-from .intercom.device import intercom_state_uuids
 from .miniserver import MiniServer
 from .router import MessageRouter
 from pyloxone_api.connection import LoxoneConnection, LoxoneException
@@ -261,6 +260,8 @@ class LoxoneCoordinator(DataUpdateCoordinator):
         )
         self._control_uuids = _collect_control_uuids(self.api.structure_file)
         self.router = MessageRouter(self.hass, self.api.structure_file)
+        from .controls.intercom_v2.device import intercom_state_uuids  # lazy: the controls package imports this one
+
         self._intercom_state_uuids = intercom_state_uuids(self.api.structure_file)
         self.intercom_state_values.clear()
 
@@ -289,6 +290,8 @@ class LoxoneCoordinator(DataUpdateCoordinator):
         self.miniserver.configuration_url = self._configuration_url
         # #466: the state uuids may have changed with the new structure
         # file (e.g. after a firmware update); keep forwarding the right ones.
+        from .controls.intercom_v2.device import intercom_state_uuids
+
         self._intercom_state_uuids = intercom_state_uuids(structure_file)
         return True
 

@@ -11,7 +11,7 @@ from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
 from homeassistant.const import Platform
 from .controls import SetupContext, build_control_entities
-from .light_actions import ACTIONS as LIGHT_ACTIONS, async_handle_action
+from .controls.light_controller_v2.actions import ACTIONS as LIGHT_ACTIONS, async_handle_action
 from .miniserver import get_miniserver_from_hass
 
 _LOGGER = logging.getLogger(__name__)

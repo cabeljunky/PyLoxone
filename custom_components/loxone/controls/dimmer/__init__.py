@@ -123,7 +123,7 @@ def _numbers(control: dict, ctx: SetupContext) -> list:
 
 
 def _dimmer(control: dict, ctx: SetupContext) -> list:
-    from ...lights.dimmer import EIBDimmer, LoxoneDimmer
+    from .light import EIBDimmer, LoxoneDimmer
 
     cls = EIBDimmer if control["type"] == "EIBDimmer" else LoxoneDimmer
     return [cls({**control, "async_add_devices": ctx.async_add_entities})]

@@ -5,8 +5,8 @@ from __future__ import annotations
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.entity import DeviceInfo
 
-from ..const import DOMAIN
-from ..helpers import get_cat_name_from_cat_uuid, get_room_name_from_room_uuid
+from ...const import DOMAIN
+from ...helpers import get_cat_name_from_cat_uuid, get_room_name_from_room_uuid
 
 # States the Intercom entities read. ``version`` and ``jLocked`` are not in
 # the structure file documentation; they were observed on a real device.

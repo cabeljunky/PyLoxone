@@ -17,7 +17,7 @@ from typing import Any
 from homeassistant.components.light import ColorMode, LightEntity
 from homeassistant.const import Platform
 
-from ...lights.lightcontroller import (OFF_MOOD_IDS, circuit_state_kinds,
+from ..light_controller_v2.light import (OFF_MOOD_IDS, circuit_state_kinds,
                                       manual_mode_is_on, master_dimmer)
 from ..base import ControlDef, ControlEntity, SetupContext
 

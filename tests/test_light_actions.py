@@ -14,7 +14,7 @@ import yaml
 from homeassistant.exceptions import ServiceValidationError
 from test_light_commands import _controller
 
-from custom_components.loxone.light_actions import ACTIONS, async_handle_action
+from custom_components.loxone.controls.light_controller_v2.actions import ACTIONS, async_handle_action
 
 COMPONENT = Path(__file__).parent.parent / "custom_components" / "loxone"
 UUID = "lc-uuid"

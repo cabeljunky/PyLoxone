@@ -37,10 +37,10 @@ _LOGGER = logging.getLogger(__name__)
 
 def _light_controller(control: dict, ctx: SetupContext) -> list:
     from ...light import ColorPickerTypes, DimmerTypes, LoxoneLights
-    from ...lights.colorpickers import LumiTech, RGBColorPicker, TunableWhiteLight
-    from ...lights.dimmer import EIBDimmer, LoxoneDimmer
-    from ...lights.lightcontroller import LoxoneLightControllerV2
-    from ...lights.switch import LoxoneLightSwitch
+    from ..color_picker_v2.light import LumiTech, RGBColorPicker, TunableWhiteLight
+    from ..dimmer.light import EIBDimmer, LoxoneDimmer
+    from .light import LoxoneLightControllerV2
+    from .light_switch import LoxoneLightSwitch
 
     generate_subcontrols = ctx.config_entry.options.get(
         "generate_lightcontroller_subcontrols", False
@@ -153,8 +153,8 @@ MASTER_NAMES = {"masterValue": "Master brightness", "masterColor": "Master color
 def _master_lights(controller: dict, masters: dict[str, str], parent_names: dict, ctx: SetupContext) -> list:
     """The master brightness and colour as lights on the controller's device."""
     from ...light import ColorPickerTypes
-    from ...lights.colorpickers import LumiTech, RGBColorPicker, TunableWhiteLight
-    from ...lights.dimmer import LoxoneDimmer
+    from ..color_picker_v2.light import LumiTech, RGBColorPicker, TunableWhiteLight
+    from ..dimmer.light import LoxoneDimmer
 
     entities = []
     device = get_or_create_device(controller["uuidAction"], controller.get("name", ""), "LightControllerV2",

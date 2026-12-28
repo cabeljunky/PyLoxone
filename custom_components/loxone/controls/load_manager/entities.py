@@ -48,7 +48,7 @@ from homeassistant.components.sensor import (SensorDeviceClass, SensorEntity,
                                              SensorStateClass)
 from homeassistant.const import EntityCategory, UnitOfPower
 
-from .controls.base import ControlEntity
+from ..base import ControlEntity
 
 _LOGGER = logging.getLogger(__name__)
 

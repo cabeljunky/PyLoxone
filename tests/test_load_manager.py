@@ -21,7 +21,7 @@ from homeassistant.const import Platform
 
 from custom_components.loxone.controls import SetupContext, build_control_entities
 from tests.device_info import field
-from custom_components.loxone.load_manager import (
+from custom_components.loxone.controls.load_manager.entities import (
     LoxoneLoadManagerBinarySensor,
     LoxoneLoadManagerLockedCountSensor,
     LoxoneLoadManagerPowerSensor,

@@ -150,7 +150,7 @@ CONFIGURABLE_MODES = range(1, 6)  # 99 (manual) cannot be renamed; its limit is 
 
 def configured_modes(value: Any) -> dict[int, dict]:
     """The configurable modes (1-5) of a ``modes`` list, by id."""
-    from ...wallbox2 import parse_modes
+    from .entities import parse_modes
 
     modes = parse_modes(value) if not isinstance(value, list) else value
     result = {}
@@ -348,28 +348,28 @@ def _write_device(control: dict, ctx: SetupContext) -> None:
 
 def _switch(control: dict, ctx: SetupContext) -> list:
     _write_device(control, ctx)
-    from ...wallbox2 import switches_for
+    from .entities import switches_for
 
     return switches_for(control)
 
 
 def _select(control: dict, ctx: SetupContext) -> list:
     _write_device(control, ctx)
-    from ...wallbox2 import selects_for
+    from .entities import selects_for
 
     return selects_for(control) + build_spec_entities(control, SELECTS, SpecSelect)
 
 
 def _number(control: dict, ctx: SetupContext) -> list:
     _write_device(control, ctx)
-    from ...wallbox2 import numbers_for
+    from .entities import numbers_for
 
     return numbers_for(control) + _mode_numbers(control)
 
 
 def _binary_sensor(control: dict, ctx: SetupContext) -> list:
     _write_device(control, ctx)
-    from ...wallbox2 import binary_sensors_for
+    from .entities import binary_sensors_for
 
     return binary_sensors_for(control) + build_spec_entities(control, BINARY_SENSORS, SpecBinarySensor)
 

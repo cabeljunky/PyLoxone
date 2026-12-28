@@ -11,7 +11,7 @@ from types import SimpleNamespace
 
 from homeassistant.components.light import ColorMode
 
-from custom_components.loxone.lights.colorpickers import (
+from custom_components.loxone.controls.color_picker_v2.light import (
     RGBColorPicker,
     TunableWhiteLight,
 )

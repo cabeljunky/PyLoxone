@@ -12,7 +12,7 @@ from __future__ import annotations
 import asyncio
 from types import SimpleNamespace
 
-from custom_components.loxone.lights.lightcontroller import LoxoneLightControllerV2
+from custom_components.loxone.controls.light_controller_v2.light import LoxoneLightControllerV2
 from homeassistant.components.light import ATTR_BRIGHTNESS, ColorMode
 from homeassistant.const import STATE_UNKNOWN
 

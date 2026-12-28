@@ -31,7 +31,7 @@ from homeassistant.helpers import area_registry as ar
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-from custom_components.loxone.window_monitor import (
+from custom_components.loxone.controls.window_monitor.entities import (
     LoxoneWindowContactSensor,
     LoxoneWindowPositionSensor,
     parse_window_states,
@@ -203,7 +203,7 @@ async def test_offline_and_missing_values_are_unavailable(
 
     # Fewer values than windows: the contacts without one are unavailable,
     # and the mismatch is logged once.
-    caplog.set_level(logging.DEBUG, logger="custom_components.loxone.window_monitor")
+    caplog.set_level(logging.DEBUG, logger="custom_components.loxone.controls.window_monitor.entities")
     mock_connection.feed(CENTRAL_STATES, "1,1")
     await hass.async_block_till_done()
     mock_connection.feed(CENTRAL_STATES, "1,4")

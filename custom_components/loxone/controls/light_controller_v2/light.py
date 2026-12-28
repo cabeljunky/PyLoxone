@@ -8,10 +8,10 @@ from homeassistant.components.light import (ATTR_BRIGHTNESS, ATTR_EFFECT,
                                             LightEntityFeature)
 from homeassistant.const import STATE_UNKNOWN
 
-from .. import LoxoneEntity
-from ..const import SENDDOMAIN
-from ..light_actions import LightControllerActionsMixin
-from ..helpers import (get_or_create_device, hass_to_lox, lox2hass_mapped,
+from ... import LoxoneEntity
+from ...const import SENDDOMAIN
+from .actions import LightControllerActionsMixin
+from ...helpers import (get_or_create_device, hass_to_lox, lox2hass_mapped,
                        lox_to_hass, parse_lox_json)
 
 _LOGGER = logging.getLogger(__name__)

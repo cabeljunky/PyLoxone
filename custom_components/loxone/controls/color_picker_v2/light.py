@@ -8,9 +8,9 @@ from homeassistant.components.light import (ATTR_BRIGHTNESS,
                                             LightEntity)
 from homeassistant.const import STATE_UNKNOWN
 
-from ..const import SENDDOMAIN
-from ..controls.base import ControlEntity
-from ..helpers import (get_or_create_device, light_circuit_device, hass_to_lox, lox_to_hass,
+from ...const import SENDDOMAIN
+from ..base import ControlEntity
+from ...helpers import (get_or_create_device, light_circuit_device, hass_to_lox, lox_to_hass,
                        parse_lox_color)
 
 _LOGGER = logging.getLogger(__name__)

@@ -3,13 +3,12 @@
 from __future__ import annotations
 
 import logging
-from types import SimpleNamespace
 
 import pytest
 
 from custom_components.loxone.helpers import parse_lox_color, parse_lox_json
-from custom_components.loxone.lights.colorpickers import _parse_color
-from custom_components.loxone.lights.lightcontroller import \
+from custom_components.loxone.controls.color_picker_v2.light import _parse_color
+from custom_components.loxone.controls.light_controller_v2.light import \
     LoxoneLightControllerV2
 
 INJECTION = "__import__('os').system('echo pwned')"

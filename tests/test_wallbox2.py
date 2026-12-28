@@ -18,11 +18,7 @@ from custom_components.loxone.const import SENDDOMAIN
 from homeassistant.const import Platform
 
 from custom_components.loxone.controls import SetupContext, build_control_entities
-from custom_components.loxone.wallbox2 import (
-    LoxoneWallbox2BinarySensor,
-    LoxoneWallbox2Number,
-    LoxoneWallbox2Select,
-    LoxoneWallbox2Switch,
+from custom_components.loxone.controls.wallbox2.entities import (
     build_mode_options,
 )
 
