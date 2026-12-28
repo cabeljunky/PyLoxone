@@ -65,3 +65,31 @@ async def test_diagnostics_redact_the_personal_parts():
     assert result["entry"]["data"]["port"] == 443
     # The structure file of the Miniserver itself is not changed.
     assert STRUCTURE["msInfo"]["serialNr"] == "504F94A00001"
+
+
+async def test_running_audio_diagnostics_are_added(monkeypatch):
+    """Only while the opt-in collector runs; a missing package version is None."""
+    import importlib.metadata
+
+    async def export():
+        return {"events": [1]}
+
+    real_version = importlib.metadata.version
+
+    def version(package):
+        if package == "PyLoxone-Audio":
+            raise importlib.metadata.PackageNotFoundError(package)
+        return real_version(package) if package != "pyloxone-api" else "1.0"
+
+    monkeypatch.setattr(importlib.metadata, "version", version)
+    collector = SimpleNamespace(closed=False, async_export=export)
+    coordinator = SimpleNamespace(miniserver=SimpleNamespace(lox_config=SimpleNamespace(json=STRUCTURE)),
+                                  audio_diagnostics=collector)
+    entry = SimpleNamespace(entry_id="a", data={}, options={})
+    result = await async_get_config_entry_diagnostics(fake_hass({"a": coordinator}), entry)
+    assert result["audio"]["evidence"] == {"events": [1]}
+    assert result["audio"]["environment"]["pyloxone_api"] == "1.0"
+    assert result["audio"]["environment"]["pyloxone_audio"] is None
+
+    collector.closed = True
+    assert "audio" not in await async_get_config_entry_diagnostics(fake_hass({"a": coordinator}), entry)
