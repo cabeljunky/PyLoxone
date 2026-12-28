@@ -10,6 +10,8 @@ without a retry.
 
 from __future__ import annotations
 
+import logging
+
 import asyncio
 import datetime as dt
 from dataclasses import replace
@@ -376,13 +378,19 @@ async def test_shuffle_and_repeat(zone):
 # --- sources, browse and search ---------------------------------------------------
 
 
-async def test_startup_discovery(zone):
+async def test_startup_discovery(zone, caplog):
     await zone._async_refresh_audio_sources_safely()
     assert zone.source_list == ["Spotify"] and zone._audio_sources_ready
     zone._radio_catalogue.error = AudioCommandError("x")
     zone.commands.error = AudioCommandError("x")
+    caplog.set_level(logging.DEBUG, logger="custom_components.loxone")
     await zone._async_refresh_audio_sources()
     assert not zone._audio_sources_ready and zone.source_list == ["Spotify"]
+    # Optional and read again with the next browse: debug, with the zone and the reason.
+    optional = [r for r in caplog.records if "unavailable" in r.getMessage()]
+    assert {"favourites" in r.getMessage() for r in optional} == {True, False}
+    assert all(r.levelno == logging.DEBUG for r in optional)
+    assert all("media_player.kitchen" in r.getMessage() for r in optional)
     zone._audio_removed = True
     await zone._async_refresh_audio_sources_safely()  # unavailable: logged, not raised
 

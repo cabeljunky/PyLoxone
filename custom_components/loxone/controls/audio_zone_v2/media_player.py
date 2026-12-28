@@ -405,8 +405,9 @@ class LoxoneAudioZoneV2(_MiniserverAudioZone):
                 self._source_favourites = audio_sources.parse_room_favourites(
                     await self._audio_commands.async_room_favourites(self._audio_player_id), self._audio_player_id
                 )
-            except (AudioCommandError, ValueError, TimeoutError):  # fmt: skip
-                _LOGGER.warning("Optional configured Audio Server favourites unavailable; keeping other controls")
+            except (AudioCommandError, ValueError, TimeoutError) as err:  # fmt: skip
+                # Optional: the other controls work without them.
+                _LOGGER.debug("%s: Audioserver favourites unavailable (%s); keeping other controls", self.entity_id, err)
             if self._radio_catalogue is not None:
                 await self._async_refresh_native_sources()
 
@@ -417,8 +418,10 @@ class LoxoneAudioZoneV2(_MiniserverAudioZone):
             await self._radio_catalogue.async_refresh_sources()
             self._attr_source_list = list(self._radio_catalogue.previous_source_labels) or None
             self._audio_sources_ready = self._radio_catalogue.source_inventory_complete
-        except (AudioCommandError, ValueError, TimeoutError):
-            _LOGGER.warning("Optional native source history unavailable; keeping browse and other controls")
+        except (AudioCommandError, ValueError, TimeoutError) as err:
+            # Optional, and read again with the next browse: no warning at every start.
+            _LOGGER.debug("%s: native source history unavailable (%s); keeping browse and other controls",
+                          self.entity_id, err)
         finally:
             # Presence can be known even when optional content history fails.
             self._attr_source_list = list(self._radio_catalogue.previous_source_labels) or None
