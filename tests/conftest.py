@@ -183,6 +183,9 @@ def mock_connection(hass, loxapp3, enable_custom_integrations, offline_firmware_
         patch.object(LoxoneConnection, "run", new=_fake_run),
         patch.object(LoxoneConnection, "close", new=_fake_close),
         patch.object(LoxoneConnection, "send_websocket_command", new=_fake_send),
+        # The integration calls ``send_secured_websocket_command``; the
+        # double-underscore name is the library's deprecated alias.
+        patch.object(LoxoneConnection, "send_secured_websocket_command", new=_fake_send_secured),
         patch.object(LoxoneConnection, "send_secured__websocket_command", new=_fake_send_secured),
     ):
         yield namespace

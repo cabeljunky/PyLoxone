@@ -622,6 +622,7 @@ async def create_group_for_loxone_entities(hass, entities, name, object_id):
             mode=None,
             object_id=object_id,
             order=None,
+            context=None,
         )
     except HomeAssistantError as err:
         await group.Group.async_create_group(
@@ -633,6 +634,7 @@ async def create_group_for_loxone_entities(hass, entities, name, object_id):
             mode=None,
             object_id=object_id,
             order=None,
+            context=None,
         )
         _LOGGER.error("Can't create group '%s' with error: %s", name, err)
     except Exception as e:
@@ -1093,7 +1095,7 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
                         hass, lights, "Loxone LightControllers", "loxone_lights"
                     )
                     await create_group_for_loxone_entities(
-                        hass, lights, "Loxone Dimmer", "loxone_dimmers"
+                        hass, dimmers, "Loxone Dimmer", "loxone_dimmers"
                     )
                     await create_group_for_loxone_entities(
                         hass, climates, "Loxone Room Controllers", "loxone_climates"
