@@ -35,7 +35,7 @@ INTEGRATION_MODULES = {
     "system_health": ("async_register",),
 }
 # The only files in the integration's root: what Home Assistant looks for there.
-ROOT_DATA = {"manifest.json", "services.yaml", "icons.json"}
+ROOT_DATA = {"manifest.json", "services.yaml", "icons.json", "quality_scale.yaml"}
 ROOT_DIRS = {"controls", "core", "miniserver", "platforms", "translations"}
 
 
@@ -247,3 +247,35 @@ def test_every_raised_error_is_translated():
         elif sorted(re.findall(r"\{(\w+)\}", messages[key]["message"])) != placeholders:
             problems.append(f"{where}: placeholders of {key} differ from en.json")
     assert problems == []
+
+
+QUALITY_SCALE_RULES = {
+    "bronze": {"action-setup", "appropriate-polling", "brands", "common-modules", "config-flow",
+               "config-flow-test-coverage", "dependency-transparency", "docs-actions",
+               "docs-high-level-description", "docs-installation-instructions", "docs-removal-instructions",
+               "entity-event-setup", "entity-unique-id", "has-entity-name", "runtime-data",
+               "test-before-configure", "test-before-setup", "unique-config-entry"},
+    "silver": {"action-exceptions", "config-entry-unloading", "docs-configuration-parameters",
+               "docs-installation-parameters", "entity-unavailable", "integration-owner",
+               "log-when-unavailable", "parallel-updates", "reauthentication-flow", "test-coverage"},
+    "gold": {"devices", "diagnostics", "discovery", "discovery-update-info", "docs-data-update",
+             "docs-examples", "docs-known-limitations", "docs-supported-devices", "docs-supported-functions",
+             "docs-troubleshooting", "docs-use-cases", "dynamic-devices", "entity-category",
+             "entity-device-class", "entity-disabled-by-default", "entity-translations",
+             "exception-translations", "icon-translations", "reconfiguration-flow", "repair-issues",
+             "stale-devices"},
+    "platinum": {"async-dependency", "inject-websession", "strict-typing"},
+}
+
+
+def test_quality_scale_lists_every_rule():
+    """quality_scale.yaml names every rule once, with done, todo or exempt (exempt with a reason)."""
+    import yaml
+
+    rules = yaml.safe_load((INTEGRATION / "quality_scale.yaml").read_text())["rules"]
+    assert set(rules) == set().union(*QUALITY_SCALE_RULES.values())
+    for name, value in rules.items():
+        status = value if isinstance(value, str) else value["status"]
+        assert status in {"done", "todo", "exempt"}, name
+        if status == "exempt":
+            assert value.get("comment"), name
