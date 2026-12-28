@@ -1391,7 +1391,20 @@
           "audioserver": "Audioserver: für die Audiozonen nutzen (PyLoxone-Audio; aus der Strukturdatei)"
         },
         "data_description": {
-          "host": "Lokale IP-Adresse oder Hostname des Miniservers, `https://…` für TLS oder `connect.loxonecloud.com/` gefolgt von der Seriennummer für Loxone Remote Connect."
+          "username": "Ein Benutzer des Miniservers. Am besten einer mit nur den Rechten, die Home Assistant braucht.",
+          "port": "Meist 80 im lokalen Netz, 443 für TLS.",
+          "host": "Lokale IP-Adresse oder Hostname des Miniservers, `https://…` für TLS oder `connect.loxonecloud.com/` gefolgt von der Seriennummer für Loxone Remote Connect.",
+          "password": "Nur für die erste Anmeldung; danach verwendet die Integration ein Token.",
+          "verify_ssl": "Nur aus bei einem Miniserver mit einem Zertifikat, das Home Assistant nicht prüfen kann.",
+          "generate_scenes": "Erstellt eine Home-Assistant-Szene für jede Stimmung einer Lichtsteuerung.",
+          "generate_lightcontroller_subcontrols": "Die Lichtkreise einer Lichtsteuerung sind Entitäten; ein: von Anfang an aktiviert.",
+          "generate_schedule_calendars": "Fügt jedem Zeitplan und Wecker einen Kalender hinzu.",
+          "generate_scenes_delay": "Sekunden, die nach dem Start gewartet wird, bevor die Szenen erstellt werden.",
+          "irc_setpoint_mode": "Was eine neue Temperatur bewirkt, während ein Raumregler im Automatikbetrieb läuft.",
+          "irc_override_hours": "Wie lange eine manuelle Übersteuerung dauert.",
+          "audioserver_host": "Nur wenn die Adresse aus der Strukturdatei für Home Assistant nicht erreichbar ist: ein Hostname oder eine IP-Adresse, ohne Port.",
+          "audioserver_playback": "Aus: die Audiozonen zeigen nur, was spielt; Wiedergabe und Pause gehen an den Miniserver.",
+          "audioserver": "Aus: kein Audioserver wird kontaktiert; die Audiozonen arbeiten nur über den Miniserver."
         }
       },
       "user_otp": {
@@ -1399,6 +1412,9 @@
         "description": "Bitte den aktuellen 6-stelligen Code aus der Authenticator-App eingeben. Der Code wird einmal für die Anmeldung genutzt und nicht gespeichert.",
         "data": {
           "otp": "Zwei-Schritt-Code"
+        },
+        "data_description": {
+          "otp": "Der sechsstellige Code Ihrer Authenticator-App."
         }
       },
       "reauth_confirm": {
@@ -1407,6 +1423,10 @@
         "data": {
           "username": "Benutzer",
           "password": "Passwort"
+        },
+        "data_description": {
+          "username": "Ein Benutzer des Miniservers. Am besten einer mit nur den Rechten, die Home Assistant braucht.",
+          "password": "Nur für die erste Anmeldung; danach verwendet die Integration ein Token."
         }
       },
       "reauth_otp": {
@@ -1414,6 +1434,9 @@
         "description": "Bitte den aktuellen 6-stelligen Code aus der Authenticator-App eingeben. Der Code wird einmal für die Anmeldung genutzt und nicht gespeichert.",
         "data": {
           "otp": "Zwei-Schritt-Code"
+        },
+        "data_description": {
+          "otp": "Der sechsstellige Code Ihrer Authenticator-App."
         }
       },
       "reconfigure": {
@@ -1427,7 +1450,11 @@
           "password": "Password"
         },
         "data_description": {
-          "host": "Lokale IP-Adresse oder Hostname des Miniservers, `https://…` für TLS oder `connect.loxonecloud.com/` gefolgt von der Seriennummer für Loxone Remote Connect."
+          "host": "Lokale IP-Adresse oder Hostname des Miniservers, `https://…` für TLS oder `connect.loxonecloud.com/` gefolgt von der Seriennummer für Loxone Remote Connect.",
+          "port": "Meist 80 im lokalen Netz, 443 für TLS.",
+          "verify_ssl": "Nur aus bei einem Miniserver mit einem Zertifikat, das Home Assistant nicht prüfen kann.",
+          "username": "Ein Benutzer des Miniservers. Am besten einer mit nur den Rechten, die Home Assistant braucht.",
+          "password": "Nur für die erste Anmeldung; danach verwendet die Integration ein Token."
         }
       },
       "reconfigure_otp": {
@@ -1435,6 +1462,9 @@
         "description": "Bitte den aktuellen 6-stelligen Code aus der Authenticator-App eingeben. Der Code wird einmal für die Anmeldung genutzt und nicht gespeichert.",
         "data": {
           "otp": "Zwei-Schritt-Code"
+        },
+        "data_description": {
+          "otp": "Der sechsstellige Code Ihrer Authenticator-App."
         }
       }
     },
@@ -1479,8 +1509,20 @@
         "description": "PyLoxone Einstellungen editieren:",
         "title": "PyLoxone Einstellungen",
         "data_description": {
+          "username": "Ein Benutzer des Miniservers. Am besten einer mit nur den Rechten, die Home Assistant braucht.",
+          "port": "Meist 80 im lokalen Netz, 443 für TLS.",
           "host": "Lokale IP-Adresse oder Hostname des Miniservers, `https://…` für TLS oder `connect.loxonecloud.com/` gefolgt von der Seriennummer für Loxone Remote Connect.",
-          "sensor_device_class_keywords": "Eine Regel pro Zeile oder durch Komma getrennt: Schlüsselwort=Geräteklasse, z. B. `feuchte=humidity` oder `druck=pressure`. Ein Sensor, dessen Name oder Kategorie das Schlüsselwort enthält, bekommt diese Geräteklasse, wenn seine Einheit passt."
+          "verify_ssl": "Nur aus bei einem Miniserver mit einem Zertifikat, das Home Assistant nicht prüfen kann.",
+          "generate_scenes": "Erstellt eine Home-Assistant-Szene für jede Stimmung einer Lichtsteuerung.",
+          "generate_lightcontroller_subcontrols": "Die Lichtkreise einer Lichtsteuerung sind Entitäten; ein: von Anfang an aktiviert.",
+          "generate_schedule_calendars": "Fügt jedem Zeitplan und Wecker einen Kalender hinzu.",
+          "generate_scenes_delay": "Sekunden, die nach dem Start gewartet wird, bevor die Szenen erstellt werden.",
+          "irc_setpoint_mode": "Was eine neue Temperatur bewirkt, während ein Raumregler im Automatikbetrieb läuft.",
+          "irc_override_hours": "Wie lange eine manuelle Übersteuerung dauert.",
+          "sensor_device_class_keywords": "Eine Regel pro Zeile oder durch Komma getrennt: Schlüsselwort=Geräteklasse, z. B. `feuchte=humidity` oder `druck=pressure`. Ein Sensor, dessen Name oder Kategorie das Schlüsselwort enthält, bekommt diese Geräteklasse, wenn seine Einheit passt.",
+          "audioserver_host": "Nur wenn die Adresse aus der Strukturdatei für Home Assistant nicht erreichbar ist: ein Hostname oder eine IP-Adresse, ohne Port.",
+          "audioserver_playback": "Aus: die Audiozonen zeigen nur, was spielt; Wiedergabe und Pause gehen an den Miniserver.",
+          "audioserver": "Aus: kein Audioserver wird kontaktiert; die Audiozonen arbeiten nur über den Miniserver."
         }
       }
     },
@@ -2373,22 +2415,22 @@
       "message": "Der ausgewählte Loxone-Konfigurationseintrag ist nicht geladen"
     },
     "no_loaded_loxone_miniserver_has_control": {
-      "message": "Kein geladener Loxone Miniserver hat einen Baustein mit der UUID '{uuid}'"
+      "message": "Kein geladener Loxone Miniserver hat einen Baustein mit der UUID {uuid}"
     },
     "token_refresh_failed_for": {
-      "message": "Erneuern des Tokens für '{title}' fehlgeschlagen: {err}"
+      "message": "Erneuern des Tokens für {title} fehlgeschlagen: {err}"
     },
     "unknown_entity": {
-      "message": "Unbekannte Entität '{entity_id}'"
+      "message": "Unbekannte Entität {entity_id}"
     },
     "loxone_entry_not_loaded": {
-      "message": "Der Loxone-Eintrag von '{entity_id}' ist nicht geladen"
+      "message": "Der Loxone-Eintrag von {entity_id} ist nicht geladen"
     },
     "could_not_get_activity_log": {
-      "message": "Das Aktivitätsprotokoll von '{uuid}' konnte nicht gelesen werden: {err}"
+      "message": "Das Aktivitätsprotokoll von {uuid} konnte nicht gelesen werden: {err}"
     },
     "could_not_get_note": {
-      "message": "Die Notiz von '{uuid}' konnte nicht gelesen werden: {err}"
+      "message": "Die Notiz von {uuid} konnte nicht gelesen werden: {err}"
     },
     "unknown_option": {
       "message": "Unbekannte Option {option}"
@@ -2583,16 +2625,16 @@
       "message": "{name}: {err}"
     },
     "unknown_operating_mode_2": {
-      "message": "Unbekannte Betriebsart '{value}'"
+      "message": "Unbekannte Betriebsart {value}"
     },
     "entry_uuid_required": {
       "message": "entry_uuid ist erforderlich"
     },
     "loxone_entry_not_loaded_2": {
-      "message": "Der Loxone-Eintrag '{entry_id}' ist nicht geladen"
+      "message": "Der Loxone-Eintrag {entry_id} ist nicht geladen"
     },
     "unknown_calendar_mode": {
-      "message": "Unbekannter Kalendermodus '{value}'"
+      "message": "Unbekannter Kalendermodus {value}"
     },
     "invalid_attributes": {
       "message": "Ungültige Attribute: {err}"

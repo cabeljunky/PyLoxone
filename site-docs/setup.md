@@ -14,6 +14,36 @@ recorder:
       - loxone_event
 ```
 
+## Setup parameters
+
+Asked when you add the integration (**Settings → Devices & Services → Add Integration → PyLoxone**):
+
+| Field | Meaning |
+| --- | --- |
+| **Miniserver Ip** | Local IP address or host name of the Miniserver; `https://…` for TLS; `connect.loxonecloud.com/<serial>` for Loxone Remote Connect. A Miniserver found on the network is filled in for you. |
+| **Port** | 8080 by default; usually 80 for a Miniserver on the local network, 443 for TLS. |
+| **User** and **Password** | A Miniserver user. The password is only used for the first login; afterwards the integration keeps a token, see [Token storage](#token-storage). A user with only the rights Home Assistant needs is best. |
+| **Verify the Miniserver TLS certificate** | On by default. Off only for a Miniserver with a certificate Home Assistant cannot check. |
+| **Two-step code** | Only asked when the user has two-step verification, see [Two-step verification](#two-step-verification-totp). |
+
+The other fields of the form are the options below; they can be changed later.
+
+## Options
+
+**Settings → Devices & Services → PyLoxone → Configure.** A change reloads the integration.
+
+| Option | Default | Meaning |
+| --- | --- | --- |
+| **Generate scenes** | on | Makes a Home Assistant scene of every mood of a lighting controller. |
+| **Delay for the scene generation** | 3 s | Waits this long after the start before the scenes are made. |
+| **Enable LightControllerV2 subcontrols by default** | off | The light circuits of a lighting controller are made as entities, disabled unless this is on, see [LightControllerV2 Sub-Controls](#lightcontrollerv2-sub-controls). |
+| **Show schedules and alarm clocks as calendars** | off | See [Schedules and alarm clocks as calendars](#schedules-and-alarm-clocks-as-calendars). |
+| **Room controller: set temperature as** / **manual override length** | comfort adjustment / 4 h | See [Room controller: set temperature](#room-controller-set-temperature). |
+| **Sensors: extra device class keywords** | empty | See [Own keywords](sensors.md#own-keywords). |
+| **Audioserver** options | on / on / empty | See [Audioserver](#audioserver-pyloxone-audio). |
+
+Address, port, user and password are changed with **Reconfigure** (see below) and not in the options.
+
 ## Config for the gen2 miniserver
 If you have the gen2 miniserver you should connect via local access. It is more reliable and faster than a cloud connection.
 
@@ -171,3 +201,11 @@ If Home Assistant needs a new code later, it shows **Re-authenticate Loxone**: e
 After that first login the integration reconnects and renews the token without a code. The token lasts about 90 days and is renewed while Home Assistant runs. You only enter a code again if the token is lost or the Miniserver revokes it (for example if you delete the token in Loxone Config).
 
 If the form says the code is wrong, check that the clocks of the Miniserver and the phone are right. After several wrong codes the Miniserver blocks the user for a while.
+
+## Removing the integration
+
+1. **Settings → Devices & Services → PyLoxone**, open the menu (⋮) of the Miniserver and choose **Delete**.
+2. Home Assistant removes its devices and entities. While the connection is open, the integration also invalidates its token on the Miniserver; otherwise the token expires on its own.
+3. Installed with HACS: in HACS, open PyLoxone and choose **Remove**; manually: delete the folder `custom_components/loxone`. Restart Home Assistant.
+
+The Miniserver user is not changed; delete it in Loxone Config if you made it only for Home Assistant. A single device can be deleted on its device page once its control is no longer in the Loxone configuration.

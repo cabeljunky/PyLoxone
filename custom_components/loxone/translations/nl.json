@@ -1391,7 +1391,20 @@
           "audioserver": "Audioserver: gebruiken voor de audiozones (PyLoxone-Audio; uit het structuurbestand)"
         },
         "data_description": {
-          "host": "Lokaal IP-adres of hostnaam van de Miniserver, `https://…` voor TLS, of `connect.loxonecloud.com/` gevolgd door het serienummer voor Loxone Remote Connect."
+          "username": "Een gebruiker van de Miniserver. Het liefst een met alleen de rechten die Home Assistant nodig heeft.",
+          "port": "Meestal 80 op het lokale netwerk, 443 voor TLS.",
+          "host": "Lokaal IP-adres of hostnaam van de Miniserver, `https://…` voor TLS, of `connect.loxonecloud.com/` gevolgd door het serienummer voor Loxone Remote Connect.",
+          "password": "Alleen voor de eerste aanmelding; daarna gebruikt de integratie een token.",
+          "verify_ssl": "Alleen uit voor een Miniserver met een certificaat dat Home Assistant niet kan controleren.",
+          "generate_scenes": "Maakt een Home Assistant-scène van elke sfeer van een lichtsturing.",
+          "generate_lightcontroller_subcontrols": "De lichtkringen van een lichtsturing zijn entiteiten; aan: meteen ingeschakeld.",
+          "generate_schedule_calendars": "Voegt aan elk schema en elke wekker een agenda toe.",
+          "generate_scenes_delay": "Seconden wachten na het starten voordat de scènes worden gemaakt.",
+          "irc_setpoint_mode": "Wat een nieuwe temperatuur doet terwijl een ruimteregelaar in een automatische modus draait.",
+          "irc_override_hours": "Hoe lang een handmatige overbrugging duurt.",
+          "audioserver_host": "Alleen als het adres uit het structuurbestand voor Home Assistant niet bereikbaar is: een hostnaam of IP-adres, zonder poort.",
+          "audioserver_playback": "Uit: de audiozones tonen alleen wat er speelt; afspelen en pauze gaan naar de Miniserver.",
+          "audioserver": "Uit: er wordt geen Audioserver benaderd; de audiozones werken alleen via de Miniserver."
         }
       },
       "user_otp": {
@@ -1399,6 +1412,9 @@
         "description": "Voer de huidige 6-cijferige code uit de authenticator-app in. De code wordt één keer gebruikt om in te loggen en wordt niet opgeslagen.",
         "data": {
           "otp": "Tweestapscode"
+        },
+        "data_description": {
+          "otp": "De zescijferige code van je authenticator-app."
         }
       },
       "reauth_confirm": {
@@ -1407,6 +1423,10 @@
         "data": {
           "username": "Gebruiker",
           "password": "Wachtwoord"
+        },
+        "data_description": {
+          "username": "Een gebruiker van de Miniserver. Het liefst een met alleen de rechten die Home Assistant nodig heeft.",
+          "password": "Alleen voor de eerste aanmelding; daarna gebruikt de integratie een token."
         }
       },
       "reauth_otp": {
@@ -1414,6 +1434,9 @@
         "description": "Voer de huidige 6-cijferige code uit de authenticator-app in. De code wordt één keer gebruikt om in te loggen en wordt niet opgeslagen.",
         "data": {
           "otp": "Tweestapscode"
+        },
+        "data_description": {
+          "otp": "De zescijferige code van je authenticator-app."
         }
       },
       "reconfigure": {
@@ -1427,7 +1450,11 @@
           "password": "Wachtwoord"
         },
         "data_description": {
-          "host": "Lokaal IP-adres of hostnaam van de Miniserver, `https://…` voor TLS, of `connect.loxonecloud.com/` gevolgd door het serienummer voor Loxone Remote Connect."
+          "host": "Lokaal IP-adres of hostnaam van de Miniserver, `https://…` voor TLS, of `connect.loxonecloud.com/` gevolgd door het serienummer voor Loxone Remote Connect.",
+          "port": "Meestal 80 op het lokale netwerk, 443 voor TLS.",
+          "verify_ssl": "Alleen uit voor een Miniserver met een certificaat dat Home Assistant niet kan controleren.",
+          "username": "Een gebruiker van de Miniserver. Het liefst een met alleen de rechten die Home Assistant nodig heeft.",
+          "password": "Alleen voor de eerste aanmelding; daarna gebruikt de integratie een token."
         }
       },
       "reconfigure_otp": {
@@ -1435,6 +1462,9 @@
         "description": "Voer de huidige 6-cijferige code uit de authenticator-app in. De code wordt één keer gebruikt om in te loggen en wordt niet opgeslagen.",
         "data": {
           "otp": "Tweestapscode"
+        },
+        "data_description": {
+          "otp": "De zescijferige code van je authenticator-app."
         }
       }
     },
@@ -1479,8 +1509,20 @@
         "description": "PyLoxone-instellingen bewerken:",
         "title": "PyLoxone-instellingen",
         "data_description": {
+          "username": "Een gebruiker van de Miniserver. Het liefst een met alleen de rechten die Home Assistant nodig heeft.",
+          "port": "Meestal 80 op het lokale netwerk, 443 voor TLS.",
           "host": "Lokaal IP-adres of hostnaam van de Miniserver, `https://…` voor TLS, of `connect.loxonecloud.com/` gevolgd door het serienummer voor Loxone Remote Connect.",
-          "sensor_device_class_keywords": "Eén regel per lijn of gescheiden door komma's: trefwoord=apparaatklasse, bijv. `vocht=humidity` of `druk=pressure`. Een sensor waarvan de naam of categorie het trefwoord bevat, krijgt die apparaatklasse als de eenheid past."
+          "verify_ssl": "Alleen uit voor een Miniserver met een certificaat dat Home Assistant niet kan controleren.",
+          "generate_scenes": "Maakt een Home Assistant-scène van elke sfeer van een lichtsturing.",
+          "generate_lightcontroller_subcontrols": "De lichtkringen van een lichtsturing zijn entiteiten; aan: meteen ingeschakeld.",
+          "generate_schedule_calendars": "Voegt aan elk schema en elke wekker een agenda toe.",
+          "generate_scenes_delay": "Seconden wachten na het starten voordat de scènes worden gemaakt.",
+          "irc_setpoint_mode": "Wat een nieuwe temperatuur doet terwijl een ruimteregelaar in een automatische modus draait.",
+          "irc_override_hours": "Hoe lang een handmatige overbrugging duurt.",
+          "sensor_device_class_keywords": "Eén regel per lijn of gescheiden door komma's: trefwoord=apparaatklasse, bijv. `vocht=humidity` of `druk=pressure`. Een sensor waarvan de naam of categorie het trefwoord bevat, krijgt die apparaatklasse als de eenheid past.",
+          "audioserver_host": "Alleen als het adres uit het structuurbestand voor Home Assistant niet bereikbaar is: een hostnaam of IP-adres, zonder poort.",
+          "audioserver_playback": "Uit: de audiozones tonen alleen wat er speelt; afspelen en pauze gaan naar de Miniserver.",
+          "audioserver": "Uit: er wordt geen Audioserver benaderd; de audiozones werken alleen via de Miniserver."
         }
       }
     },
@@ -2383,22 +2425,22 @@
       "message": "De gekozen Loxone-configuratie is niet geladen"
     },
     "no_loaded_loxone_miniserver_has_control": {
-      "message": "Geen geladen Loxone Miniserver heeft een blok met uuid '{uuid}'"
+      "message": "Geen geladen Loxone Miniserver heeft een blok met uuid {uuid}"
     },
     "token_refresh_failed_for": {
-      "message": "Vernieuwen van het token voor '{title}' mislukt: {err}"
+      "message": "Vernieuwen van het token voor {title} mislukt: {err}"
     },
     "unknown_entity": {
-      "message": "Onbekende entiteit '{entity_id}'"
+      "message": "Onbekende entiteit {entity_id}"
     },
     "loxone_entry_not_loaded": {
-      "message": "De Loxone-configuratie van '{entity_id}' is niet geladen"
+      "message": "De Loxone-configuratie van {entity_id} is niet geladen"
     },
     "could_not_get_activity_log": {
-      "message": "Het activiteitenlogboek van '{uuid}' kon niet worden gelezen: {err}"
+      "message": "Het activiteitenlogboek van {uuid} kon niet worden gelezen: {err}"
     },
     "could_not_get_note": {
-      "message": "De notitie van '{uuid}' kon niet worden gelezen: {err}"
+      "message": "De notitie van {uuid} kon niet worden gelezen: {err}"
     },
     "unknown_option": {
       "message": "Onbekende optie {option}"
@@ -2593,16 +2635,16 @@
       "message": "{name}: {err}"
     },
     "unknown_operating_mode_2": {
-      "message": "Onbekende bedrijfsmodus '{value}'"
+      "message": "Onbekende bedrijfsmodus {value}"
     },
     "entry_uuid_required": {
       "message": "entry_uuid is verplicht"
     },
     "loxone_entry_not_loaded_2": {
-      "message": "De Loxone-configuratie '{entry_id}' is niet geladen"
+      "message": "De Loxone-configuratie {entry_id} is niet geladen"
     },
     "unknown_calendar_mode": {
-      "message": "Onbekende kalendermodus '{value}'"
+      "message": "Onbekende kalendermodus {value}"
     },
     "invalid_attributes": {
       "message": "Ongeldige attributen: {err}"

@@ -31,7 +31,20 @@ PyLoxone is a Home Assistant integration for the Loxone Miniserver. It reads the
 
 - [Supported devices](supported-devices.md): which Loxone controls become which Home Assistant entities
 - [Known limitations](known-limitations.md)
+- [Troubleshooting](troubleshooting.md)
 - [Blueprints](blueprints.md): ready-made automations and scripts
+
+## How it works
+
+The integration reads the structure file of the Miniserver (its configuration: rooms, categories and controls) and makes devices and entities from it. It then keeps a websocket connection open: the Miniserver sends every change of a value at once, so nothing is polled and states are up to date within a moment. Commands from Home Assistant go over the same connection. Only a few things are fetched on a schedule: the heating period and the operating mode schedule every hour, the Miniserver's settings and its firmware version every 6 hours. The Miniserver's statistics are imported only when you ask for it.
+
+## Use cases
+
+- See and control the lights, blinds, room climate, audio zones, intercom and alarm of a Loxone home in Home Assistant, next to devices of other brands.
+- Use Loxone sensors (temperature, presence, energy meters, weather station) in Home Assistant automations and in the Energy dashboard.
+- Let Loxone react to Home Assistant: switch a virtual input or start a Loxone mood from an automation, a voice assistant or a dashboard.
+- Keep a history of the Loxone values in Home Assistant, or import the Miniserver's own statistics.
+- Ready-made examples: [Blueprints](blueprints.md) and [Advanced usage](advanced.md#some-examples).
 
 ## Installation
 

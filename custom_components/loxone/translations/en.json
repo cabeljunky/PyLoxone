@@ -1391,7 +1391,20 @@
           "audioserver": "Audioserver: use it for the Audio zones (PyLoxone-Audio; found in the structure file)"
         },
         "data_description": {
-          "host": "Local IP address or host name of the Miniserver, `https://…` for TLS, or `connect.loxonecloud.com/` followed by the serial number for Loxone Remote Connect."
+          "username": "A user of the Miniserver. A user with only the rights Home Assistant needs is best.",
+          "port": "Usually 80 on the local network, 443 for TLS.",
+          "host": "Local IP address or host name of the Miniserver, `https://…` for TLS, or `connect.loxonecloud.com/` followed by the serial number for Loxone Remote Connect.",
+          "password": "Only used for the first login; afterwards the integration keeps a token.",
+          "verify_ssl": "Off only for a Miniserver with a certificate Home Assistant cannot check.",
+          "generate_scenes": "Makes a Home Assistant scene of every mood of a lighting controller.",
+          "generate_lightcontroller_subcontrols": "The light circuits of a lighting controller are entities; on: enabled from the start.",
+          "generate_schedule_calendars": "Adds a calendar to every schedule and alarm clock.",
+          "generate_scenes_delay": "Seconds to wait after the start before the scenes are made.",
+          "irc_setpoint_mode": "What a new temperature does while a room controller runs in an automatic mode.",
+          "irc_override_hours": "How long a manual override lasts.",
+          "audioserver_host": "Only when the address in the structure file cannot be reached from Home Assistant: a host name or IP address, without port.",
+          "audioserver_playback": "Off: the Audio zones only show what plays; play and pause go to the Miniserver.",
+          "audioserver": "Off: no Audioserver is contacted; the Audio zones work through the Miniserver only."
         }
       },
       "user_otp": {
@@ -1399,6 +1412,9 @@
         "description": "Enter the current 6-digit code from the authenticator app. The code is used once to log in and is not stored.",
         "data": {
           "otp": "Two-step code"
+        },
+        "data_description": {
+          "otp": "The six-digit code of your authenticator app."
         }
       },
       "reauth_confirm": {
@@ -1407,6 +1423,10 @@
         "data": {
           "username": "User",
           "password": "Password"
+        },
+        "data_description": {
+          "username": "A user of the Miniserver. A user with only the rights Home Assistant needs is best.",
+          "password": "Only used for the first login; afterwards the integration keeps a token."
         }
       },
       "reauth_otp": {
@@ -1414,6 +1434,9 @@
         "description": "Enter the current 6-digit code from the authenticator app. The code is used once to log in and is not stored.",
         "data": {
           "otp": "Two-step code"
+        },
+        "data_description": {
+          "otp": "The six-digit code of your authenticator app."
         }
       },
       "reconfigure": {
@@ -1427,7 +1450,11 @@
           "password": "Password"
         },
         "data_description": {
-          "host": "Local IP address or host name of the Miniserver, `https://…` for TLS, or `connect.loxonecloud.com/` followed by the serial number for Loxone Remote Connect."
+          "host": "Local IP address or host name of the Miniserver, `https://…` for TLS, or `connect.loxonecloud.com/` followed by the serial number for Loxone Remote Connect.",
+          "port": "Usually 80 on the local network, 443 for TLS.",
+          "verify_ssl": "Off only for a Miniserver with a certificate Home Assistant cannot check.",
+          "username": "A user of the Miniserver. A user with only the rights Home Assistant needs is best.",
+          "password": "Only used for the first login; afterwards the integration keeps a token."
         }
       },
       "reconfigure_otp": {
@@ -1435,6 +1462,9 @@
         "description": "Enter the current 6-digit code from the authenticator app. The code is used once to log in and is not stored.",
         "data": {
           "otp": "Two-step code"
+        },
+        "data_description": {
+          "otp": "The six-digit code of your authenticator app."
         }
       }
     },
@@ -1479,8 +1509,20 @@
         "description": "PyLoxone edit settings:",
         "title": "PyLoxone settings",
         "data_description": {
+          "username": "A user of the Miniserver. A user with only the rights Home Assistant needs is best.",
+          "port": "Usually 80 on the local network, 443 for TLS.",
           "host": "Local IP address or host name of the Miniserver, `https://…` for TLS, or `connect.loxonecloud.com/` followed by the serial number for Loxone Remote Connect.",
-          "sensor_device_class_keywords": "One rule per line or comma separated: keyword=device_class, e.g. `feuchte=humidity` or `druck=pressure`. A sensor whose name or category contains the keyword gets that device class if its unit fits."
+          "verify_ssl": "Off only for a Miniserver with a certificate Home Assistant cannot check.",
+          "generate_scenes": "Makes a Home Assistant scene of every mood of a lighting controller.",
+          "generate_lightcontroller_subcontrols": "The light circuits of a lighting controller are entities; on: enabled from the start.",
+          "generate_schedule_calendars": "Adds a calendar to every schedule and alarm clock.",
+          "generate_scenes_delay": "Seconds to wait after the start before the scenes are made.",
+          "irc_setpoint_mode": "What a new temperature does while a room controller runs in an automatic mode.",
+          "irc_override_hours": "How long a manual override lasts.",
+          "sensor_device_class_keywords": "One rule per line or comma separated: keyword=device_class, e.g. `feuchte=humidity` or `druck=pressure`. A sensor whose name or category contains the keyword gets that device class if its unit fits.",
+          "audioserver_host": "Only when the address in the structure file cannot be reached from Home Assistant: a host name or IP address, without port.",
+          "audioserver_playback": "Off: the Audio zones only show what plays; play and pause go to the Miniserver.",
+          "audioserver": "Off: no Audioserver is contacted; the Audio zones work through the Miniserver only."
         }
       }
     },
@@ -2383,22 +2425,22 @@
       "message": "The selected Loxone config entry is not loaded"
     },
     "no_loaded_loxone_miniserver_has_control": {
-      "message": "No loaded Loxone Miniserver has a control with uuid '{uuid}'"
+      "message": "No loaded Loxone Miniserver has a control with uuid {uuid}"
     },
     "token_refresh_failed_for": {
-      "message": "Token refresh failed for '{title}': {err}"
+      "message": "Token refresh failed for {title}: {err}"
     },
     "unknown_entity": {
-      "message": "Unknown entity '{entity_id}'"
+      "message": "Unknown entity {entity_id}"
     },
     "loxone_entry_not_loaded": {
-      "message": "The Loxone entry of '{entity_id}' is not loaded"
+      "message": "The Loxone entry of {entity_id} is not loaded"
     },
     "could_not_get_activity_log": {
-      "message": "Could not get the activity log of '{uuid}': {err}"
+      "message": "Could not get the activity log of {uuid}: {err}"
     },
     "could_not_get_note": {
-      "message": "Could not get the note of '{uuid}': {err}"
+      "message": "Could not get the note of {uuid}: {err}"
     },
     "unknown_option": {
       "message": "Unknown option {option}"
@@ -2593,16 +2635,16 @@
       "message": "{name}: {err}"
     },
     "unknown_operating_mode_2": {
-      "message": "Unknown operating mode '{value}'"
+      "message": "Unknown operating mode {value}"
     },
     "entry_uuid_required": {
       "message": "entry_uuid is required"
     },
     "loxone_entry_not_loaded_2": {
-      "message": "The Loxone entry '{entry_id}' is not loaded"
+      "message": "The Loxone entry {entry_id} is not loaded"
     },
     "unknown_calendar_mode": {
-      "message": "Unknown calendar mode '{value}'"
+      "message": "Unknown calendar mode {value}"
     },
     "invalid_attributes": {
       "message": "Invalid attributes: {err}"
