@@ -8,6 +8,9 @@ integration makes of them; the control type pages (``site-docs/controls/``)
 list those entities.
 
 Regenerate the snapshot with ``LOXONE_UPDATE_BASELINE=1`` and review its diff.
+
+It runs in the Home Assistant test harness (``pytest_homeassistant_custom_component``,
+through ``real_entry``), so ``scripts/test-ha-latest`` leaves it out.
 """
 
 from __future__ import annotations
