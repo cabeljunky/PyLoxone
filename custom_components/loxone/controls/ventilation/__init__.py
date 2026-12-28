@@ -89,7 +89,7 @@ def _control_info_attributes(value, control: dict) -> dict:
 
 
 def _ventilation(control: dict, ctx: SetupContext) -> list:
-    from ...fan import LoxoneVentilation
+    from .fan import LoxoneVentilation
 
     # The registry passes a copy with room and category already resolved.
     fan = control

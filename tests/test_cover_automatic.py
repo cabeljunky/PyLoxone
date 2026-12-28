@@ -5,7 +5,7 @@ from __future__ import annotations
 import asyncio
 from types import SimpleNamespace
 
-from custom_components.loxone.cover import LoxoneJalousie
+from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
 
 STATES = {
     "position": "uuid-position",
@@ -38,7 +38,7 @@ def _event(cover, data):
 
 
 def test_auto_active_turns_sun_automation_on():
-    from custom_components.loxone.cover import STATE_ON
+    from homeassistant.const import STATE_ON
 
     cover = _jalousie()
     _event(cover, {"uuid-auto-active": 1, "uuid-info": "Sun protection"})
@@ -55,7 +55,7 @@ def test_spec_states_are_not_overwritten():
 
 
 def test_legacy_state_names_still_work():
-    from custom_components.loxone.cover import STATE_ON
+    from homeassistant.const import STATE_ON
 
     legacy = {k: v for k, v in STATES.items() if k not in ("autoActive", "infoText")}
     legacy["autoState"] = "uuid-legacy-auto"

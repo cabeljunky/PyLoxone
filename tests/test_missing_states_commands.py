@@ -116,7 +116,7 @@ class _Done:
 
 
 def test_set_position_and_tilt_sends_one_command():
-    from custom_components.loxone.cover import LoxoneJalousie
+    from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
 
     cover = LoxoneJalousie.__new__(LoxoneJalousie)
     cover.uuidAction = UUID

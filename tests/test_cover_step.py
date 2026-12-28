@@ -8,8 +8,10 @@ from unittest.mock import MagicMock
 import pytest
 from homeassistant.exceptions import ServiceValidationError
 
-from custom_components.loxone.cover import (LoxoneGate, LoxoneJalousie,
-                                            LoxoneWindow, _async_step_cover)
+from custom_components.loxone.cover import _async_step_cover
+from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
+from custom_components.loxone.controls.window.cover import LoxoneWindow
+from custom_components.loxone.controls.gate.cover import LoxoneGate
 
 
 def _entity(cls):

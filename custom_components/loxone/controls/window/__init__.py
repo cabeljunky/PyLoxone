@@ -9,7 +9,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _cover(control: dict, ctx: SetupContext) -> list:
-    from ...cover import LoxoneWindow
+    from .cover import LoxoneWindow
 
     return [LoxoneWindow(control, hass=ctx.hass)]
 

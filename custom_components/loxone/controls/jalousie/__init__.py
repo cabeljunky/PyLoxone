@@ -271,7 +271,7 @@ def _end_position_switches(control: dict, ctx: SetupContext) -> list:
 _CONFIG_MODE = {"category": EntityCategory.DIAGNOSTIC, "enabled": False}
 
 def _cover(control: dict, ctx: SetupContext) -> list:
-    from ...cover import LoxoneJalousie
+    from .cover import LoxoneJalousie
 
     return [LoxoneJalousie(control, hass=ctx.hass)]
 

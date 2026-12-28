@@ -10,7 +10,7 @@ from homeassistant.components.binary_sensor import BinarySensorDeviceClass
 from homeassistant.const import Platform
 
 from custom_components.loxone.controls import SetupContext, build_control_entities
-from custom_components.loxone.fan import LoxoneVentilation, ventilation_modes
+from custom_components.loxone.controls.ventilation.fan import LoxoneVentilation, ventilation_modes
 from tests.device_info import field
 
 MODES = [{"name": "Heat exchanger", "id": 2}, {"name": "Exhaust", "id": 1}, {"name": "Supply air", "id": 0}]

@@ -16,7 +16,8 @@ from custom_components.loxone.binary_sensor import LoxoneDigitalSensor
 from homeassistant.const import STATE_OFF, STATE_ON
 from collections import OrderedDict
 from custom_components.loxone.button import LoxoneButton
-from custom_components.loxone.cover import LoxoneGate, LoxoneJalousie, LoxoneWindow
+from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
+from custom_components.loxone.controls.window.cover import LoxoneWindow
 from custom_components.loxone.select import LoxoneSelect
 from custom_components.loxone.sensor import LoxoneTextSensor
 from custom_components.loxone.switch import LoxoneSwitch

@@ -19,7 +19,7 @@ from ..spec import BinarySpec, ButtonSpec, spec_controls
 
 
 def _cover(control: dict, ctx: SetupContext) -> list:
-    from ...cover import LoxoneGate
+    from .cover import LoxoneGate
 
     return [LoxoneGate(control, hass=ctx.hass)]
 

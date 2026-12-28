@@ -18,7 +18,7 @@ from ..spec import SensorSpec, SwitchSpec, flag, mapped, spec_controls, unix_tim
 
 
 def _alarm(control: dict, ctx: SetupContext) -> list:
-    from ...alarm_control_panel import LoxoneAlarm
+    from .alarm_control_panel import LoxoneAlarm
 
     return [LoxoneAlarm(hass=ctx.hass, **control)]
 

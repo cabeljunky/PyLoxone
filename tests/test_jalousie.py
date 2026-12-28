@@ -63,7 +63,7 @@ def test_without_automatic_no_automatic_switch():
 
 
 async def test_cover_attributes_and_roof_shade():
-    from custom_components.loxone.cover import LoxoneJalousie
+    from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
 
     cover = LoxoneJalousie(_jalousie(4), hass=None)
     cover.schedule_update_ha_state = lambda: None

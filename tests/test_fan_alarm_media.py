@@ -13,14 +13,8 @@ from homeassistant.components.fan import FanEntityFeature
 from homeassistant.components.media_player import MediaPlayerEntityFeature
 from homeassistant.components.alarm_control_panel import AlarmControlPanelState
 
-from custom_components.loxone.alarm_control_panel import alarm_arm_value
-from custom_components.loxone.fan import (
-    LoxoneVentilation,
-    fan_speed_percentage,
-    ventilation_profile_id,
-    ventilation_set_mode_command,
-    ventilation_set_timer_command,
-)
+from custom_components.loxone.controls.alarm.alarm_control_panel import alarm_arm_value
+from custom_components.loxone.controls.ventilation.fan import LoxoneVentilation, fan_speed_percentage, ventilation_profile_id, ventilation_set_mode_command, ventilation_set_timer_command
 from custom_components.loxone.media_player import (
     SUPPORT_LOXONE_AUDIO_ZONE,
     play_state_to_media_player_state,
