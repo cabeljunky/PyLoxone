@@ -185,3 +185,33 @@ async def test_diagnostics_keep_the_structure_file():
     hass = fake_hass({ENTRY_ID: coordinator})
     result = await async_get_config_entry_diagnostics(hass, _entry())
     assert result["LoxAPP3.json"] == structure
+
+
+def test_an_address_that_cannot_be_parsed_is_skipped():
+    assert audioserver_addresses(_structure((SERVER_1, "[::1:7091"))) == {}
+
+
+def test_an_audioserver_that_cannot_be_used_keeps_the_miniserver(monkeypatch):
+    from custom_components.loxone.controls.audio_zone_v2 import audioserver
+
+    def refuse(*args, **kwargs):
+        raise ValueError("bad host")
+
+    monkeypatch.setattr(audioserver, "AudioServerCommands", refuse)
+    servers = setup_audioservers(_coordinator(), _entry(), ONE)
+    assert servers[SERVER_1][1] is None
+
+    monkeypatch.setattr(audioserver, "AudioMetadataCoordinator", refuse)
+    assert setup_audioservers(_coordinator(), _entry(), ONE) == {}
+
+
+def test_metadata_runs_as_a_task_of_the_entry():
+    from custom_components.loxone.controls.audio_zone_v2.audioserver import AudioMetadataCoordinator
+
+    started = []
+    metadata = AudioMetadataCoordinator("192.0.2.20")
+    entry = SimpleNamespace(entry_id=ENTRY_ID, async_create_background_task=lambda hass, coro, name: started.append(
+        name) or coro.close())
+    metadata.async_start("hass", entry)
+    assert started == [f"loxone audio metadata {ENTRY_ID}"]
+    metadata._closed = True

@@ -91,3 +91,28 @@ async def test_actions_are_registered(hass, mock_connection, mock_entry, setup_l
     for service in ("get_operating_mode_schedule", "create_operating_mode_entry",
                     "update_operating_mode_entry", "delete_operating_mode_entry"):
         assert hass.services.has_service(DOMAIN, service)
+
+
+async def test_unknown_or_missing_miniserver():
+    with pytest.raises(HomeAssistantError, match="not loaded"):
+        await actions.async_handle_delete_entry(_hass(_ll("x")), SimpleNamespace(
+            data={"entry_uuid": "e1", "config_entry_id": "other"}))
+    with pytest.raises(HomeAssistantError, match="No Loxone Miniserver"):
+        await actions.async_handle_delete_entry(_hass(_ll("x"), entries=0), SimpleNamespace(data={"entry_uuid": "e1"}))
+
+
+async def test_update_and_delete_need_the_entry_and_report_refusals():
+    hass = _hass(_ll("dev/sps/calendarupdateentry/e1", code="403"))
+    for handler in (actions.async_handle_update_entry, actions.async_handle_delete_entry):
+        with pytest.raises(HomeAssistantError, match="entry_uuid"):
+            await handler(hass, SimpleNamespace(data={}))
+    with pytest.raises(HomeAssistantError, match="Could not"):
+        await actions.async_handle_update_entry(hass, SimpleNamespace(data={
+            "entry_uuid": "e1", "name": "x", "operating_mode": 3, "calendar_mode": 1, "attributes": "1"}))
+
+
+async def test_an_entry_with_an_odd_mode_has_no_mode_name():
+    entries = [{"uuid": "e1", "name": "Odd", "operatingMode": "x"}]
+    hass = _hass(_ll("dev/sps/calendargetentries", json.dumps(entries)))
+    response = await actions.async_handle_get_schedule(hass, SimpleNamespace(data={}))
+    assert response["entries"][0]["operatingModeName"] is None
