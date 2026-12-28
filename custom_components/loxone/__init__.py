@@ -788,7 +788,7 @@ async def async_setup_entry(hass, config_entry):
     # The members of the central objects (CentralJalousie, ...) as their
     # connected devices: their devices exist now.
     # The zones of an audio group (AudioZoneV2 groupObjects) below its first zone.
-    from .central_members import link_audio_groups, link_central_members
+    from .controls.central_objects.members import link_audio_groups, link_central_members
 
     # Groups first: a device has one parent, so the central (for example a
     # CentralAudioZone of every zone) gets the first zone of each group and

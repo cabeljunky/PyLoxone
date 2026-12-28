@@ -7,14 +7,14 @@ https://github.com/JoDehli/PyLoxone
 
 import logging
 
-from homeassistant.components.scene import Scene
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
 from .const import (CONF_SCENE_GEN, CONF_SCENE_GEN_DELAY, DEFAULT_DELAY_SCENE,
-                    DOMAIN, SENDDOMAIN)
+                    DOMAIN)
+from .controls.light_controller_v2.scene import Loxonelightscene
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -108,24 +108,3 @@ def _belongs_to_entry(entity, config_entry: ConfigEntry) -> bool:
     return entry is not None and entry.entry_id == config_entry.entry_id
 
 
-class Loxonelightscene(Scene):
-    """Representation of a Loxone light scene."""
-
-    def __init__(self, name, mood_id, uuid, light_controller_id):
-        """Initialize the scene."""
-        self.name = name
-        self.mood_id = mood_id
-        self.uuidAction = uuid
-        self._light_controller_id = light_controller_id
-
-    @property
-    def unique_id(self) -> str:
-        """Return a unique ID."""
-        return f"{self._light_controller_id}-{self.mood_id}"
-
-    async def async_activate(self, **kwargs):
-        """Activate scene. Try to get entities into requested state."""
-        self.hass.bus.async_fire(
-            SENDDOMAIN,
-            {"uuid": self.uuidAction, "value": f"changeTo/{self.mood_id}"},
-        )

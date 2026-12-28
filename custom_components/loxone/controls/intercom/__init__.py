@@ -96,7 +96,7 @@ def first_jpeg(data: bytes) -> bytes | None:
 def _camera(control: dict, ctx: SetupContext) -> list:
     if not control.get("securedDetails"):
         return []
-    from ...camera import LoxoneIntercomCamera
+    from .camera import LoxoneIntercomCamera
 
     return [LoxoneIntercomCamera(control)]
 

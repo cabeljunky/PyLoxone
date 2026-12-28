@@ -80,7 +80,7 @@ class CentralButton(SpecButton):
 
 
 def _buttons(control: dict, ctx: SetupContext) -> list[ButtonEntity]:
-    from ...central_members import member_names
+    from .members import member_names
 
     ids = member_ids(control)
     if not ids:

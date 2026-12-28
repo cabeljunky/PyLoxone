@@ -64,7 +64,7 @@ async def test_a_member_keeps_its_parent(hass):
     """A member that already sits below a device (a sub-control) keeps that one."""
     from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-    from custom_components.loxone.central_members import link_central_members
+    from custom_components.loxone.controls.central_objects.members import link_central_members
 
     entry = MockConfigEntry(domain="loxone")
     entry.add_to_hass(hass)
