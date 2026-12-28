@@ -139,7 +139,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Alarm signals off",
-      "icon": "mdi:bell-off",
       "platform": "loxone",
       "room": "Bathroom",
       "state_key": "areAlarmSignalsOff",
@@ -166,7 +165,6 @@
       "category": "Security",
       "device_type": "NfcCodeTouch",
       "friendly_name": "Entry NFC NFC available",
-      "icon": "mdi:nfc",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "deviceState",
@@ -208,7 +206,6 @@
       "category": "Security",
       "device_type": "Pushbutton",
       "friendly_name": "Introduce Pushbutton Active",
-      "icon": "mdi:gesture-tap-button",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "active",
@@ -455,7 +452,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Acknowledge",
-      "icon": "mdi:check-circle",
       "platform": "loxone",
       "room": "Bathroom",
       "uuid": "63746c3a-0152-9746-ffff-26f6f6d20536000082"
@@ -481,7 +477,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Mute",
-      "icon": "mdi:volume-off",
       "platform": "loxone",
       "room": "Bathroom",
       "uuid": "63746c3a-0152-9746-ffff-26f6f6d20536000082"
@@ -507,7 +502,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Start test alarm",
-      "icon": "mdi:fire-alert",
       "platform": "loxone",
       "room": "Bathroom",
       "uuid": "63746c3a-0152-9746-ffff-26f6f6d20536000082"
@@ -533,7 +527,6 @@
       "category": "Doors",
       "device_type": "Gate",
       "friendly_name": "Garden Gate Force close",
-      "icon": "mdi:gate",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-017f-9726-ffff-56e204761746000127"
@@ -559,7 +552,6 @@
       "category": "Doors",
       "device_type": "Gate",
       "friendly_name": "Garden Gate Force open",
-      "icon": "mdi:gate-open",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-017f-9726-ffff-56e204761746000127"
@@ -585,7 +577,6 @@
       "category": "Doors",
       "device_type": "Gate",
       "friendly_name": "Garden Gate Partially open",
-      "icon": "mdi:gate-arrow-right",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-017f-9726-ffff-56e204761746000127"
@@ -611,7 +602,6 @@
       "category": "Comfort",
       "device_type": "AcControl",
       "friendly_name": "AC Hallway Toggle",
-      "icon": "mdi:power",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-0145-9204-ffff-16c6c7761793000069"
@@ -637,7 +627,6 @@
       "category": "Energy",
       "device_type": "EnergyManager2",
       "friendly_name": "Energy Manager 2 Manage now",
-      "icon": "mdi:refresh",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01e8-96d7-ffff-f656e65726779320001b0"
@@ -663,7 +652,6 @@
       "category": "Security",
       "device_type": "PresenceDetector",
       "friendly_name": "Hallway Presence Presence off",
-      "icon": "mdi:account-off",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-014c-96c6-ffff-761792050726000076"
@@ -689,7 +677,6 @@
       "category": "Security",
       "device_type": "PresenceDetector",
       "friendly_name": "Hallway Presence Presence on",
-      "icon": "mdi:account-check",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-014c-96c6-ffff-761792050726000076"
@@ -743,7 +730,6 @@
       "category": "Comfort",
       "device_type": "UpDownDigital",
       "friendly_name": "Stairwell Down",
-      "icon": "mdi:arrow-down",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01c2-96d7-ffff-f5726172626c000192"
@@ -769,7 +755,6 @@
       "category": "Comfort",
       "device_type": "UpDownDigital",
       "friendly_name": "Stairwell Up",
-      "icon": "mdi:arrow-up",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01c2-96d7-ffff-f5726172626c000192"
@@ -795,7 +780,6 @@
       "category": "Comfort",
       "device_type": "Ventilation",
       "friendly_name": "Kitchen Ventilation Acknowledge filter change",
-      "icon": "mdi:air-filter",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-01ac-9746-ffff-8656e2056656000172"
@@ -821,7 +805,6 @@
       "category": "Comfort",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio All off",
-      "icon": "mdi:power-off",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-016e-96e7-ffff-96c6174696f6000110"
@@ -847,7 +830,6 @@
       "category": "Comfort",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio Next output",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-016e-96e7-ffff-96c6174696f6000110"
@@ -873,7 +855,6 @@
       "category": "Comfort",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio Previous output",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-016e-96e7-ffff-96c6174696f6000110"
@@ -899,7 +880,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Living Jalousie Full down",
-      "icon": "mdi:arrow-collapse-down",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0172-9766-ffff-e67204a616c6000114"
@@ -925,7 +905,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Living Jalousie Full up",
-      "icon": "mdi:arrow-collapse-up",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0172-9766-ffff-e67204a616c6000114"
@@ -951,7 +930,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Living Jalousie Stop",
-      "icon": "mdi:stop",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0172-9766-ffff-e67204a616c6000114"
@@ -977,7 +955,6 @@
       "category": "Comfort",
       "device_type": "LightControllerV2",
       "friendly_name": "Living Light Controller Next mood",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0183-9766-ffff-e67204c69676000131"
@@ -1003,7 +980,6 @@
       "category": "Comfort",
       "device_type": "LightControllerV2",
       "friendly_name": "Living Light Controller Previous mood",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0183-9766-ffff-e67204c69676000131"
@@ -1029,7 +1005,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -1055,7 +1030,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -1081,7 +1055,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -1107,7 +1080,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -1133,7 +1105,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -1159,7 +1130,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -1185,7 +1155,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -1211,7 +1180,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Full down",
-      "icon": "mdi:arrow-collapse-down",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -1237,7 +1205,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Full up",
-      "icon": "mdi:arrow-collapse-up",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -1263,7 +1230,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Shade",
-      "icon": "mdi:blinds",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -1289,7 +1255,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Stop",
-      "icon": "mdi:stop",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -1315,7 +1280,6 @@
       "category": "Comfort",
       "device_type": "IRCV2Daytimer",
       "friendly_name": "Bedroom Controller Heating and Cooling Schedule",
-      "icon": "mdi:calendar-clock",
       "platform": "loxone",
       "room": "Bedroom",
       "uuid": "7375623a-0138-9647-ffff-f6f6d20436f6000056"
@@ -2793,7 +2757,6 @@
       "category": "Comfort",
       "device_type": "EIBDimmer",
       "friendly_name": "EIB Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -2842,7 +2805,6 @@
       "category": "Comfort",
       "device_type": "Dimmer",
       "friendly_name": "Standalone Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -2941,7 +2903,6 @@
       "device_class": "duration",
       "device_type": "PresenceDetector",
       "friendly_name": "Hallway Presence Presence duration",
-      "icon": "mdi:timer-cog-outline",
       "max": 86400,
       "min": 1,
       "mode": "box",
@@ -3024,7 +2985,6 @@
       "category": "Comfort",
       "device_type": "Dimmer",
       "friendly_name": "Living Light Controller-LCV2 Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -3075,7 +3035,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -3495,7 +3454,6 @@
       "device_class": "enum",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Alarm level",
-      "icon": "mdi:fire-alert",
       "options": [
         "none",
         "pre_alarm",
@@ -3541,7 +3499,6 @@
       "category": "Comfort",
       "device_type": "IRCV2Daytimer",
       "friendly_name": "Bedroom Controller Heating and Cooling Schedule",
-      "icon": "mdi:calendar-week",
       "platform": "loxone",
       "room": "Bedroom",
       "uuid": "7375623a-0138-9647-ffff-f6f6d20436f6000056"
@@ -3585,7 +3542,6 @@
       "category": "Comfort",
       "device_type": "EIBDimmer",
       "friendly_name": "EIB Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "platform": "loxone",
       "room": "Bedroom",
       "state_key": "position",
@@ -3642,7 +3598,6 @@
       "category": "Comfort",
       "device_type": "Dimmer",
       "friendly_name": "Standalone Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "platform": "loxone",
       "room": "Bedroom",
       "state_key": "position",
@@ -3744,7 +3699,6 @@
       "category": "Security",
       "device_type": "Tracker",
       "friendly_name": "Device Tracker Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-01c4-96d7-ffff-f726636b6572000194"
@@ -3774,7 +3728,6 @@
       "device_class": "power",
       "device_type": "Wallbox",
       "friendly_name": "Wallbox Garage Power",
-      "icon": "mdi:ev-station",
       "platform": "loxone",
       "room": "Garden",
       "state_class": "measurement",
@@ -3840,7 +3793,6 @@
       "device_class": "timestamp",
       "device_type": "NfcCodeTouch",
       "friendly_name": "Entry NFC Last access",
-      "icon": "mdi:history",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "historyDate",
@@ -3870,7 +3822,6 @@
       "category": "Security",
       "device_type": "Tracker",
       "friendly_name": "Home Alarm Alarm Sensors Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01a7-96d6-ffff-0416c61726d3000167/sensors"
@@ -3898,7 +3849,6 @@
       "device_class": "enum",
       "device_type": "Pushbutton",
       "friendly_name": "Introduce Pushbutton Button type",
-      "icon": "mdi:gesture-tap-button",
       "options": [
         "push_button",
         "scene",
@@ -3952,7 +3902,6 @@
       "device_class": "enum",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio Active output",
-      "icon": "mdi:radiobox-marked",
       "options": [
         "Uit",
         "Low",
@@ -3972,7 +3921,6 @@
       "category": "Comfort",
       "device_type": "LightControllerV2",
       "friendly_name": "Living Light Controller Active moods",
-      "icon": "mdi:lightbulb-multiple",
       "mood_ids": [],
       "platform": "loxone",
       "room": "Parlour",
@@ -4018,7 +3966,6 @@
       "category": "Comfort",
       "device_type": "Dimmer",
       "friendly_name": "Living Light Controller-LCV2 Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "parent_type": "LightControllerV2",
       "parent_uuid": "63746c3a-0183-9766-ffff-e67204c69676000131",
       "platform": "loxone",
@@ -4102,7 +4049,6 @@
       "category": "Comfort",
       "device_type": "LoadManager",
       "friendly_name": "Load Manager Locked loads",
-      "icon": "mdi:power-plug-off",
       "locked_loads": [
         "Car"
       ],
@@ -4155,7 +4101,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "volume",
@@ -4171,7 +4116,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -4231,7 +4175,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Target position",
-      "icon": "mdi:target",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "targetPosition",
@@ -4268,7 +4211,6 @@
     "attributes": {
       "device_class": "timestamp",
       "friendly_name": "PyLoxone Test Miniserver Loxone Last Keep Alive Message",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -4278,7 +4220,6 @@
   {
     "attributes": {
       "friendly_name": "PyLoxone Test Miniserver Loxone Notifications",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -4288,7 +4229,6 @@
   {
     "attributes": {
       "friendly_name": "PyLoxone Test Miniserver Loxone Software Version",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -4334,7 +4274,6 @@
       "collection_status": "off",
       "dropped_queue": 0,
       "friendly_name": "Audio diagnostics",
-      "icon": "mdi:bug-outline",
       "pending_preference": null,
       "preference_restart_risk": false,
       "retention_hours": 24,
@@ -4472,7 +4411,6 @@
       "category": "Security",
       "device_type": "Alarm",
       "friendly_name": "Entrance Alarm Motion detection",
-      "icon": "mdi:motion-sensor",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "disabledMove",

@@ -1505,7 +1505,6 @@
       "category": "Category 2",
       "device_type": "Jalousie",
       "friendly_name": "Jalousie 1 Locked",
-      "icon": "mdi:lock",
       "platform": "loxone",
       "room": "Room 9",
       "state_key": "locked",
@@ -1542,7 +1541,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "locked",
       "unit_of_measurement": null
@@ -1705,7 +1704,6 @@
       "category": "Category 5",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Locked",
-      "icon": "mdi:lock",
       "platform": "loxone",
       "room": "Room 3",
       "state_key": "locked",
@@ -1742,7 +1740,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "locked",
       "unit_of_measurement": null
@@ -1933,7 +1931,6 @@
       "category": "Category 10",
       "device_type": "Wallbox2",
       "friendly_name": "Wallbox2 1 Priority",
-      "icon": "mdi:priority-high",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "priority",
@@ -1965,7 +1962,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:priority-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "priority",
       "unit_of_measurement": null
@@ -2019,7 +2016,6 @@
       "category": "Category 8",
       "device_type": "NfcCodeTouch",
       "friendly_name": "NfcCodeTouch 1 NFC available",
-      "icon": "mdi:nfc",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "deviceState",
@@ -2051,7 +2047,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:nfc",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "nfc_available",
       "unit_of_measurement": null
@@ -2555,7 +2551,6 @@
       "category": "Category 7",
       "device_type": "Pushbutton",
       "friendly_name": "Pushbutton 1 Active",
-      "icon": "mdi:gesture-tap-button",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "active",
@@ -2587,7 +2582,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:gesture-tap-button",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active",
       "unit_of_measurement": null
@@ -2690,7 +2685,6 @@
       "category": "Category 6",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Alarm signals off",
-      "icon": "mdi:bell-off",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "areAlarmSignalsOff",
@@ -2722,7 +2716,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_signals_off",
       "unit_of_measurement": null
@@ -2780,7 +2774,6 @@
       "category": "Category 3",
       "device_type": "Switch",
       "friendly_name": "Switch 1 Locked on",
-      "icon": "mdi:lock-check",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "lockedOn",
@@ -2812,7 +2805,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock-check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "locked_on",
       "unit_of_measurement": null
@@ -3758,8 +3751,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Cooling period",
-      "icon": "mdi:snowflake"
+      "friendly_name": "PyLoxone Test Miniserver Cooling period"
     },
     "device": {
       "entry_type": "None",
@@ -3787,9 +3779,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:snowflake",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cooling_period",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -3797,8 +3789,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Heating period",
-      "icon": "mdi:radiator"
+      "friendly_name": "PyLoxone Test Miniserver Heating period"
     },
     "device": {
       "entry_type": "None",
@@ -3826,9 +3817,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:radiator",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "heating_period",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -3839,7 +3830,6 @@
       "category": "Category 8",
       "device_type": "IntercomV2",
       "friendly_name": "IntercomV2 1 Locked",
-      "icon": "mdi:lock",
       "locked_by": null,
       "platform": "loxone",
       "reason": null,
@@ -3877,9 +3867,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "locked",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3923,7 +3913,7 @@
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "online",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -3931,8 +3921,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "IntercomV2 1 Ringing",
-      "icon": "mdi:bell-ring"
+      "friendly_name": "IntercomV2 1 Ringing"
     },
     "device": {
       "entry_type": "None",
@@ -3965,9 +3954,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "ringing",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -3978,7 +3967,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f000013-0000-4000-ffff000000000013"
@@ -4014,7 +4002,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -4027,7 +4015,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f000013-0000-4000-ffff000000000013"
@@ -4063,7 +4050,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -4076,7 +4063,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f000013-0000-4000-ffff000000000013"
@@ -4112,7 +4098,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -4125,7 +4111,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f000013-0000-4000-ffff000000000013"
@@ -4161,7 +4146,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -4174,7 +4159,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f000013-0000-4000-ffff000000000013"
@@ -4210,7 +4194,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -4264,7 +4248,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f000013-0000-4000-ffff000000000013"
@@ -4300,7 +4283,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -4313,7 +4296,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f000013-0000-4000-ffff000000000013"
@@ -4349,7 +4331,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -4362,7 +4344,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f000014-0000-4000-ffff000000000014"
@@ -4398,7 +4379,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -4411,7 +4392,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f000014-0000-4000-ffff000000000014"
@@ -4447,7 +4427,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -4460,7 +4440,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f000014-0000-4000-ffff000000000014"
@@ -4496,7 +4475,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -4509,7 +4488,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f000014-0000-4000-ffff000000000014"
@@ -4545,7 +4523,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -4558,7 +4536,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f000014-0000-4000-ffff000000000014"
@@ -4594,7 +4571,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -4648,7 +4625,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f000014-0000-4000-ffff000000000014"
@@ -4684,7 +4660,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -4697,7 +4673,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f000014-0000-4000-ffff000000000014"
@@ -4733,7 +4708,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -4746,7 +4721,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 8",
       "uuid": "1f000017-0000-4000-ffff000000000017"
@@ -4782,7 +4756,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -4795,7 +4769,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Room 8",
       "uuid": "1f000017-0000-4000-ffff000000000017"
@@ -4831,7 +4804,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -4844,7 +4817,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Room 8",
       "uuid": "1f000017-0000-4000-ffff000000000017"
@@ -4880,7 +4852,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -4893,7 +4865,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Room 8",
       "uuid": "1f000017-0000-4000-ffff000000000017"
@@ -4929,7 +4900,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -4942,7 +4913,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 8",
       "uuid": "1f000017-0000-4000-ffff000000000017"
@@ -4978,7 +4948,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -5032,7 +5002,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Room 8",
       "uuid": "1f000017-0000-4000-ffff000000000017"
@@ -5068,7 +5037,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -5081,7 +5050,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Room 8",
       "uuid": "1f000017-0000-4000-ffff000000000017"
@@ -5117,7 +5085,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -5130,7 +5098,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 4",
       "uuid": "1f000018-0000-4000-ffff000000000018"
@@ -5166,7 +5133,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -5179,7 +5146,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Room 4",
       "uuid": "1f000018-0000-4000-ffff000000000018"
@@ -5215,7 +5181,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -5228,7 +5194,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Room 4",
       "uuid": "1f000018-0000-4000-ffff000000000018"
@@ -5264,7 +5229,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -5277,7 +5242,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Room 4",
       "uuid": "1f000018-0000-4000-ffff000000000018"
@@ -5313,7 +5277,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -5326,7 +5290,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 4",
       "uuid": "1f000018-0000-4000-ffff000000000018"
@@ -5362,7 +5325,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -5416,7 +5379,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Room 4",
       "uuid": "1f000018-0000-4000-ffff000000000018"
@@ -5452,7 +5414,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -5465,7 +5427,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Room 4",
       "uuid": "1f000018-0000-4000-ffff000000000018"
@@ -5501,7 +5462,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -5514,7 +5475,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 5",
       "uuid": "1f000019-0000-4000-ffff000000000019"
@@ -5550,7 +5510,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -5563,7 +5523,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Room 5",
       "uuid": "1f000019-0000-4000-ffff000000000019"
@@ -5599,7 +5558,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -5612,7 +5571,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Room 5",
       "uuid": "1f000019-0000-4000-ffff000000000019"
@@ -5648,7 +5606,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -5661,7 +5619,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Room 5",
       "uuid": "1f000019-0000-4000-ffff000000000019"
@@ -5697,7 +5654,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -5710,7 +5667,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 5",
       "uuid": "1f000019-0000-4000-ffff000000000019"
@@ -5746,7 +5702,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -5800,7 +5756,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Room 5",
       "uuid": "1f000019-0000-4000-ffff000000000019"
@@ -5836,7 +5791,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -5849,7 +5804,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Room 5",
       "uuid": "1f000019-0000-4000-ffff000000000019"
@@ -5885,7 +5839,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -5898,7 +5852,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001d-0000-4000-ffff00000000001d"
@@ -5934,7 +5887,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -5947,7 +5900,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001d-0000-4000-ffff00000000001d"
@@ -5983,7 +5935,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -5996,7 +5948,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001d-0000-4000-ffff00000000001d"
@@ -6032,7 +5983,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -6045,7 +5996,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001d-0000-4000-ffff00000000001d"
@@ -6081,7 +6031,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -6094,7 +6044,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001d-0000-4000-ffff00000000001d"
@@ -6130,7 +6079,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -6184,7 +6133,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001d-0000-4000-ffff00000000001d"
@@ -6220,7 +6168,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -6233,7 +6181,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001d-0000-4000-ffff00000000001d"
@@ -6269,7 +6216,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -6282,7 +6229,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001e-0000-4000-ffff00000000001e"
@@ -6318,7 +6264,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -6331,7 +6277,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001e-0000-4000-ffff00000000001e"
@@ -6367,7 +6312,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -6380,7 +6325,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001e-0000-4000-ffff00000000001e"
@@ -6416,7 +6360,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -6429,7 +6373,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001e-0000-4000-ffff00000000001e"
@@ -6465,7 +6408,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -6478,7 +6421,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001e-0000-4000-ffff00000000001e"
@@ -6514,7 +6456,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -6568,7 +6510,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001e-0000-4000-ffff00000000001e"
@@ -6604,7 +6545,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -6617,7 +6558,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Room 2",
       "uuid": "1f00001e-0000-4000-ffff00000000001e"
@@ -6653,7 +6593,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -6666,7 +6606,6 @@
       "category": "Category 4",
       "device_type": "CentralAudioZone",
       "friendly_name": "CentralAudioZone 1 Pause",
-      "icon": "mdi:pause",
       "members": [
         "AudioZoneV2 10",
         "AudioZoneV2 7",
@@ -6706,7 +6645,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -6719,7 +6658,6 @@
       "category": "Category 4",
       "device_type": "CentralAudioZone",
       "friendly_name": "CentralAudioZone 1 Play",
-      "icon": "mdi:play",
       "members": [
         "AudioZoneV2 10",
         "AudioZoneV2 7",
@@ -6759,7 +6697,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -6772,7 +6710,6 @@
       "category": "Category 4",
       "device_type": "CentralAudioZone",
       "friendly_name": "CentralAudioZone 1 Volume down",
-      "icon": "mdi:volume-minus",
       "members": [
         "AudioZoneV2 10",
         "AudioZoneV2 7",
@@ -6812,7 +6749,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -6825,7 +6762,6 @@
       "category": "Category 4",
       "device_type": "CentralAudioZone",
       "friendly_name": "CentralAudioZone 1 Volume up",
-      "icon": "mdi:volume-plus",
       "members": [
         "AudioZoneV2 10",
         "AudioZoneV2 7",
@@ -6865,7 +6801,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -6878,7 +6814,6 @@
       "category": "Category 2",
       "device_type": "CentralJalousie",
       "friendly_name": "CentralJalousie 1 Automatic on",
-      "icon": "mdi:sun-clock",
       "members": [
         "Jalousie 1",
         "1f00009c-0000-4000-ffff00000000009c",
@@ -6917,7 +6852,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:sun-clock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "automatic_on",
       "unit_of_measurement": null
@@ -6930,7 +6865,6 @@
       "category": "Category 2",
       "device_type": "CentralJalousie",
       "friendly_name": "CentralJalousie 1 Down",
-      "icon": "mdi:arrow-down",
       "members": [
         "Jalousie 1",
         "1f00009c-0000-4000-ffff00000000009c",
@@ -6969,7 +6903,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-down",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "down",
       "unit_of_measurement": null
@@ -6982,7 +6916,6 @@
       "category": "Category 2",
       "device_type": "CentralJalousie",
       "friendly_name": "CentralJalousie 1 Up",
-      "icon": "mdi:arrow-up",
       "members": [
         "Jalousie 1",
         "1f00009c-0000-4000-ffff00000000009c",
@@ -7021,7 +6954,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "up",
       "unit_of_measurement": null
@@ -7034,7 +6967,6 @@
       "category": "Category 2",
       "device_type": "CentralJalousie",
       "friendly_name": "CentralJalousie 1 Automatic off",
-      "icon": "mdi:sun-clock-outline",
       "members": [
         "Jalousie 1",
         "1f00009c-0000-4000-ffff00000000009c",
@@ -7073,7 +7005,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:sun-clock-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "automatic_off",
       "unit_of_measurement": null
@@ -7086,7 +7018,6 @@
       "category": "Category 2",
       "device_type": "CentralJalousie",
       "friendly_name": "CentralJalousie 1 Shade",
-      "icon": "mdi:blinds",
       "members": [
         "Jalousie 1",
         "1f00009c-0000-4000-ffff00000000009c",
@@ -7125,7 +7056,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:blinds",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "shade",
       "unit_of_measurement": null
@@ -7138,7 +7069,6 @@
       "category": "Category 2",
       "device_type": "CentralJalousie",
       "friendly_name": "CentralJalousie 1 Stop",
-      "icon": "mdi:stop",
       "members": [
         "Jalousie 1",
         "1f00009c-0000-4000-ffff00000000009c",
@@ -7177,7 +7107,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:stop",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop",
       "unit_of_measurement": null
@@ -7190,7 +7120,6 @@
       "category": "Category 2",
       "device_type": "Jalousie",
       "friendly_name": "Jalousie 1 Full down",
-      "icon": "mdi:arrow-collapse-down",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f00009b-0000-4000-ffff00000000009b"
@@ -7226,7 +7155,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-collapse-down",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "full_down",
       "unit_of_measurement": null
@@ -7239,7 +7168,6 @@
       "category": "Category 2",
       "device_type": "Jalousie",
       "friendly_name": "Jalousie 1 Full up",
-      "icon": "mdi:arrow-collapse-up",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f00009b-0000-4000-ffff00000000009b"
@@ -7275,7 +7203,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-collapse-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "full_up",
       "unit_of_measurement": null
@@ -7288,7 +7216,6 @@
       "category": "Category 2",
       "device_type": "Jalousie",
       "friendly_name": "Jalousie 1 Stop",
-      "icon": "mdi:stop",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f00009b-0000-4000-ffff00000000009b"
@@ -7324,7 +7251,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:stop",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop",
       "unit_of_measurement": null
@@ -7337,7 +7264,6 @@
       "category": "Category 1",
       "device_type": "LightControllerV2",
       "friendly_name": "LightControllerV2 1 Next mood",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f0000a7-0000-4000-ffff0000000000a7"
@@ -7373,7 +7299,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_mood",
       "unit_of_measurement": null
@@ -7386,7 +7312,6 @@
       "category": "Category 1",
       "device_type": "LightControllerV2",
       "friendly_name": "LightControllerV2 1 Previous mood",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 9",
       "uuid": "1f0000a7-0000-4000-ffff0000000000a7"
@@ -7422,7 +7347,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous_mood",
       "unit_of_measurement": null
@@ -7435,7 +7360,6 @@
       "category": "Category 5",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Presence off",
-      "icon": "mdi:account-off",
       "platform": "loxone",
       "room": "Room 3",
       "uuid": "1f0000b6-0000-4000-ffff0000000000b6"
@@ -7471,7 +7395,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "presence_off",
       "unit_of_measurement": null
@@ -7484,7 +7408,6 @@
       "category": "Category 5",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Presence on",
-      "icon": "mdi:account-check",
       "platform": "loxone",
       "room": "Room 3",
       "uuid": "1f0000b6-0000-4000-ffff0000000000b6"
@@ -7520,7 +7443,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "presence_on",
       "unit_of_measurement": null
@@ -7533,7 +7456,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Stop emergency heat timer",
-      "icon": "mdi:timer-off-outline",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "emergencyTimerUntil",
@@ -7565,7 +7487,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:timer-off-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop_emergency_heat_timer",
       "unit_of_measurement": null
@@ -7578,7 +7500,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Stop fan timer",
-      "icon": "mdi:timer-off-outline",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "fanTimerUntil",
@@ -7610,7 +7531,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:timer-off-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop_fan_timer",
       "unit_of_measurement": null
@@ -7623,7 +7544,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Stop mode timer",
-      "icon": "mdi:timer-off-outline",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f0000c1-0000-4000-ffff0000000000c1"
@@ -7654,7 +7574,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:timer-off-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop_mode_timer",
       "unit_of_measurement": null
@@ -7754,7 +7674,6 @@
       "category": "Category 11",
       "device_type": "Radio",
       "friendly_name": "Radio 1 All off",
-      "icon": "mdi:power-off",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000212-0000-4000-ffff000000000212"
@@ -7785,7 +7704,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:power-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "all_off",
       "unit_of_measurement": null
@@ -7798,7 +7717,6 @@
       "category": "Category 11",
       "device_type": "Radio",
       "friendly_name": "Radio 1 Next output",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000212-0000-4000-ffff000000000212"
@@ -7829,7 +7747,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_output",
       "unit_of_measurement": null
@@ -7842,7 +7760,6 @@
       "category": "Category 11",
       "device_type": "Radio",
       "friendly_name": "Radio 1 Previous output",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000212-0000-4000-ffff000000000212"
@@ -7873,7 +7790,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous_output",
       "unit_of_measurement": null
@@ -7886,7 +7803,6 @@
       "category": "Category 6",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Acknowledge",
-      "icon": "mdi:check-circle",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000216-0000-4000-ffff000000000216"
@@ -7917,7 +7833,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:check-circle",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "acknowledge",
       "unit_of_measurement": null
@@ -7930,7 +7846,6 @@
       "category": "Category 6",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Mute",
-      "icon": "mdi:volume-off",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000216-0000-4000-ffff000000000216"
@@ -7961,7 +7876,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mute",
       "unit_of_measurement": null
@@ -7974,7 +7889,6 @@
       "category": "Category 6",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Start test alarm",
-      "icon": "mdi:fire-alert",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000216-0000-4000-ffff000000000216"
@@ -8005,7 +7919,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fire-alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_test_alarm",
       "unit_of_measurement": null
@@ -8018,7 +7932,6 @@
       "category": "Category 3",
       "device_type": "Ventilation",
       "friendly_name": "Ventilation 1 Acknowledge filter change",
-      "icon": "mdi:air-filter",
       "platform": "loxone",
       "room": "Room 3",
       "uuid": "1f00023d-0000-4000-ffff00000000023d"
@@ -8049,7 +7962,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:air-filter",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "acknowledge_filter_change",
       "unit_of_measurement": null
@@ -8103,8 +8016,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "IntercomV2 1 Dismiss ringing",
-      "icon": "mdi:bell-cancel"
+      "friendly_name": "IntercomV2 1 Dismiss ringing"
     },
     "device": {
       "entry_type": "None",
@@ -8137,9 +8049,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-cancel",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "dismiss_ringing",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -8150,7 +8062,6 @@
       "category": "Category 3",
       "device_type": "IRCV2Daytimer",
       "friendly_name": "IRoomControllerV2 1 IRCV2Daytimer 1f000168-0000-4000-ffff000000000168 Schedule",
-      "icon": "mdi:calendar-clock",
       "platform": "loxone",
       "room": "Room 3",
       "uuid": "1f000168-0000-4000-ffff000000000168"
@@ -8186,7 +8097,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-clock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "schedule",
       "unit_of_measurement": null
@@ -8196,8 +8107,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Operating mode schedule",
-      "icon": "mdi:calendar-clock"
+      "friendly_name": "PyLoxone Test Miniserver Operating mode schedule"
     },
     "device": {
       "entry_type": "None",
@@ -8225,9 +8135,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-clock",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "operating_mode_schedule",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -8372,7 +8282,6 @@
       "device_type": "ClimateControllerUS",
       "endless": false,
       "friendly_name": "ClimateControllerUS 1 Emergency heat timer",
-      "icon": "mdi:fire-alert",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f0000c1-0000-4000-ffff0000000000c1"
@@ -8403,7 +8312,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fire-alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "emergency_heat_timer",
       "unit_of_measurement": null
@@ -8417,7 +8326,6 @@
       "device_type": "ClimateControllerUS",
       "endless": false,
       "friendly_name": "ClimateControllerUS 1 Fan timer",
-      "icon": "mdi:fan-clock",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f0000c1-0000-4000-ffff0000000000c1"
@@ -8448,7 +8356,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan-clock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "fan_timer",
       "unit_of_measurement": null
@@ -8462,7 +8370,6 @@
       "device_type": "ClimateControllerUS",
       "endless": false,
       "friendly_name": "ClimateControllerUS 1 Mode timer",
-      "icon": "mdi:timer-outline",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f0000c1-0000-4000-ffff0000000000c1"
@@ -8493,7 +8400,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:timer-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mode_timer",
       "unit_of_measurement": null
@@ -8845,7 +8752,6 @@
   {
     "attributes": {
       "friendly_name": "LightControllerV2 1 Master brightness",
-      "icon": "mdi:brightness-6",
       "supported_color_modes": [
         "brightness"
       ],
@@ -8886,7 +8792,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-6",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "master_brightness",
       "unit_of_measurement": null
@@ -9388,7 +9294,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Alarm volume",
-      "icon": "mdi:alarm-light",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9435,7 +9340,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -9448,7 +9353,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Bell volume",
-      "icon": "mdi:bell-ring",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9495,7 +9399,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -9508,7 +9412,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Buzzer volume",
-      "icon": "mdi:alarm-bell",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9555,7 +9458,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -9568,7 +9471,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9615,7 +9517,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -9628,7 +9530,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Maximum volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9675,7 +9576,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -9688,7 +9589,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 TTS volume",
-      "icon": "mdi:account-voice",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9735,7 +9635,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -9748,7 +9648,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9795,7 +9694,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -9808,7 +9707,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Alarm volume",
-      "icon": "mdi:alarm-light",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9855,7 +9753,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -9868,7 +9766,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Bell volume",
-      "icon": "mdi:bell-ring",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9915,7 +9812,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -9928,7 +9825,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Buzzer volume",
-      "icon": "mdi:alarm-bell",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -9975,7 +9871,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -9988,7 +9884,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10035,7 +9930,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -10048,7 +9943,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Maximum volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10095,7 +9989,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -10108,7 +10002,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 TTS volume",
-      "icon": "mdi:account-voice",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10155,7 +10048,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -10168,7 +10061,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10215,7 +10107,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -10228,7 +10120,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Alarm volume",
-      "icon": "mdi:alarm-light",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10275,7 +10166,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -10288,7 +10179,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Bell volume",
-      "icon": "mdi:bell-ring",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10335,7 +10225,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -10348,7 +10238,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Buzzer volume",
-      "icon": "mdi:alarm-bell",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10395,7 +10284,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -10408,7 +10297,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10455,7 +10343,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -10468,7 +10356,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Maximum volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10515,7 +10402,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -10528,7 +10415,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 TTS volume",
-      "icon": "mdi:account-voice",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10575,7 +10461,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -10588,7 +10474,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10635,7 +10520,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -10648,7 +10533,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Alarm volume",
-      "icon": "mdi:alarm-light",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10695,7 +10579,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -10708,7 +10592,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Bell volume",
-      "icon": "mdi:bell-ring",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10755,7 +10638,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -10768,7 +10651,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Buzzer volume",
-      "icon": "mdi:alarm-bell",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10815,7 +10697,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -10828,7 +10710,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10875,7 +10756,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -10888,7 +10769,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Maximum volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10935,7 +10815,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -10948,7 +10828,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 TTS volume",
-      "icon": "mdi:account-voice",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -10995,7 +10874,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -11008,7 +10887,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11055,7 +10933,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -11068,7 +10946,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Alarm volume",
-      "icon": "mdi:alarm-light",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11115,7 +10992,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -11128,7 +11005,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Bell volume",
-      "icon": "mdi:bell-ring",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11175,7 +11051,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -11188,7 +11064,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Buzzer volume",
-      "icon": "mdi:alarm-bell",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11235,7 +11110,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -11248,7 +11123,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11295,7 +11169,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -11308,7 +11182,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Maximum volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11355,7 +11228,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -11368,7 +11241,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 TTS volume",
-      "icon": "mdi:account-voice",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11415,7 +11287,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -11428,7 +11300,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11475,7 +11346,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -11488,7 +11359,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Alarm volume",
-      "icon": "mdi:alarm-light",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11535,7 +11405,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -11548,7 +11418,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Bell volume",
-      "icon": "mdi:bell-ring",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11595,7 +11464,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -11608,7 +11477,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Buzzer volume",
-      "icon": "mdi:alarm-bell",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11655,7 +11523,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -11668,7 +11536,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11715,7 +11582,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -11728,7 +11595,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Maximum volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11775,7 +11641,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -11788,7 +11654,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 TTS volume",
-      "icon": "mdi:account-voice",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11835,7 +11700,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -11848,7 +11713,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11895,7 +11759,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -11908,7 +11772,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Alarm volume",
-      "icon": "mdi:alarm-light",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -11955,7 +11818,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -11968,7 +11831,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Bell volume",
-      "icon": "mdi:bell-ring",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -12015,7 +11877,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -12028,7 +11890,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Buzzer volume",
-      "icon": "mdi:alarm-bell",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -12075,7 +11936,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -12088,7 +11949,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -12135,7 +11995,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -12148,7 +12008,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Maximum volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -12195,7 +12054,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -12208,7 +12067,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 TTS volume",
-      "icon": "mdi:account-voice",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -12255,7 +12113,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -12268,7 +12126,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -12315,7 +12172,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -12391,7 +12248,6 @@
       "device_class": "duration",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Presence duration",
-      "icon": "mdi:timer-cog-outline",
       "max": 86400,
       "min": 1,
       "mode": "box",
@@ -12437,7 +12293,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": "duration",
-      "original_icon": "mdi:timer-cog-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "presence_duration",
       "unit_of_measurement": "s"
@@ -12965,7 +12821,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Brightness",
-      "icon": "mdi:brightness-6",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -13007,7 +12862,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-6",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "brightness",
       "unit_of_measurement": "%"
@@ -13181,7 +13036,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Speaker volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -13223,7 +13077,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_volume",
       "unit_of_measurement": "%"
@@ -13289,7 +13143,6 @@
       "category": "Category 3",
       "device_type": "Ventilation",
       "friendly_name": "Ventilation 1 Maximum speed without presence",
-      "icon": "mdi:fan",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -13331,7 +13184,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_speed_without_presence",
       "unit_of_measurement": "%"
@@ -13344,7 +13197,6 @@
       "category": "Category 3",
       "device_type": "Ventilation",
       "friendly_name": "Ventilation 1 Minimum speed without presence",
-      "icon": "mdi:fan",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -13386,7 +13238,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "minimum_speed_without_presence",
       "unit_of_measurement": "%"
@@ -13399,7 +13251,6 @@
       "category": "Category 3",
       "device_type": "Ventilation",
       "friendly_name": "Ventilation 1 Maximum speed with presence",
-      "icon": "mdi:fan",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -13441,7 +13292,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_speed_with_presence",
       "unit_of_measurement": "%"
@@ -13454,7 +13305,6 @@
       "category": "Category 3",
       "device_type": "Ventilation",
       "friendly_name": "Ventilation 1 Minimum speed with presence",
-      "icon": "mdi:fan",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -13496,7 +13346,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "minimum_speed_with_presence",
       "unit_of_measurement": "%"
@@ -13507,7 +13357,6 @@
   {
     "attributes": {
       "friendly_name": "IntercomV2 1 Bell images",
-      "icon": "mdi:image-multiple",
       "max": 100,
       "min": 0,
       "mode": "box",
@@ -13549,9 +13398,9 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:image-multiple",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "bell_images",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -13560,7 +13409,6 @@
   {
     "attributes": {
       "friendly_name": "LightControllerV2 1 Mood",
-      "icon": "mdi:lightbulb-group",
       "options": []
     },
     "device": {
@@ -13596,7 +13444,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lightbulb-group",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mood",
       "unit_of_measurement": null
@@ -13609,7 +13457,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Mode",
-      "icon": "mdi:thermostat-auto",
       "options": [
         "Off",
         "Heating and cooling",
@@ -13654,7 +13501,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:thermostat-auto",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mode",
       "unit_of_measurement": null
@@ -13667,7 +13514,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Mode after timer",
-      "icon": "mdi:timer-cog-outline",
       "options": [
         "Off",
         "Heating and cooling",
@@ -13711,7 +13557,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:timer-cog-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mode_after_timer",
       "unit_of_measurement": null
@@ -13724,7 +13570,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Service mode",
-      "icon": "mdi:wrench",
       "options": [
         "Off",
         "Standby",
@@ -13771,7 +13616,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:wrench",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "service_mode",
       "unit_of_measurement": null
@@ -13854,7 +13699,6 @@
       "category": "Category 10",
       "device_type": "Wallbox2",
       "friendly_name": "Wallbox2 1 Mode after unplugging",
-      "icon": "mdi:power-plug-off",
       "options": [
         "Keep current mode",
         "Mode 1",
@@ -13903,7 +13747,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:power-plug-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mode_after_unplugging",
       "unit_of_measurement": null
@@ -14266,7 +14110,6 @@
       "device_class": "enum",
       "device_type": "Alarm",
       "friendly_name": "Alarm 1 Next alarm level",
-      "icon": "mdi:stairs-up",
       "options": [
         "none",
         "silent",
@@ -14317,7 +14160,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:stairs-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_alarm_level",
       "unit_of_measurement": null
@@ -14518,7 +14361,6 @@
       "category": "Category 6",
       "device_type": "Tracker",
       "friendly_name": "Alarm 1 Tracker sensors Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000001-0000-4000-ffff000000000001/sensors"
@@ -14554,7 +14396,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:format-list-numbered",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_entries",
       "unit_of_measurement": null
@@ -14638,7 +14480,6 @@
         "airplay"
       ],
       "friendly_name": "AudioZoneV2 10 Disabled features",
-      "icon": "mdi:cancel",
       "platform": "loxone",
       "raw": 3,
       "room": "Room 9",
@@ -14675,7 +14516,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "disabled_features",
       "unit_of_measurement": null
@@ -14688,7 +14529,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Group",
-      "icon": "mdi:speaker-multiple",
       "platform": "loxone",
       "player_group": "1f000011-0000-4000-ffff000000000011",
       "room": "Room 9",
@@ -14731,7 +14571,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group",
       "unit_of_measurement": null
@@ -14745,7 +14585,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -14793,7 +14632,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -14873,7 +14712,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Speaker configuration",
-      "icon": "mdi:speaker",
       "platform": "loxone",
       "raw": 6658,
       "room": "Room 9",
@@ -14916,7 +14754,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_configuration",
       "unit_of_measurement": null
@@ -14929,7 +14767,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Room 9",
       "state_key": "volume",
@@ -14967,7 +14804,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -15051,7 +14888,6 @@
         "airplay"
       ],
       "friendly_name": "AudioZoneV2 7 Disabled features",
-      "icon": "mdi:cancel",
       "platform": "loxone",
       "raw": 3,
       "room": "Room 6",
@@ -15088,7 +14924,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "disabled_features",
       "unit_of_measurement": null
@@ -15101,7 +14937,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Group",
-      "icon": "mdi:speaker-multiple",
       "platform": "loxone",
       "player_group": "1f000011-0000-4000-ffff000000000011",
       "room": "Room 6",
@@ -15144,7 +14979,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group",
       "unit_of_measurement": null
@@ -15158,7 +14993,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -15206,7 +15040,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -15286,7 +15120,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Speaker configuration",
-      "icon": "mdi:speaker",
       "platform": "loxone",
       "raw": 6658,
       "room": "Room 6",
@@ -15329,7 +15162,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_configuration",
       "unit_of_measurement": null
@@ -15342,7 +15175,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "volume",
@@ -15380,7 +15212,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -15464,7 +15296,6 @@
         "airplay"
       ],
       "friendly_name": "AudioZoneV2 9 Disabled features",
-      "icon": "mdi:cancel",
       "platform": "loxone",
       "raw": 3,
       "room": "Room 8",
@@ -15501,7 +15332,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "disabled_features",
       "unit_of_measurement": null
@@ -15514,7 +15345,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Group",
-      "icon": "mdi:speaker-multiple",
       "platform": "loxone",
       "player_group": "1f000016-0000-4000-ffff000000000016",
       "room": "Room 8",
@@ -15559,7 +15389,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group",
       "unit_of_measurement": null
@@ -15573,7 +15403,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -15621,7 +15450,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -15701,7 +15530,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Speaker configuration",
-      "icon": "mdi:speaker",
       "platform": "loxone",
       "raw": 6658,
       "room": "Room 8",
@@ -15744,7 +15572,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_configuration",
       "unit_of_measurement": null
@@ -15757,7 +15585,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Room 8",
       "state_key": "volume",
@@ -15795,7 +15622,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -15879,7 +15706,6 @@
         "airplay"
       ],
       "friendly_name": "AudioZoneV2 4 Disabled features",
-      "icon": "mdi:cancel",
       "platform": "loxone",
       "raw": 3,
       "room": "Room 4",
@@ -15916,7 +15742,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "disabled_features",
       "unit_of_measurement": null
@@ -15929,7 +15755,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Group",
-      "icon": "mdi:speaker-multiple",
       "platform": "loxone",
       "player_group": "1f000016-0000-4000-ffff000000000016",
       "room": "Room 4",
@@ -15974,7 +15799,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group",
       "unit_of_measurement": null
@@ -15988,7 +15813,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -16036,7 +15860,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -16116,7 +15940,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Speaker configuration",
-      "icon": "mdi:speaker",
       "platform": "loxone",
       "raw": 6658,
       "room": "Room 4",
@@ -16159,7 +15982,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_configuration",
       "unit_of_measurement": null
@@ -16172,7 +15995,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Room 4",
       "state_key": "volume",
@@ -16210,7 +16032,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -16294,7 +16116,6 @@
         "airplay"
       ],
       "friendly_name": "AudioZoneV2 6 Disabled features",
-      "icon": "mdi:cancel",
       "platform": "loxone",
       "raw": 3,
       "room": "Room 5",
@@ -16331,7 +16152,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "disabled_features",
       "unit_of_measurement": null
@@ -16344,7 +16165,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Group",
-      "icon": "mdi:speaker-multiple",
       "platform": "loxone",
       "player_group": "1f000016-0000-4000-ffff000000000016",
       "room": "Room 5",
@@ -16389,7 +16209,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group",
       "unit_of_measurement": null
@@ -16403,7 +16223,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -16451,7 +16270,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -16531,7 +16350,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Speaker configuration",
-      "icon": "mdi:speaker",
       "platform": "loxone",
       "raw": 6658,
       "room": "Room 5",
@@ -16574,7 +16392,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_configuration",
       "unit_of_measurement": null
@@ -16587,7 +16405,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Room 5",
       "state_key": "volume",
@@ -16625,7 +16442,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -16709,7 +16526,6 @@
         "airplay"
       ],
       "friendly_name": "AudioZoneV2 1 Disabled features",
-      "icon": "mdi:cancel",
       "platform": "loxone",
       "raw": 3,
       "room": "Room 2",
@@ -16746,7 +16562,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "disabled_features",
       "unit_of_measurement": null
@@ -16759,7 +16575,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Group",
-      "icon": "mdi:speaker-multiple",
       "platform": "loxone",
       "player_group": "1f00001b-0000-4000-ffff00000000001b",
       "room": "Room 2",
@@ -16802,7 +16617,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group",
       "unit_of_measurement": null
@@ -16816,7 +16631,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -16864,7 +16678,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -16944,7 +16758,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Speaker configuration",
-      "icon": "mdi:speaker",
       "platform": "loxone",
       "raw": 6659,
       "room": "Room 2",
@@ -16987,7 +16800,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_configuration",
       "unit_of_measurement": null
@@ -17000,7 +16813,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "volume",
@@ -17038,7 +16850,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -17122,7 +16934,6 @@
         "airplay"
       ],
       "friendly_name": "AudioZoneV2 11 Disabled features",
-      "icon": "mdi:cancel",
       "platform": "loxone",
       "raw": 3,
       "room": "Room 2",
@@ -17159,7 +16970,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "disabled_features",
       "unit_of_measurement": null
@@ -17172,7 +16983,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Group",
-      "icon": "mdi:speaker-multiple",
       "platform": "loxone",
       "player_group": "1f00001b-0000-4000-ffff00000000001b",
       "room": "Room 2",
@@ -17215,7 +17025,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group",
       "unit_of_measurement": null
@@ -17229,7 +17039,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -17277,7 +17086,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -17357,7 +17166,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Speaker configuration",
-      "icon": "mdi:speaker",
       "platform": "loxone",
       "raw": 6402,
       "room": "Room 2",
@@ -17399,7 +17207,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:speaker",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speaker_configuration",
       "unit_of_measurement": null
@@ -17412,7 +17220,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "volume",
@@ -17450,7 +17257,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -17606,7 +17413,6 @@
       "category": "Category 2",
       "device_type": "Jalousie",
       "friendly_name": "Jalousie 1 Info",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "room": "Room 9",
       "state_key": "infoText",
@@ -17643,7 +17449,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "info",
       "unit_of_measurement": null
@@ -17697,7 +17503,6 @@
       "category": "Category 2",
       "device_type": "Jalousie",
       "friendly_name": "Jalousie 1 Target position",
-      "icon": "mdi:target",
       "platform": "loxone",
       "room": "Room 9",
       "state_key": "targetPosition",
@@ -17735,7 +17540,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:target",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "target_position",
       "unit_of_measurement": "%"
@@ -17748,7 +17553,6 @@
       "category": "Category 1",
       "device_type": "LightControllerV2",
       "friendly_name": "LightControllerV2 1 Active moods",
-      "icon": "mdi:lightbulb-multiple",
       "mood_ids": [],
       "platform": "loxone",
       "room": "Room 9",
@@ -17785,7 +17589,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lightbulb-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active_moods",
       "unit_of_measurement": null
@@ -17800,7 +17604,6 @@
       "device_type": "LightControllerV2",
       "friendly_name": "LightControllerV2 1 Daylight",
       "from": null,
-      "icon": "mdi:weather-sunset",
       "platform": "loxone",
       "room": "Room 9",
       "until": null,
@@ -17837,7 +17640,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:weather-sunset",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "daylight",
       "unit_of_measurement": null
@@ -18060,7 +17863,6 @@
       "device_class": "timestamp",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Active since",
-      "icon": "mdi:motion-sensor",
       "platform": "loxone",
       "room": "Room 3",
       "state_key": "activeSince",
@@ -18097,7 +17899,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:motion-sensor",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active_since",
       "unit_of_measurement": null
@@ -18111,7 +17913,6 @@
       "device_class": "timestamp",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Active until",
-      "icon": "mdi:timer-sand",
       "platform": "loxone",
       "room": "Room 3",
       "state_key": "activeUntil",
@@ -18148,7 +17949,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:timer-sand",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active_until",
       "unit_of_measurement": null
@@ -18161,7 +17962,6 @@
       "category": "Category 5",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Lock reason",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "room": "Room 3",
       "state_key": "infoText",
@@ -18198,7 +17998,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "lock_reason",
       "unit_of_measurement": null
@@ -18212,7 +18012,6 @@
       "device_class": "timestamp",
       "device_type": "PresenceDetector",
       "friendly_name": "PresenceDetector 1 Locked until",
-      "icon": "mdi:lock-clock",
       "platform": "loxone",
       "room": "Room 3",
       "state_key": "lockedUntil",
@@ -18249,7 +18048,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:lock-clock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "locked_until",
       "unit_of_measurement": null
@@ -18307,7 +18106,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Current status",
-      "icon": "mdi:thermostat",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "currentStatus",
@@ -18339,7 +18137,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:thermostat",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_status",
       "unit_of_measurement": null
@@ -18352,7 +18150,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Cooling demand",
-      "icon": "mdi:snowflake",
       "platform": "loxone",
       "room": "Room 1",
       "state_class": "measurement",
@@ -18388,7 +18185,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:snowflake",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "cooling_demand",
       "unit_of_measurement": "%"
@@ -18401,7 +18198,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Heating demand",
-      "icon": "mdi:fire",
       "platform": "loxone",
       "room": "Room 1",
       "state_class": "measurement",
@@ -18437,7 +18233,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fire",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "heating_demand",
       "unit_of_measurement": "%"
@@ -18798,7 +18594,6 @@
       "device_class": "enum",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Stage",
-      "icon": "mdi:stairs",
       "options": [
         "off",
         "first_stage",
@@ -18841,7 +18636,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:stairs",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stage",
       "unit_of_measurement": null
@@ -19438,7 +19233,6 @@
       "category": "Category 10",
       "device_type": "EFM",
       "friendly_name": "EFM 1 CO2 factor",
-      "icon": "mdi:molecule-co2",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "CO2",
@@ -19471,7 +19265,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:molecule-co2",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "co2_factor",
       "unit_of_measurement": "kg/kWh"
@@ -19484,7 +19278,6 @@
       "category": "Category 10",
       "device_type": "EFM",
       "friendly_name": "EFM 1 Export price",
-      "icon": "mdi:cash-plus",
       "platform": "loxone",
       "room": "Room 1",
       "state_class": "measurement",
@@ -19519,7 +19312,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cash-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "export_price",
       "unit_of_measurement": null
@@ -19581,7 +19374,6 @@
       "category": "Category 10",
       "device_type": "EFM",
       "friendly_name": "EFM 1 Import price",
-      "icon": "mdi:cash-minus",
       "platform": "loxone",
       "room": "Room 1",
       "state_class": "measurement",
@@ -19616,7 +19408,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cash-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "import_price",
       "unit_of_measurement": null
@@ -19777,7 +19569,6 @@
       "device_class": "power",
       "device_type": "Wallbox2",
       "friendly_name": "Wallbox2 1 Power",
-      "icon": "mdi:ev-station",
       "platform": "loxone",
       "room": "Room 6",
       "state_class": "measurement",
@@ -19813,7 +19604,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "power",
-      "original_icon": "mdi:ev-station",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "power",
       "unit_of_measurement": "kW"
@@ -19826,7 +19617,6 @@
       "category": "Category 10",
       "device_type": "Wallbox2",
       "friendly_name": "Wallbox2 1 Price per hour",
-      "icon": "mdi:cash-clock",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "pricePerHour",
@@ -19858,7 +19648,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cash-clock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "price_per_hour",
       "unit_of_measurement": null
@@ -19871,7 +19661,6 @@
       "category": "Category 10",
       "device_type": "Wallbox2",
       "friendly_name": "Wallbox2 1 Price per kWh",
-      "icon": "mdi:cash",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "pricePerkWh",
@@ -19903,7 +19692,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cash",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "price_per_kwh",
       "unit_of_measurement": null
@@ -19917,7 +19706,6 @@
       "device_class": "energy",
       "device_type": "Wallbox2",
       "friendly_name": "Wallbox2 1 Session energy",
-      "icon": "mdi:car-electric",
       "platform": "loxone",
       "room": "Room 6",
       "state_class": "total",
@@ -19953,7 +19741,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "energy",
-      "original_icon": "mdi:car-electric",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "session_energy",
       "unit_of_measurement": "kWh"
@@ -20276,7 +20064,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-today",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "operating_mode",
       "unit_of_measurement": null
@@ -20289,7 +20077,6 @@
       "category": "Category 3",
       "device_type": "IRCV2Daytimer",
       "friendly_name": "IRoomControllerV2 1 IRCV2Daytimer 1f000168-0000-4000-ffff000000000168 Schedule",
-      "icon": "mdi:calendar-week",
       "platform": "loxone",
       "room": "Room 3",
       "uuid": "1f000168-0000-4000-ffff000000000168"
@@ -20325,7 +20112,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-week",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "schedule",
       "unit_of_measurement": null
@@ -20723,7 +20510,6 @@
       "device_class": "timestamp",
       "device_type": "NfcCodeTouch",
       "friendly_name": "NfcCodeTouch 1 Last access",
-      "icon": "mdi:history",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "historyDate",
@@ -20755,7 +20541,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:history",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "last_access",
       "unit_of_measurement": null
@@ -20964,7 +20750,6 @@
       "category": "Category 10",
       "device_type": "Tracker",
       "friendly_name": "PowerUnit 1 Tracker events Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f0001cb-0000-4000-ffff0000000001cb/events"
@@ -21000,7 +20785,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:format-list-numbered",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_entries",
       "unit_of_measurement": null
@@ -21065,7 +20850,6 @@
       "category": "Category 5",
       "device_type": "Tracker",
       "friendly_name": "PresenceDetector 1 Tracker sensors Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Room 3",
       "uuid": "1f00020d-0000-4000-ffff00000000020d/sensors"
@@ -21101,7 +20885,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:format-list-numbered",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_entries",
       "unit_of_measurement": null
@@ -21117,7 +20901,6 @@
       "device_type": "Pushbutton",
       "friendly_name": "Pushbutton 1 Button type",
       "has_history": 0,
-      "icon": "mdi:gesture-tap-button",
       "lockable": true,
       "options": [
         "push_button",
@@ -21160,7 +20943,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:gesture-tap-button",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "button_type",
       "unit_of_measurement": null
@@ -21174,7 +20957,6 @@
       "device_class": "enum",
       "device_type": "Radio",
       "friendly_name": "Radio 1 Active output",
-      "icon": "mdi:radiobox-marked",
       "options": [
         "Off",
         "Output 1",
@@ -21223,7 +21005,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:radiobox-marked",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active_output",
       "unit_of_measurement": null
@@ -21236,7 +21018,6 @@
       "category": "Category 6",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Alarm cause",
-      "icon": "mdi:alert",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "alarmCause",
@@ -21268,7 +21049,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_cause",
       "unit_of_measurement": null
@@ -21282,7 +21063,6 @@
       "device_class": "enum",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Alarm level",
-      "icon": "mdi:fire-alert",
       "options": [
         "none",
         "pre_alarm",
@@ -21325,7 +21105,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:fire-alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_level",
       "unit_of_measurement": null
@@ -21339,7 +21119,6 @@
       "device_class": "enum",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Next alarm level",
-      "icon": "mdi:stairs-up",
       "options": [
         "none",
         "silent",
@@ -21390,7 +21169,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:stairs-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_alarm_level",
       "unit_of_measurement": null
@@ -21496,7 +21275,6 @@
       "device_class": "duration",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Service mode remaining",
-      "icon": "mdi:wrench-clock",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "timeServiceMode",
@@ -21529,7 +21307,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "duration",
-      "original_icon": "mdi:wrench-clock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "service_mode_remaining",
       "unit_of_measurement": "s"
@@ -21639,7 +21417,6 @@
       "category": "Category 6",
       "device_type": "Tracker",
       "friendly_name": "SmokeAlarm 1 Tracker sensors Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Room 1",
       "uuid": "1f000216-0000-4000-ffff000000000216/sensors"
@@ -21675,7 +21452,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:format-list-numbered",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_entries",
       "unit_of_measurement": null
@@ -21732,7 +21509,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Background colour",
-      "icon": "mdi:palette",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "backgroundColor",
@@ -21764,7 +21540,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:palette",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "background_colour",
       "unit_of_measurement": null
@@ -21974,7 +21750,6 @@
       "device_class": "timestamp",
       "device_type": "Ventilation",
       "friendly_name": "Ventilation 1 Override until",
-      "icon": "mdi:timer-outline",
       "platform": "loxone",
       "room": "Room 3",
       "state_key": "overwriteUntil",
@@ -22006,7 +21781,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:timer-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "override_until",
       "unit_of_measurement": null
@@ -22019,7 +21794,6 @@
       "category": "Category 3",
       "device_type": "Ventilation",
       "friendly_name": "Ventilation 1 Speed",
-      "icon": "mdi:fan",
       "platform": "loxone",
       "room": "Room 3",
       "state_class": "measurement",
@@ -22055,7 +21829,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "speed",
       "unit_of_measurement": "%"
@@ -22472,7 +22246,6 @@
       "category": "Category 10",
       "device_type": "Tracker",
       "friendly_name": "Wallbox2 1 Tracker history Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Room 6",
       "uuid": "1f00026e-0000-4000-ffff00000000026e/history"
@@ -22508,7 +22281,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:format-list-numbered",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_entries",
       "unit_of_measurement": null
@@ -22712,7 +22485,6 @@
       "category": "Category 10",
       "device_type": "WallboxManager",
       "friendly_name": "WallboxManager 1 Current price",
-      "icon": "mdi:cash",
       "platform": "loxone",
       "room": "Room 7",
       "state_class": "measurement",
@@ -22747,7 +22519,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cash",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_price",
       "unit_of_measurement": null
@@ -22805,7 +22577,6 @@
       "device_class": "power",
       "device_type": "WallboxManager",
       "friendly_name": "WallboxManager 1 Used power",
-      "icon": "mdi:ev-station",
       "platform": "loxone",
       "room": "Room 7",
       "state_class": "measurement",
@@ -22841,7 +22612,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "power",
-      "original_icon": "mdi:ev-station",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "used_power",
       "unit_of_measurement": "kW"
@@ -22854,7 +22625,6 @@
       "category": "Category 10",
       "device_type": "WallboxManager",
       "friendly_name": "WallboxManager 1 Wallboxes",
-      "icon": "mdi:ev-station",
       "platform": "loxone",
       "room": "Room 7",
       "uuid": "1f00026f-0000-4000-ffff00000000026f",
@@ -22886,7 +22656,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:ev-station",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "wallboxes",
       "unit_of_measurement": null
@@ -24245,7 +24015,6 @@
     "attributes": {
       "device_class": "timestamp",
       "friendly_name": "PyLoxone Test Miniserver Loxone Last Keep Alive Message",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -24275,7 +24044,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_last_keep_alive_message",
       "unit_of_measurement": null
@@ -24286,7 +24055,6 @@
   {
     "attributes": {
       "friendly_name": "PyLoxone Test Miniserver Loxone Notifications",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -24316,7 +24084,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_notifications",
       "unit_of_measurement": null
@@ -24326,8 +24094,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Time server",
-      "icon": "mdi:clock-check-outline"
+      "friendly_name": "PyLoxone Test Miniserver Time server"
     },
     "device": {
       "entry_type": "None",
@@ -24355,9 +24122,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:clock-check-outline",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "time_server",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -24365,8 +24132,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Time zone offset",
-      "icon": "mdi:map-clock-outline"
+      "friendly_name": "PyLoxone Test Miniserver Time zone offset"
     },
     "device": {
       "entry_type": "None",
@@ -24394,9 +24160,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:map-clock-outline",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "time_zone_offset",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -24404,8 +24170,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Update channel",
-      "icon": "mdi:update"
+      "friendly_name": "PyLoxone Test Miniserver Update channel"
     },
     "device": {
       "entry_type": "None",
@@ -24433,9 +24198,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:update",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "update_channel",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -24446,7 +24211,6 @@
       "category": "Category 8",
       "device_type": "IntercomV2",
       "friendly_name": "IntercomV2 1 IP address",
-      "icon": "mdi:ip-network",
       "platform": "loxone",
       "room": "Room 7",
       "uuid": "1f000173-0000-4000-ffff000000000173"
@@ -24482,9 +24246,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:ip-network",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "ip_address",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -24495,7 +24259,6 @@
       "category": "Category 8",
       "device_type": "IntercomV2",
       "friendly_name": "IntercomV2 1 Device name",
-      "icon": "mdi:tag",
       "platform": "loxone",
       "room": "Room 7",
       "uuid": "1f000173-0000-4000-ffff000000000173"
@@ -24531,9 +24294,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:tag",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "device_name",
       "unit_of_measurement": null
     },
     "state": "IntercomV2 2",
@@ -24595,7 +24358,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "device_status",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -24607,7 +24370,6 @@
       "device_class": "enum",
       "device_type": "IntercomV2",
       "friendly_name": "IntercomV2 1 Device type",
-      "icon": "mdi:doorbell-video",
       "options": [
         "custom",
         "intercom"
@@ -24652,9 +24414,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:doorbell-video",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "device_type",
       "unit_of_measurement": null
     },
     "state": "intercom",
@@ -24775,9 +24537,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:chip",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "firmware",
       "unit_of_measurement": null
     },
     "state": null,
@@ -24829,7 +24591,6 @@
       "category": "Category 8",
       "device_type": "IntercomV2",
       "friendly_name": "IntercomV2 1 Serial number",
-      "icon": "mdi:barcode",
       "platform": "loxone",
       "room": "Room 7",
       "uuid": "1f000173-0000-4000-ffff000000000173"
@@ -24865,9 +24626,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:barcode",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "serial_number",
       "unit_of_measurement": null
     },
     "state": "504F94000002",
@@ -24878,7 +24639,6 @@
       "category": "Category 6",
       "device_type": "Alarm",
       "friendly_name": "Alarm 1 Motion detection",
-      "icon": "mdi:motion-sensor",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "disabledMove",
@@ -24910,7 +24670,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:motion-sensor",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "motion_detection",
       "unit_of_measurement": null
@@ -24923,7 +24683,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 10 Bluetooth",
-      "icon": "mdi:bluetooth",
       "platform": "loxone",
       "room": "Room 9",
       "state_key": "bluetooth",
@@ -24960,7 +24719,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bluetooth",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bluetooth",
       "unit_of_measurement": null
@@ -24970,8 +24729,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "AudioZoneV2 10 Loudness",
-      "icon": "mdi:equalizer"
+      "friendly_name": "AudioZoneV2 10 Loudness"
     },
     "device": {
       "entry_type": "None",
@@ -25004,7 +24762,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:equalizer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loudness",
       "unit_of_measurement": null
@@ -25017,7 +24775,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 7 Bluetooth",
-      "icon": "mdi:bluetooth",
       "platform": "loxone",
       "room": "Room 6",
       "state_key": "bluetooth",
@@ -25054,7 +24811,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bluetooth",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bluetooth",
       "unit_of_measurement": null
@@ -25064,8 +24821,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "AudioZoneV2 7 Loudness",
-      "icon": "mdi:equalizer"
+      "friendly_name": "AudioZoneV2 7 Loudness"
     },
     "device": {
       "entry_type": "None",
@@ -25098,7 +24854,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:equalizer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loudness",
       "unit_of_measurement": null
@@ -25111,7 +24867,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 9 Bluetooth",
-      "icon": "mdi:bluetooth",
       "platform": "loxone",
       "room": "Room 8",
       "state_key": "bluetooth",
@@ -25148,7 +24903,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bluetooth",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bluetooth",
       "unit_of_measurement": null
@@ -25158,8 +24913,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "AudioZoneV2 9 Loudness",
-      "icon": "mdi:equalizer"
+      "friendly_name": "AudioZoneV2 9 Loudness"
     },
     "device": {
       "entry_type": "None",
@@ -25192,7 +24946,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:equalizer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loudness",
       "unit_of_measurement": null
@@ -25205,7 +24959,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 4 Bluetooth",
-      "icon": "mdi:bluetooth",
       "platform": "loxone",
       "room": "Room 4",
       "state_key": "bluetooth",
@@ -25242,7 +24995,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bluetooth",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bluetooth",
       "unit_of_measurement": null
@@ -25252,8 +25005,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "AudioZoneV2 4 Loudness",
-      "icon": "mdi:equalizer"
+      "friendly_name": "AudioZoneV2 4 Loudness"
     },
     "device": {
       "entry_type": "None",
@@ -25286,7 +25038,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:equalizer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loudness",
       "unit_of_measurement": null
@@ -25299,7 +25051,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 6 Bluetooth",
-      "icon": "mdi:bluetooth",
       "platform": "loxone",
       "room": "Room 5",
       "state_key": "bluetooth",
@@ -25336,7 +25087,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bluetooth",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bluetooth",
       "unit_of_measurement": null
@@ -25346,8 +25097,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "AudioZoneV2 6 Loudness",
-      "icon": "mdi:equalizer"
+      "friendly_name": "AudioZoneV2 6 Loudness"
     },
     "device": {
       "entry_type": "None",
@@ -25380,7 +25130,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:equalizer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loudness",
       "unit_of_measurement": null
@@ -25393,7 +25143,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 1 Bluetooth",
-      "icon": "mdi:bluetooth",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "bluetooth",
@@ -25430,7 +25179,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bluetooth",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bluetooth",
       "unit_of_measurement": null
@@ -25440,8 +25189,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "AudioZoneV2 1 Loudness",
-      "icon": "mdi:equalizer"
+      "friendly_name": "AudioZoneV2 1 Loudness"
     },
     "device": {
       "entry_type": "None",
@@ -25474,7 +25222,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:equalizer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loudness",
       "unit_of_measurement": null
@@ -25487,7 +25235,6 @@
       "category": "Category 4",
       "device_type": "AudioZoneV2",
       "friendly_name": "AudioZoneV2 11 Bluetooth",
-      "icon": "mdi:bluetooth",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "bluetooth",
@@ -25524,7 +25271,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bluetooth",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bluetooth",
       "unit_of_measurement": null
@@ -25534,8 +25281,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "AudioZoneV2 11 Loudness",
-      "icon": "mdi:equalizer"
+      "friendly_name": "AudioZoneV2 11 Loudness"
     },
     "device": {
       "entry_type": "None",
@@ -25568,7 +25314,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:equalizer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loudness",
       "unit_of_measurement": null
@@ -25581,7 +25327,6 @@
       "category": "Category 2",
       "device_type": "Jalousie",
       "friendly_name": "Jalousie 1 Automatic",
-      "icon": "mdi:weather-sunny",
       "platform": "loxone",
       "room": "Room 9",
       "state_key": "autoActive",
@@ -25618,7 +25363,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:weather-sunny",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "automatic",
       "unit_of_measurement": null
@@ -25631,7 +25376,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Emergency heat",
-      "icon": "mdi:fire-alert",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "emergencyOverride",
@@ -25663,7 +25407,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fire-alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "emergency_heat",
       "unit_of_measurement": null
@@ -25676,7 +25420,6 @@
       "category": "Category 3",
       "device_type": "ClimateControllerUS",
       "friendly_name": "ClimateControllerUS 1 Fan",
-      "icon": "mdi:fan",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "fan",
@@ -25708,7 +25451,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "fan",
       "unit_of_measurement": null
@@ -25854,7 +25597,6 @@
       "category": "Category 6",
       "device_type": "SmokeAlarm",
       "friendly_name": "SmokeAlarm 1 Service mode",
-      "icon": "mdi:wrench",
       "platform": "loxone",
       "room": "Room 1",
       "state_key": "timeServiceMode",
@@ -25886,7 +25628,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:wrench",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "service_mode",
       "unit_of_measurement": null
@@ -25937,7 +25679,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Automatic brightness",
-      "icon": "mdi:brightness-auto",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "useAutoBrightness",
@@ -25969,7 +25710,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-auto",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "automatic_brightness",
       "unit_of_measurement": null
@@ -25982,7 +25723,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Display",
-      "icon": "mdi:monitor",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "isDisplayOn",
@@ -26014,7 +25754,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:monitor",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "display",
       "unit_of_measurement": null
@@ -26027,7 +25767,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Do not disturb",
-      "icon": "mdi:minus-circle",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "isDoNotDisturbActive",
@@ -26059,7 +25798,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:minus-circle",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "do_not_disturb",
       "unit_of_measurement": null
@@ -26072,7 +25811,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Eco",
-      "icon": "mdi:leaf",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "isInEco",
@@ -26104,7 +25842,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:leaf",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "eco",
       "unit_of_measurement": null
@@ -26117,7 +25855,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Inputs disabled",
-      "icon": "mdi:lock",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "areInputsDisabled",
@@ -26149,7 +25886,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "inputs_disabled",
       "unit_of_measurement": null
@@ -26162,7 +25899,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Night mode",
-      "icon": "mdi:weather-night",
       "platform": "loxone",
       "room": "Room 2",
       "state_key": "isInNightMode",
@@ -26194,7 +25930,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:weather-night",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "night_mode",
       "unit_of_measurement": null
@@ -26207,7 +25943,6 @@
       "collection_status": "off",
       "dropped_queue": 0,
       "friendly_name": "Audio diagnostics",
-      "icon": "mdi:bug-outline",
       "pending_preference": null,
       "preference_restart_risk": false,
       "retention_hours": 24,
@@ -26224,7 +25959,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bug-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "audio_diagnostics",
       "unit_of_measurement": null
@@ -26234,8 +25969,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "IntercomV2 1 Live video on bell",
-      "icon": "mdi:video"
+      "friendly_name": "IntercomV2 1 Live video on bell"
     },
     "device": {
       "entry_type": "None",
@@ -26268,9 +26002,9 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:video",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "live_video_on_bell",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -26278,8 +26012,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "IntercomV2 1 Mute doorbell",
-      "icon": "mdi:bell-off"
+      "friendly_name": "IntercomV2 1 Mute doorbell"
     },
     "device": {
       "entry_type": "None",
@@ -26312,9 +26045,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-off",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "mute_doorbell",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -26605,7 +26338,6 @@
       "category": "Category 11",
       "device_type": "TouchDisplayController",
       "friendly_name": "TouchDisplayController 1 Background colour",
-      "icon": "mdi:palette",
       "max": 7,
       "min": 7,
       "mode": "text",
@@ -26645,7 +26377,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:palette",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "background_colour",
       "unit_of_measurement": null
@@ -26656,7 +26388,6 @@
   {
     "attributes": {
       "friendly_name": "IntercomV2 1 Voice replies",
-      "icon": "mdi:account-voice",
       "max": 255,
       "min": 0,
       "mode": "text",
@@ -26698,9 +26429,9 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-voice",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "voice_replies",
       "unit_of_measurement": null
     },
     "state": "unavailable",

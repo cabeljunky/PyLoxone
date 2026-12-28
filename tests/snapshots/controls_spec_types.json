@@ -49,7 +49,6 @@
       "category": "Comfort",
       "device_type": "AalSmartAlarm",
       "friendly_name": "AalSmartAlarm 1 Leave active",
-      "icon": "mdi:home-export-outline",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "isLeaveActive",
@@ -81,7 +80,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:home-export-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "leave_active",
       "unit_of_measurement": null
@@ -183,7 +182,6 @@
       "category": "Comfort",
       "device_type": "AlarmChain",
       "friendly_name": "AlarmChain 1 Acknowledged",
-      "icon": "mdi:check",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "activeAlarmType",
@@ -215,7 +213,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "acknowledged",
       "unit_of_measurement": null
@@ -543,7 +541,6 @@
       "category": "Comfort",
       "device_type": "CarCharger",
       "friendly_name": "CarCharger 1 Charging finished",
-      "icon": "mdi:battery-check",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "chargingFinished",
@@ -575,7 +572,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:battery-check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "charging_finished",
       "unit_of_measurement": null
@@ -588,7 +585,6 @@
       "category": "Comfort",
       "device_type": "CarCharger",
       "friendly_name": "CarCharger 1 Load management",
-      "icon": "mdi:transmission-tower",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "showLoadManagement",
@@ -620,7 +616,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:transmission-tower",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "load_management",
       "unit_of_measurement": null
@@ -947,7 +943,6 @@
       "category": "Comfort",
       "device_type": "Intercom",
       "friendly_name": "Intercom 1 Bell",
-      "icon": "mdi:bell-ring",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "bell",
@@ -979,7 +974,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell",
       "unit_of_measurement": null
@@ -1083,7 +1078,6 @@
       "category": "Comfort",
       "device_type": "MailBox",
       "friendly_name": "MailBox 1 Mail received",
-      "icon": "mdi:email",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "mailReceived",
@@ -1115,7 +1109,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:email",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mail_received",
       "unit_of_measurement": null
@@ -1172,7 +1166,6 @@
       "category": "Comfort",
       "device_type": "MailBox",
       "friendly_name": "MailBox 1 Parcel received",
-      "icon": "mdi:package-variant-closed",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "packetReceived",
@@ -1204,7 +1197,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:package-variant-closed",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "parcel_received",
       "unit_of_measurement": null
@@ -1397,7 +1390,6 @@
       "device_class": "running",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Pump",
-      "icon": "mdi:pump",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "pump",
@@ -1429,7 +1421,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "running",
-      "original_icon": "mdi:pump",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pump",
       "unit_of_measurement": null
@@ -1487,7 +1479,6 @@
       "category": "Comfort",
       "device_type": "Sauna",
       "friendly_name": "Sauna 1 Drying",
-      "icon": "mdi:weather-windy",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "drying",
@@ -1519,7 +1510,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:weather-windy",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "drying",
       "unit_of_measurement": null
@@ -1712,7 +1703,6 @@
       "category": "Comfort",
       "device_type": "SaunaVapor",
       "friendly_name": "SaunaVapor 1 Drying",
-      "icon": "mdi:weather-windy",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "drying",
@@ -1744,7 +1734,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:weather-windy",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "drying",
       "unit_of_measurement": null
@@ -1982,7 +1972,6 @@
       "category": "Comfort",
       "device_type": "SolarPumpController",
       "friendly_name": "SolarPumpController 1 Overridden by logic",
-      "icon": "mdi:link-variant",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "logicOverride",
@@ -2014,7 +2003,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:link-variant",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "overridden_by_logic",
       "unit_of_measurement": null
@@ -2114,8 +2103,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Cooling period",
-      "icon": "mdi:snowflake"
+      "friendly_name": "PyLoxone Test Miniserver Cooling period"
     },
     "device": {
       "entry_type": "None",
@@ -2143,9 +2131,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:snowflake",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cooling_period",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -2153,8 +2141,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Heating period",
-      "icon": "mdi:radiator"
+      "friendly_name": "PyLoxone Test Miniserver Heating period"
     },
     "device": {
       "entry_type": "None",
@@ -2182,9 +2169,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:radiator",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "heating_period",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -2195,7 +2182,6 @@
       "category": "Comfort",
       "device_type": "AalSmartAlarm",
       "friendly_name": "AalSmartAlarm 1 Confirm alarm",
-      "icon": "mdi:check",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0001-4000-ffff000000000000"
@@ -2226,7 +2212,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "confirm_alarm",
       "unit_of_measurement": null
@@ -2239,7 +2225,6 @@
       "category": "Comfort",
       "device_type": "AalSmartAlarm",
       "friendly_name": "AalSmartAlarm 1 Start drill",
-      "icon": "mdi:bell-ring-outline",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0001-4000-ffff000000000000"
@@ -2270,7 +2255,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_drill",
       "unit_of_measurement": null
@@ -2283,7 +2268,6 @@
       "category": "Comfort",
       "device_type": "AalSmartAlarm",
       "friendly_name": "AalSmartAlarm 1 Enable",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0001-4000-ffff000000000000"
@@ -2314,7 +2298,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "enable",
       "unit_of_measurement": null
@@ -2327,7 +2311,6 @@
       "category": "Comfort",
       "device_type": "AlarmChain",
       "friendly_name": "AlarmChain 1 Acknowledge",
-      "icon": "mdi:alarm-off",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0002-4000-ffff000000000000"
@@ -2358,7 +2341,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "acknowledge",
       "unit_of_measurement": null
@@ -2371,7 +2354,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Music Server standby",
-      "icon": "mdi:power-sleep",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0003-4000-ffff000000000000"
@@ -2402,7 +2384,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:power-sleep",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "music_server_standby",
       "unit_of_measurement": null
@@ -2415,7 +2397,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Wake Music Server",
-      "icon": "mdi:power",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0003-4000-ffff000000000000"
@@ -2446,7 +2427,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:power",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "wake_music_server",
       "unit_of_measurement": null
@@ -2503,7 +2484,6 @@
       "category": "Comfort",
       "device_type": "Hourcounter",
       "friendly_name": "Hourcounter 1 Reset maintenance",
-      "icon": "mdi:wrench-check",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0008-4000-ffff000000000000"
@@ -2534,7 +2514,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:wrench-check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "reset_maintenance",
       "unit_of_measurement": null
@@ -2547,7 +2527,6 @@
       "category": "Comfort",
       "device_type": "Hourcounter",
       "friendly_name": "Hourcounter 1 Reset all",
-      "icon": "mdi:restore",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0008-4000-ffff000000000000"
@@ -2578,7 +2557,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:restore",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "reset_all",
       "unit_of_measurement": null
@@ -2591,7 +2570,6 @@
       "category": "Comfort",
       "device_type": "Intercom",
       "friendly_name": "Intercom 1 Dismiss ringing",
-      "icon": "mdi:bell-cancel",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "bell",
@@ -2623,7 +2601,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-cancel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "dismiss_ringing",
       "unit_of_measurement": null
@@ -2636,7 +2614,6 @@
       "category": "Comfort",
       "device_type": "Irrigation",
       "friendly_name": "Irrigation 1 Start",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000b-4000-ffff000000000000"
@@ -2667,7 +2644,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start",
       "unit_of_measurement": null
@@ -2680,7 +2657,6 @@
       "category": "Comfort",
       "device_type": "Irrigation",
       "friendly_name": "Irrigation 1 Start (ignore rain)",
-      "icon": "mdi:play-circle",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000b-4000-ffff000000000000"
@@ -2711,7 +2687,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play-circle",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_ignore_rain",
       "unit_of_measurement": null
@@ -2724,7 +2700,6 @@
       "category": "Comfort",
       "device_type": "Irrigation",
       "friendly_name": "Irrigation 1 Stop",
-      "icon": "mdi:stop",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000b-4000-ffff000000000000"
@@ -2755,7 +2730,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:stop",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop",
       "unit_of_measurement": null
@@ -2768,7 +2743,6 @@
       "category": "Comfort",
       "device_type": "MailBox",
       "friendly_name": "MailBox 1 Confirm mail",
-      "icon": "mdi:email-check",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000d-4000-ffff000000000000"
@@ -2799,7 +2773,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:email-check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "confirm_mail",
       "unit_of_measurement": null
@@ -2812,7 +2786,6 @@
       "category": "Comfort",
       "device_type": "MailBox",
       "friendly_name": "MailBox 1 Confirm parcel",
-      "icon": "mdi:package-check",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000d-4000-ffff000000000000"
@@ -2843,7 +2816,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:package-check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "confirm_parcel",
       "unit_of_measurement": null
@@ -2856,7 +2829,6 @@
       "category": "Comfort",
       "device_type": "MailBox",
       "friendly_name": "MailBox 1 Enable notifications",
-      "icon": "mdi:bell-ring",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000d-4000-ffff000000000000"
@@ -2887,7 +2859,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-ring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "enable_notifications",
       "unit_of_measurement": null
@@ -2900,7 +2872,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Acknowledge error",
-      "icon": "mdi:alert-remove",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "error",
@@ -2932,7 +2903,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alert-remove",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "acknowledge_error",
       "unit_of_measurement": null
@@ -2945,7 +2916,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Start backwash",
-      "icon": "mdi:backup-restore",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000e-4000-ffff000000000000"
@@ -2976,7 +2946,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:backup-restore",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_backwash",
       "unit_of_measurement": null
@@ -2989,7 +2959,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Child lock off",
-      "icon": "mdi:lock-open",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000e-4000-ffff000000000000"
@@ -3020,7 +2989,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock-open",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "child_lock_off",
       "unit_of_measurement": null
@@ -3033,7 +3002,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Child lock on",
-      "icon": "mdi:lock",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000e-4000-ffff000000000000"
@@ -3064,7 +3032,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "child_lock_on",
       "unit_of_measurement": null
@@ -3077,7 +3045,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Start circulate",
-      "icon": "mdi:sync",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000e-4000-ffff000000000000"
@@ -3108,7 +3075,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:sync",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_circulate",
       "unit_of_measurement": null
@@ -3207,7 +3174,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Start drain",
-      "icon": "mdi:water-pump",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000e-4000-ffff000000000000"
@@ -3238,7 +3204,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:water-pump",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_drain",
       "unit_of_measurement": null
@@ -3251,7 +3217,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Start filter",
-      "icon": "mdi:filter",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000e-4000-ffff000000000000"
@@ -3282,7 +3247,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:filter",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_filter",
       "unit_of_measurement": null
@@ -3295,7 +3260,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Reset",
-      "icon": "mdi:restart",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-000e-4000-ffff000000000000"
@@ -3326,7 +3290,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:restart",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "reset",
       "unit_of_measurement": null
@@ -3339,7 +3303,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Skip delay",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "delayTime",
@@ -3371,7 +3334,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "skip_delay",
       "unit_of_measurement": null
@@ -3384,7 +3347,6 @@
       "category": "Comfort",
       "device_type": "Sauna",
       "friendly_name": "Sauna 1 Next phase",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0010-4000-ffff000000000000"
@@ -3415,7 +3377,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_phase",
       "unit_of_measurement": null
@@ -3428,7 +3390,6 @@
       "category": "Comfort",
       "device_type": "Sauna",
       "friendly_name": "Sauna 1 On at target temperature",
-      "icon": "mdi:hot-tub",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0010-4000-ffff000000000000"
@@ -3459,7 +3420,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:hot-tub",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "on_at_target_temperature",
       "unit_of_measurement": null
@@ -3472,7 +3433,6 @@
       "category": "Comfort",
       "device_type": "Sauna",
       "friendly_name": "Sauna 1 Start timer",
-      "icon": "mdi:timer-sand",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0010-4000-ffff000000000000"
@@ -3503,7 +3463,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:timer-sand",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_timer",
       "unit_of_measurement": null
@@ -3516,7 +3476,6 @@
       "category": "Comfort",
       "device_type": "SaunaVapor",
       "friendly_name": "SaunaVapor 1 Next phase",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0011-4000-ffff000000000000"
@@ -3547,7 +3506,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_phase",
       "unit_of_measurement": null
@@ -3560,7 +3519,6 @@
       "category": "Comfort",
       "device_type": "SaunaVapor",
       "friendly_name": "SaunaVapor 1 On at target temperature",
-      "icon": "mdi:hot-tub",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0011-4000-ffff000000000000"
@@ -3591,7 +3549,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:hot-tub",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "on_at_target_temperature",
       "unit_of_measurement": null
@@ -3604,7 +3562,6 @@
       "category": "Comfort",
       "device_type": "SaunaVapor",
       "friendly_name": "SaunaVapor 1 Start timer",
-      "icon": "mdi:timer-sand",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0011-4000-ffff000000000000"
@@ -3635,7 +3592,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:timer-sand",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_timer",
       "unit_of_measurement": null
@@ -3648,7 +3605,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Go to start screen",
-      "icon": "mdi:home",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "5bec0000-0017-4000-ffff000000000000"
@@ -3679,7 +3635,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:home",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "go_to_start_screen",
       "unit_of_measurement": null
@@ -3689,8 +3645,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Operating mode schedule",
-      "icon": "mdi:calendar-clock"
+      "friendly_name": "PyLoxone Test Miniserver Operating mode schedule"
     },
     "device": {
       "entry_type": "None",
@@ -3718,9 +3673,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-clock",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "operating_mode_schedule",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -3903,7 +3858,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Alarm volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -3945,7 +3899,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -3958,7 +3912,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Bell volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -4000,7 +3953,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -4013,7 +3966,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Buzzer volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -4055,7 +4007,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
@@ -4068,7 +4020,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Default volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -4110,7 +4061,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "default_volume",
       "unit_of_measurement": "%"
@@ -4123,7 +4074,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Group volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -4165,7 +4115,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "group_volume",
       "unit_of_measurement": "%"
@@ -4178,7 +4128,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 TTS volume",
-      "icon": "mdi:volume-medium",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -4220,7 +4169,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-medium",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "tts_volume",
       "unit_of_measurement": "%"
@@ -4234,7 +4183,6 @@
       "device_class": "power",
       "device_type": "CarCharger",
       "friendly_name": "CarCharger 1 Charging limit",
-      "icon": "mdi:speedometer",
       "max": 22,
       "min": 0,
       "mode": "box",
@@ -4276,7 +4224,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "power",
-      "original_icon": "mdi:speedometer",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "charging_limit",
       "unit_of_measurement": "kW"
@@ -5019,7 +4967,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Swimming machine",
-      "icon": "mdi:swim",
       "max": 1,
       "min": 0,
       "mode": "auto",
@@ -5060,7 +5007,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:swim",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "swimming_machine",
       "unit_of_measurement": null
@@ -5403,7 +5350,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Alarm volume",
-      "icon": "mdi:alarm",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -5445,7 +5391,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
@@ -5513,7 +5459,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Bell volume",
-      "icon": "mdi:bell",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -5555,7 +5500,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "bell_volume",
       "unit_of_measurement": "%"
@@ -5568,7 +5513,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Brightness",
-      "icon": "mdi:brightness-6",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -5610,7 +5554,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-6",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "brightness",
       "unit_of_measurement": "%"
@@ -5623,7 +5567,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Screensaver brightness",
-      "icon": "mdi:brightness-4",
       "max": 100,
       "min": 0,
       "mode": "auto",
@@ -5665,7 +5608,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-4",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "screensaver_brightness",
       "unit_of_measurement": "%"
@@ -5731,7 +5674,6 @@
       "category": "Comfort",
       "device_type": "CarCharger",
       "friendly_name": "CarCharger 1 Limit mode",
-      "icon": "mdi:tune",
       "options": [
         "Maximum",
         "Manual"
@@ -5772,7 +5714,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:tune",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "limit_mode",
       "unit_of_measurement": null
@@ -5785,7 +5727,6 @@
       "category": "Comfort",
       "device_type": "CarCharger",
       "friendly_name": "CarCharger 1 Profile",
-      "icon": "mdi:account-switch",
       "options": [
         "Profile 1",
         "Profile 2"
@@ -5825,7 +5766,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-switch",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "profile",
       "unit_of_measurement": null
@@ -5838,7 +5779,6 @@
       "category": "Comfort",
       "device_type": "Irrigation",
       "friendly_name": "Irrigation 1 Zone",
-      "icon": "mdi:sprinkler-variant",
       "options": [
         "Off",
         "Zone 1",
@@ -5896,7 +5836,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:sprinkler-variant",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "zone",
       "unit_of_measurement": null
@@ -6351,7 +6291,6 @@
       "category": "Comfort",
       "device_type": "AlarmChain",
       "friendly_name": "AlarmChain 1 Active alarm",
-      "icon": "mdi:alarm-light",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "activeAlarmText",
@@ -6383,7 +6322,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:alarm-light",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active_alarm",
       "unit_of_measurement": null
@@ -6396,7 +6335,6 @@
       "category": "Comfort",
       "device_type": "AlarmChain",
       "friendly_name": "AlarmChain 1 Iterations",
-      "icon": "mdi:counter",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "measurement",
@@ -6431,7 +6369,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:counter",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "iterations",
       "unit_of_measurement": null
@@ -6625,7 +6563,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Maximum volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "maxVolume",
@@ -6658,7 +6595,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
@@ -7026,7 +6963,6 @@
       "category": "Comfort",
       "device_type": "EnergyManager",
       "friendly_name": "EnergyManager 1 Battery input",
-      "icon": "mdi:battery",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "measurement",
@@ -7061,7 +6997,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:battery",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "battery_input",
       "unit_of_measurement": null
@@ -7221,7 +7157,6 @@
       "category": "Comfort",
       "device_type": "Fronius",
       "friendly_name": "Fronius 1 Earnings today",
-      "icon": "mdi:cash",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "total",
@@ -7256,7 +7191,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cash",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "earnings_today",
       "unit_of_measurement": null
@@ -7853,7 +7788,6 @@
       "device_class": "enum",
       "device_type": "Hourcounter",
       "friendly_name": "Hourcounter 1 Display unit",
-      "icon": "mdi:ruler",
       "options": [
         "seconds",
         "minutes",
@@ -7898,7 +7832,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:ruler",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "display_unit",
       "unit_of_measurement": null
@@ -7912,7 +7846,6 @@
       "device_class": "timestamp",
       "device_type": "Intercom",
       "friendly_name": "Intercom 1 Last bell",
-      "icon": "mdi:bell-badge",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "lastBellTimestamp",
@@ -7944,7 +7877,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:bell-badge",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "last_bell",
       "unit_of_measurement": null
@@ -7957,7 +7890,6 @@
       "category": "Comfort",
       "device_type": "Intercom",
       "friendly_name": "Intercom 1 Missed bells",
-      "icon": "mdi:bell-alert",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "lastBellEvents",
@@ -7989,7 +7921,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "missed_bells",
       "unit_of_measurement": null
@@ -8046,7 +7978,6 @@
       "category": "Comfort",
       "device_type": "Irrigation",
       "friendly_name": "Irrigation 1 Expected precipitation",
-      "icon": "mdi:weather-rainy",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "measurement",
@@ -8081,7 +8012,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:weather-rainy",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "expected_precipitation",
       "unit_of_measurement": null
@@ -8094,7 +8025,6 @@
       "category": "Comfort",
       "device_type": "Irrigation",
       "friendly_name": "Irrigation 1 Maximum expected precipitation",
-      "icon": "mdi:weather-pouring",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "maxExpectedPrecipitation",
@@ -8126,7 +8056,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:weather-pouring",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_expected_precipitation",
       "unit_of_measurement": null
@@ -8280,7 +8210,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Cover closed",
-      "icon": "mdi:pool",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "coverPosition",
@@ -8313,7 +8242,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pool",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "cover_closed",
       "unit_of_measurement": "%"
@@ -8375,7 +8304,6 @@
       "device_class": "enum",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Cycle",
-      "icon": "mdi:sync",
       "options": [
         "none",
         "filter",
@@ -8422,7 +8350,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:sync",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "cycle",
       "unit_of_measurement": null
@@ -8704,7 +8632,6 @@
       "device_class": "enum",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Valve position",
-      "icon": "mdi:valve",
       "options": [
         "moving",
         "filter",
@@ -8757,7 +8684,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:valve",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "valve_position",
       "unit_of_measurement": null
@@ -8770,7 +8697,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Water level",
-      "icon": "mdi:waves-arrow-up",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "measurement",
@@ -8806,7 +8732,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:waves-arrow-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "water_level",
       "unit_of_measurement": "cm"
@@ -9671,7 +9597,6 @@
       "device_class": "temperature",
       "device_type": "SolarPumpController",
       "friendly_name": "SolarPumpController 1 Collector temperature",
-      "icon": "mdi:solar-panel",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "measurement",
@@ -9707,7 +9632,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "temperature",
-      "original_icon": "mdi:solar-panel",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "collector_temperature",
       "unit_of_measurement": "\u00b0C"
@@ -9765,7 +9690,6 @@
       "category": "Comfort",
       "device_type": "StatusMonitor",
       "friendly_name": "StatusMonitor 1 Open",
-      "icon": "mdi:list-status",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "measurement",
@@ -9800,7 +9724,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:list-status",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "open",
       "unit_of_measurement": null
@@ -9813,7 +9737,6 @@
       "category": "Comfort",
       "device_type": "StatusMonitor",
       "friendly_name": "StatusMonitor 1 Closed",
-      "icon": "mdi:list-status",
       "platform": "loxone",
       "room": "Parlour",
       "state_class": "measurement",
@@ -9848,7 +9771,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:list-status",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "closed",
       "unit_of_measurement": null
@@ -9861,7 +9784,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Background image",
-      "icon": "mdi:wallpaper",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "backgroundImage",
@@ -9893,7 +9815,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:wallpaper",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "background_image",
       "unit_of_measurement": null
@@ -9950,7 +9872,6 @@
     "attributes": {
       "device_class": "timestamp",
       "friendly_name": "PyLoxone Test Miniserver Loxone Last Keep Alive Message",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -9980,7 +9901,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_last_keep_alive_message",
       "unit_of_measurement": null
@@ -9991,7 +9912,6 @@
   {
     "attributes": {
       "friendly_name": "PyLoxone Test Miniserver Loxone Notifications",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -10021,7 +9941,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_notifications",
       "unit_of_measurement": null
@@ -10032,7 +9952,6 @@
   {
     "attributes": {
       "friendly_name": "PyLoxone Test Miniserver Loxone Software Version",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -10062,7 +9981,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_software_version",
       "unit_of_measurement": null
@@ -10072,8 +9991,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Time server",
-      "icon": "mdi:clock-check-outline"
+      "friendly_name": "PyLoxone Test Miniserver Time server"
     },
     "device": {
       "entry_type": "None",
@@ -10101,9 +10019,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:clock-check-outline",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "time_server",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -10111,8 +10029,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Time zone offset",
-      "icon": "mdi:map-clock-outline"
+      "friendly_name": "PyLoxone Test Miniserver Time zone offset"
     },
     "device": {
       "entry_type": "None",
@@ -10140,9 +10057,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:map-clock-outline",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "time_zone_offset",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -10150,8 +10067,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Update channel",
-      "icon": "mdi:update"
+      "friendly_name": "PyLoxone Test Miniserver Update channel"
     },
     "device": {
       "entry_type": "None",
@@ -10179,9 +10095,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:update",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "update_channel",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -10192,7 +10108,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 AirPlay",
-      "icon": "mdi:cast-audio",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "enableAirPlay",
@@ -10224,7 +10139,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:cast-audio",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "airplay",
       "unit_of_measurement": null
@@ -10237,7 +10152,6 @@
       "category": "Comfort",
       "device_type": "AudioZone",
       "friendly_name": "AudioZone 1 Spotify Connect",
-      "icon": "mdi:spotify",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "enableSpotifyConnect",
@@ -10269,7 +10183,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:spotify",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "spotify_connect",
       "unit_of_measurement": null
@@ -10282,7 +10196,6 @@
       "category": "Comfort",
       "device_type": "CarCharger",
       "friendly_name": "CarCharger 1 Charge",
-      "icon": "mdi:ev-plug-type2",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "charging",
@@ -10314,7 +10227,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:ev-plug-type2",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "charge",
       "unit_of_measurement": null
@@ -10417,7 +10330,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Drain valve",
-      "icon": "mdi:valve-open",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "drainValve",
@@ -10449,7 +10361,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:valve-open",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "drain_valve",
       "unit_of_measurement": null
@@ -10462,7 +10374,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Eco",
-      "icon": "mdi:leaf",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "ecoActive",
@@ -10494,7 +10405,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:leaf",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "eco",
       "unit_of_measurement": null
@@ -10507,7 +10418,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Heating approved",
-      "icon": "mdi:fire",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "heatingApproved",
@@ -10539,7 +10449,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fire",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "heating_approved",
       "unit_of_measurement": null
@@ -10552,7 +10462,6 @@
       "category": "Comfort",
       "device_type": "PoolController",
       "friendly_name": "PoolController 1 Pump",
-      "icon": "mdi:pump",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "pump",
@@ -10584,7 +10493,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pump",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pump",
       "unit_of_measurement": null
@@ -10642,7 +10551,6 @@
       "category": "Comfort",
       "device_type": "Sauna",
       "friendly_name": "Sauna 1 Fan",
-      "icon": "mdi:fan",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "fan",
@@ -10674,7 +10582,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "fan",
       "unit_of_measurement": null
@@ -10732,7 +10640,6 @@
       "category": "Comfort",
       "device_type": "SaunaVapor",
       "friendly_name": "SaunaVapor 1 Fan",
-      "icon": "mdi:fan",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "fan",
@@ -10764,7 +10671,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fan",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "fan",
       "unit_of_measurement": null
@@ -10777,7 +10684,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Adaptive brightness",
-      "icon": "mdi:brightness-auto",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "useAutoBrightness",
@@ -10809,7 +10715,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-auto",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "adaptive_brightness",
       "unit_of_measurement": null
@@ -10822,7 +10728,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Ambient mode",
-      "icon": "mdi:image-filter-hdr",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "ambientMode",
@@ -10854,7 +10759,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:image-filter-hdr",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "ambient_mode",
       "unit_of_measurement": null
@@ -10867,7 +10772,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Do not disturb",
-      "icon": "mdi:minus-circle",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "isDoNotDisturbActive",
@@ -10899,7 +10803,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:minus-circle",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "do_not_disturb",
       "unit_of_measurement": null
@@ -10912,7 +10816,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Eco",
-      "icon": "mdi:leaf",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "isInEco",
@@ -10944,7 +10847,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:leaf",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "eco",
       "unit_of_measurement": null
@@ -10957,7 +10860,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Header style",
-      "icon": "mdi:page-layout-header",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "headerStyle",
@@ -10989,7 +10891,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:page-layout-header",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "header_style",
       "unit_of_measurement": null
@@ -11002,7 +10904,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Inputs disabled",
-      "icon": "mdi:lock",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "areInputsDisabled",
@@ -11034,7 +10935,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lock",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "inputs_disabled",
       "unit_of_measurement": null
@@ -11047,7 +10948,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Light mode",
-      "icon": "mdi:theme-light-dark",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "lightMode",
@@ -11079,7 +10979,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:theme-light-dark",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "light_mode",
       "unit_of_measurement": null
@@ -11092,7 +10992,6 @@
       "category": "Comfort",
       "device_type": "WallDisplayController",
       "friendly_name": "WallDisplayController 1 Screensaver shows date and weather",
-      "icon": "mdi:monitor-screenshot",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "screensaver",
@@ -11124,7 +11023,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:monitor-screenshot",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "screensaver_shows_date_and_weather",
       "unit_of_measurement": null
@@ -11137,7 +11036,6 @@
       "collection_status": "off",
       "dropped_queue": 0,
       "friendly_name": "Audio diagnostics",
-      "icon": "mdi:bug-outline",
       "pending_preference": null,
       "preference_restart_risk": false,
       "retention_hours": 24,
@@ -11154,7 +11052,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bug-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "audio_diagnostics",
       "unit_of_measurement": null

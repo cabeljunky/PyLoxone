@@ -31,6 +31,7 @@ from ...core.entity import connection_state_signal
 from ...core.const import DOMAIN
 from ...core.helpers import parse_control_lock
 from .device import intercom_devices
+from ...core.entity import TranslatedName
 
 _LOGGER = logging.getLogger(__name__)
 COMMAND_TIMEOUT = 10
@@ -83,7 +84,7 @@ def voice_replies(value):
     return [text if isinstance(text, str) else "" for text in value[:MAX_REPLIES]]
 
 
-class IntercomEntity(Entity):
+class IntercomEntity(TranslatedName, Entity):
     """Base: follows the states of one Intercom of the owning config entry."""
 
     _attr_should_poll = False

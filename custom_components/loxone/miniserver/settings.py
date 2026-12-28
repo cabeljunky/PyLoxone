@@ -24,6 +24,7 @@ from pyloxone_api.exceptions import LoxoneCommandError, LoxoneConnectionError, L
 
 from ..core.entity import connection_state_signal
 from . import operating_modes as oms
+from ..core.entity import TranslatedName
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
@@ -91,7 +92,7 @@ class MiniserverConfigCoordinator(DataUpdateCoordinator[dict[str, str | None]]):
         return data
 
 
-class MiniserverConfigSensor(CoordinatorEntity[MiniserverConfigCoordinator], SensorEntity):
+class MiniserverConfigSensor(TranslatedName, CoordinatorEntity[MiniserverConfigCoordinator], SensorEntity):
     """One setting of the Miniserver."""
 
     _attr_has_entity_name = True

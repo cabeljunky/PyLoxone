@@ -110,7 +110,8 @@ CONTROLS = spec_controls(
 - The value helpers `number`, `flag`, `text`, `loxone_time` (seconds since 2009), `unix_time`, `json_value` and `mapped({...})` convert the raw values and return `None` for anything they cannot read.
 - `extra={Platform.X: factory}` adds a hand-written factory for entities that do not fit a spec.
 - Names: give the full name (control name + suffix, as the specs do). Every `LoxoneEntity` sets `has_entity_name`; its `name` drops the device's name in front (`None` for the device's main entity), so Home Assistant shows the same friendly name and makes the same entity ID. Code that needs the full name reads `self._attr_name` (tests: `entity.full_name`), not `self.name`.
-- Translations: a name the code gives ("Online", "Position") is translated when `translations/en.json` has it under `entity.<platform>.<key>.name`; the entity then gets that `translation_key` by itself (`TRANSLATED_NAMES` in `core/entity.py`). A new name needs an entry in `en.json`, `de.json` and `nl.json` (`tests/test_entity_translations.py`). Names from the structure file are not translated.
+- Translations: a name the code gives ("Online", "Position") is translated when `translations/en.json` has it under `entity.<platform>.<key>.name`; the entity then gets that `translation_key` by itself (`TRANSLATED_NAMES` in `core/entity.py`). A new name needs an entry in `en.json`, `de.json` and `nl.json` (`tests/test_entity_translations.py`). Names from the structure file are not translated, unless one equals a name of the code. A class outside `LoxoneEntity` gets the same behaviour from the `TranslatedName` mixin.
+- Icons: the icon of an entity with a translation key is in `icons.json` (`entity.<platform>.<key>.default`, or `state` for icons per state); an `_attr_icon` in the code is then not used (`tests/test_entity_translations.py`). An entity without a translation key (a name from the structure file) keeps the icon of its code.
 
 ## Sub-controls
 

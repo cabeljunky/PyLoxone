@@ -1,6 +1,680 @@
 {
   "entity": {
+    "binary_sensor": {
+      "acknowledged": {
+        "default": "mdi:check"
+      },
+      "active": {
+        "default": "mdi:gesture-tap-button"
+      },
+      "alarm_signals_off": {
+        "default": "mdi:bell-off"
+      },
+      "bell": {
+        "default": "mdi:bell-ring"
+      },
+      "charging_finished": {
+        "default": "mdi:battery-check"
+      },
+      "confirmation_needed": {
+        "default": "mdi:alarm-note"
+      },
+      "cooling_period": {
+        "default": "mdi:snowflake"
+      },
+      "drying": {
+        "default": "mdi:weather-windy"
+      },
+      "enabled": {
+        "default": "mdi:alarm-check"
+      },
+      "green_connected": {
+        "default": "mdi:thermometer-probe"
+      },
+      "heating_period": {
+        "default": "mdi:radiator"
+      },
+      "leave_active": {
+        "default": "mdi:home-export-outline"
+      },
+      "load_management": {
+        "default": "mdi:transmission-tower"
+      },
+      "locked": {
+        "default": "mdi:lock"
+      },
+      "locked_on": {
+        "default": "mdi:lock-check"
+      },
+      "mail_received": {
+        "default": "mdi:email"
+      },
+      "nfc_available": {
+        "default": "mdi:nfc"
+      },
+      "overridden_by_logic": {
+        "default": "mdi:link-variant"
+      },
+      "parcel_received": {
+        "default": "mdi:package-variant-closed"
+      },
+      "priority": {
+        "default": "mdi:priority-high"
+      },
+      "pump": {
+        "default": "mdi:pump"
+      },
+      "ringing": {
+        "default": "mdi:bell-ring"
+      },
+      "yellow_connected": {
+        "default": "mdi:thermometer-probe"
+      }
+    },
+    "button": {
+      "acknowledge": {
+        "default": "mdi:check-circle"
+      },
+      "acknowledge_error": {
+        "default": "mdi:alert-remove"
+      },
+      "acknowledge_filter_change": {
+        "default": "mdi:air-filter"
+      },
+      "all_off": {
+        "default": "mdi:power-off"
+      },
+      "automatic_off": {
+        "default": "mdi:sun-clock-outline"
+      },
+      "automatic_on": {
+        "default": "mdi:sun-clock"
+      },
+      "cancel_cycle": {
+        "default": "mdi:stop"
+      },
+      "child_lock_off": {
+        "default": "mdi:lock-open"
+      },
+      "child_lock_on": {
+        "default": "mdi:lock"
+      },
+      "confirm_alarm": {
+        "default": "mdi:check"
+      },
+      "confirm_mail": {
+        "default": "mdi:email-check"
+      },
+      "confirm_parcel": {
+        "default": "mdi:package-check"
+      },
+      "dismiss": {
+        "default": "mdi:alarm-off"
+      },
+      "dismiss_ringing": {
+        "default": "mdi:bell-cancel"
+      },
+      "down": {
+        "default": "mdi:arrow-down"
+      },
+      "enable": {
+        "default": "mdi:play"
+      },
+      "enable_notifications": {
+        "default": "mdi:bell-ring"
+      },
+      "force_close": {
+        "default": "mdi:gate"
+      },
+      "force_open": {
+        "default": "mdi:gate-open"
+      },
+      "full_down": {
+        "default": "mdi:arrow-collapse-down"
+      },
+      "full_up": {
+        "default": "mdi:arrow-collapse-up"
+      },
+      "go_to_start_screen": {
+        "default": "mdi:home"
+      },
+      "make_active": {
+        "default": "mdi:check-circle"
+      },
+      "manage_now": {
+        "default": "mdi:refresh"
+      },
+      "music_server_standby": {
+        "default": "mdi:power-sleep"
+      },
+      "mute": {
+        "default": "mdi:volume-off"
+      },
+      "next": {
+        "default": "mdi:skip-next"
+      },
+      "next_favourite": {
+        "default": "mdi:playlist-play"
+      },
+      "next_mood": {
+        "default": "mdi:skip-next"
+      },
+      "next_output": {
+        "default": "mdi:skip-next"
+      },
+      "next_phase": {
+        "default": "mdi:skip-next"
+      },
+      "on_at_target_temperature": {
+        "default": "mdi:hot-tub"
+      },
+      "partially_open": {
+        "default": "mdi:gate-arrow-right"
+      },
+      "pause": {
+        "default": "mdi:pause"
+      },
+      "play": {
+        "default": "mdi:play"
+      },
+      "presence_off": {
+        "default": "mdi:account-off"
+      },
+      "presence_on": {
+        "default": "mdi:account-check"
+      },
+      "previous": {
+        "default": "mdi:skip-previous"
+      },
+      "previous_mood": {
+        "default": "mdi:skip-previous"
+      },
+      "previous_output": {
+        "default": "mdi:skip-previous"
+      },
+      "pulse": {
+        "default": "mdi:gesture-tap-button"
+      },
+      "pulse_daily": {
+        "default": "mdi:calendar-refresh"
+      },
+      "quit_alarm": {
+        "default": "mdi:alarm-off"
+      },
+      "reset": {
+        "default": "mdi:restart"
+      },
+      "reset_all": {
+        "default": "mdi:restore"
+      },
+      "reset_maintenance": {
+        "default": "mdi:wrench-check"
+      },
+      "shade": {
+        "default": "mdi:blinds"
+      },
+      "skip_delay": {
+        "default": "mdi:skip-next"
+      },
+      "snooze": {
+        "default": "mdi:alarm-snooze"
+      },
+      "start": {
+        "default": "mdi:play"
+      },
+      "start_backwash": {
+        "default": "mdi:backup-restore"
+      },
+      "start_circulate": {
+        "default": "mdi:sync"
+      },
+      "start_cycle": {
+        "default": "mdi:play"
+      },
+      "start_drain": {
+        "default": "mdi:water-pump"
+      },
+      "start_drill": {
+        "default": "mdi:bell-ring-outline"
+      },
+      "start_filter": {
+        "default": "mdi:filter"
+      },
+      "start_ignore_rain": {
+        "default": "mdi:play-circle"
+      },
+      "start_test_alarm": {
+        "default": "mdi:fire-alert"
+      },
+      "start_timer": {
+        "default": "mdi:timer-sand"
+      },
+      "stop": {
+        "default": "mdi:stop"
+      },
+      "stop_emergency_heat_timer": {
+        "default": "mdi:timer-off-outline"
+      },
+      "stop_fan_timer": {
+        "default": "mdi:timer-off-outline"
+      },
+      "stop_mode_timer": {
+        "default": "mdi:timer-off-outline"
+      },
+      "stop_timer": {
+        "default": "mdi:timer-stop"
+      },
+      "toggle": {
+        "default": "mdi:power"
+      },
+      "trigger_alarm": {
+        "default": "mdi:alarm-light"
+      },
+      "up": {
+        "default": "mdi:arrow-up"
+      },
+      "volume_down": {
+        "default": "mdi:volume-minus"
+      },
+      "volume_up": {
+        "default": "mdi:volume-plus"
+      },
+      "wake_music_server": {
+        "default": "mdi:power"
+      }
+    },
+    "calendar": {
+      "operating_mode_schedule": {
+        "default": "mdi:calendar-clock"
+      },
+      "schedule": {
+        "default": "mdi:calendar-clock"
+      }
+    },
+    "datetime": {
+      "emergency_heat_timer": {
+        "default": "mdi:fire-alert"
+      },
+      "fan_timer": {
+        "default": "mdi:fan-clock"
+      },
+      "mode_timer": {
+        "default": "mdi:timer-outline"
+      },
+      "one_time_pulse": {
+        "default": "mdi:calendar-clock"
+      }
+    },
+    "light": {
+      "master_brightness": {
+        "default": "mdi:brightness-6"
+      }
+    },
+    "number": {
+      "alarm_volume": {
+        "default": "mdi:alarm-light"
+      },
+      "bell_images": {
+        "default": "mdi:image-multiple"
+      },
+      "bell_volume": {
+        "default": "mdi:bell-ring"
+      },
+      "brightness": {
+        "default": "mdi:brightness-6"
+      },
+      "buzzer_volume": {
+        "default": "mdi:alarm-bell"
+      },
+      "charging_limit": {
+        "default": "mdi:speedometer"
+      },
+      "default_volume": {
+        "default": "mdi:volume-medium"
+      },
+      "display_brightness": {
+        "default": "mdi:brightness-6"
+      },
+      "green_target": {
+        "default": "mdi:thermometer-check"
+      },
+      "group_volume": {
+        "default": "mdi:volume-medium"
+      },
+      "maximum_speed_with_presence": {
+        "default": "mdi:fan"
+      },
+      "maximum_speed_without_presence": {
+        "default": "mdi:fan"
+      },
+      "maximum_volume": {
+        "default": "mdi:volume-high"
+      },
+      "minimum_speed_with_presence": {
+        "default": "mdi:fan"
+      },
+      "minimum_speed_without_presence": {
+        "default": "mdi:fan"
+      },
+      "minimum_state_of_charge": {
+        "default": "mdi:battery-arrow-down"
+      },
+      "position": {
+        "default": "mdi:brightness-percent"
+      },
+      "presence_duration": {
+        "default": "mdi:timer-cog-outline"
+      },
+      "screensaver_brightness": {
+        "default": "mdi:brightness-4"
+      },
+      "speaker_volume": {
+        "default": "mdi:volume-high"
+      },
+      "swimming_machine": {
+        "default": "mdi:swim"
+      },
+      "tts_volume": {
+        "default": "mdi:account-voice"
+      },
+      "type": {
+        "default": "mdi:shape-outline"
+      },
+      "volume": {
+        "default": "mdi:volume-high"
+      },
+      "wake_alarm_volume": {
+        "default": "mdi:volume-high"
+      },
+      "yellow_target": {
+        "default": "mdi:thermometer-check"
+      }
+    },
+    "select": {
+      "active_control": {
+        "default": "mdi:remote"
+      },
+      "limit_mode": {
+        "default": "mdi:tune"
+      },
+      "mode": {
+        "default": "mdi:thermostat-auto"
+      },
+      "mode_after_timer": {
+        "default": "mdi:timer-cog-outline"
+      },
+      "mode_after_unplugging": {
+        "default": "mdi:power-plug-off"
+      },
+      "mood": {
+        "default": "mdi:lightbulb-group"
+      },
+      "profile": {
+        "default": "mdi:account-switch"
+      },
+      "service_mode": {
+        "default": "mdi:wrench"
+      },
+      "wake_alarm_sound": {
+        "default": "mdi:music-note"
+      },
+      "zone": {
+        "default": "mdi:sprinkler-variant"
+      }
+    },
     "sensor": {
+      "active_alarm": {
+        "default": "mdi:alarm-light"
+      },
+      "active_loads": {
+        "default": "mdi:format-list-checks"
+      },
+      "active_moods": {
+        "default": "mdi:lightbulb-multiple"
+      },
+      "active_output": {
+        "default": "mdi:radiobox-marked"
+      },
+      "active_since": {
+        "default": "mdi:motion-sensor"
+      },
+      "active_until": {
+        "default": "mdi:timer-sand"
+      },
+      "alarm": {
+        "default": "mdi:bell-ring"
+      },
+      "alarm_cause": {
+        "default": "mdi:alert"
+      },
+      "alarm_level": {
+        "default": "mdi:fire-alert"
+      },
+      "background_colour": {
+        "default": "mdi:palette"
+      },
+      "background_image": {
+        "default": "mdi:wallpaper"
+      },
+      "battery_input": {
+        "default": "mdi:battery"
+      },
+      "button_type": {
+        "default": "mdi:gesture-tap-button"
+      },
+      "closed": {
+        "default": "mdi:list-status"
+      },
+      "co2_factor": {
+        "default": "mdi:molecule-co2"
+      },
+      "collector_temperature": {
+        "default": "mdi:solar-panel"
+      },
+      "cooling_demand": {
+        "default": "mdi:snowflake"
+      },
+      "cover_closed": {
+        "default": "mdi:pool"
+      },
+      "current_alarm": {
+        "default": "mdi:alarm-bell"
+      },
+      "current_price": {
+        "default": "mdi:cash"
+      },
+      "current_status": {
+        "default": "mdi:thermostat"
+      },
+      "current_volume": {
+        "default": "mdi:volume-high"
+      },
+      "cycle": {
+        "default": "mdi:sync"
+      },
+      "day_after_tomorrow": {
+        "default": "mdi:solar-power-variant"
+      },
+      "daylight": {
+        "default": "mdi:weather-sunset"
+      },
+      "device_name": {
+        "default": "mdi:tag"
+      },
+      "device_type": {
+        "default": "mdi:doorbell-video"
+      },
+      "disabled_features": {
+        "default": "mdi:cancel"
+      },
+      "display_unit": {
+        "default": "mdi:ruler"
+      },
+      "earnings_today": {
+        "default": "mdi:cash"
+      },
+      "entries": {
+        "default": "mdi:format-list-bulleted"
+      },
+      "expected_precipitation": {
+        "default": "mdi:weather-rainy"
+      },
+      "export_price": {
+        "default": "mdi:cash-plus"
+      },
+      "firmware": {
+        "default": "mdi:chip"
+      },
+      "group": {
+        "default": "mdi:speaker-multiple"
+      },
+      "heating_demand": {
+        "default": "mdi:fire"
+      },
+      "import_price": {
+        "default": "mdi:cash-minus"
+      },
+      "info": {
+        "default": "mdi:information-outline"
+      },
+      "ip_address": {
+        "default": "mdi:ip-network"
+      },
+      "iterations": {
+        "default": "mdi:counter"
+      },
+      "last_access": {
+        "default": "mdi:history"
+      },
+      "last_bell": {
+        "default": "mdi:bell-badge"
+      },
+      "limited_by": {
+        "default": "mdi:speedometer-slow"
+      },
+      "lock_reason": {
+        "default": "mdi:information-outline"
+      },
+      "locked_loads": {
+        "default": "mdi:power-plug-off"
+      },
+      "locked_until": {
+        "default": "mdi:lock-clock"
+      },
+      "loxone_last_keep_alive_message": {
+        "default": "mdi:information-outline"
+      },
+      "loxone_notifications": {
+        "default": "mdi:information-outline"
+      },
+      "loxone_software_version": {
+        "default": "mdi:information-outline"
+      },
+      "maximum_entries": {
+        "default": "mdi:format-list-numbered"
+      },
+      "maximum_expected_precipitation": {
+        "default": "mdi:weather-pouring"
+      },
+      "maximum_volume": {
+        "default": "mdi:volume-high"
+      },
+      "missed_bells": {
+        "default": "mdi:bell-alert"
+      },
+      "next_alarm": {
+        "default": "mdi:alarm"
+      },
+      "next_alarm_level": {
+        "default": "mdi:stairs-up"
+      },
+      "next_alarm_name": {
+        "default": "mdi:alarm"
+      },
+      "next_period": {
+        "default": "mdi:solar-power-variant"
+      },
+      "open": {
+        "default": "mdi:list-status"
+      },
+      "operating_mode": {
+        "default": "mdi:calendar-today"
+      },
+      "override_until": {
+        "default": "mdi:timer-outline"
+      },
+      "play_state": {
+        "default": "mdi:play-pause"
+      },
+      "position": {
+        "default": "mdi:brightness-percent"
+      },
+      "power": {
+        "default": "mdi:ev-station"
+      },
+      "price_per_hour": {
+        "default": "mdi:cash-clock"
+      },
+      "price_per_kwh": {
+        "default": "mdi:cash"
+      },
+      "schedule": {
+        "default": "mdi:calendar-week"
+      },
+      "sensor_alarms": {
+        "default": "mdi:bell-alert"
+      },
+      "serial_number": {
+        "default": "mdi:barcode"
+      },
+      "service_mode_remaining": {
+        "default": "mdi:wrench-clock"
+      },
+      "session_energy": {
+        "default": "mdi:car-electric"
+      },
+      "speaker_configuration": {
+        "default": "mdi:speaker"
+      },
+      "speed": {
+        "default": "mdi:fan"
+      },
+      "stage": {
+        "default": "mdi:stairs"
+      },
+      "start_time": {
+        "default": "mdi:clock-outline"
+      },
+      "target_position": {
+        "default": "mdi:target"
+      },
+      "time_server": {
+        "default": "mdi:clock-check-outline"
+      },
+      "time_zone_offset": {
+        "default": "mdi:map-clock-outline"
+      },
+      "today": {
+        "default": "mdi:solar-power-variant"
+      },
+      "tomorrow": {
+        "default": "mdi:solar-power-variant"
+      },
+      "update_channel": {
+        "default": "mdi:update"
+      },
+      "used_power": {
+        "default": "mdi:ev-station"
+      },
+      "valve_position": {
+        "default": "mdi:valve"
+      },
+      "wallboxes": {
+        "default": "mdi:ev-station"
+      },
+      "water_level": {
+        "default": "mdi:waves-arrow-up"
+      },
       "window_state": {
         "default": "mdi:window-closed",
         "state": {
@@ -10,6 +684,120 @@
           "locked": "mdi:lock",
           "unlocked": "mdi:lock-open-variant"
         }
+      }
+    },
+    "switch": {
+      "adaptive_brightness": {
+        "default": "mdi:brightness-auto"
+      },
+      "airplay": {
+        "default": "mdi:cast-audio"
+      },
+      "ambient_mode": {
+        "default": "mdi:image-filter-hdr"
+      },
+      "audio_diagnostics": {
+        "default": "mdi:bug-outline"
+      },
+      "automatic": {
+        "default": "mdi:weather-sunny"
+      },
+      "automatic_brightness": {
+        "default": "mdi:brightness-auto"
+      },
+      "bluetooth": {
+        "default": "mdi:bluetooth"
+      },
+      "charge": {
+        "default": "mdi:ev-plug-type2"
+      },
+      "display": {
+        "default": "mdi:monitor"
+      },
+      "display_always_on_battery": {
+        "default": "mdi:monitor"
+      },
+      "display_always_on_power": {
+        "default": "mdi:monitor"
+      },
+      "do_not_disturb": {
+        "default": "mdi:minus-circle"
+      },
+      "drain_valve": {
+        "default": "mdi:valve-open"
+      },
+      "eco": {
+        "default": "mdi:leaf"
+      },
+      "emergency_heat": {
+        "default": "mdi:fire-alert"
+      },
+      "fan": {
+        "default": "mdi:fan"
+      },
+      "header_style": {
+        "default": "mdi:page-layout-header"
+      },
+      "heating_approved": {
+        "default": "mdi:fire"
+      },
+      "inputs_disabled": {
+        "default": "mdi:lock"
+      },
+      "light_mode": {
+        "default": "mdi:theme-light-dark"
+      },
+      "live_video_on_bell": {
+        "default": "mdi:video"
+      },
+      "loudness": {
+        "default": "mdi:equalizer"
+      },
+      "motion_detection": {
+        "default": "mdi:motion-sensor"
+      },
+      "mute_doorbell": {
+        "default": "mdi:bell-off"
+      },
+      "night_mode": {
+        "default": "mdi:weather-night"
+      },
+      "pump": {
+        "default": "mdi:pump"
+      },
+      "screensaver_shows_date_and_weather": {
+        "default": "mdi:monitor-screenshot"
+      },
+      "service_mode": {
+        "default": "mdi:wrench"
+      },
+      "spotify_connect": {
+        "default": "mdi:spotify"
+      },
+      "touch_protection": {
+        "default": "mdi:hand-back-left-off"
+      },
+      "wake_alarm_sloping": {
+        "default": "mdi:volume-plus"
+      }
+    },
+    "text": {
+      "background_colour": {
+        "default": "mdi:palette"
+      },
+      "green_name": {
+        "default": "mdi:rename"
+      },
+      "voice_replies": {
+        "default": "mdi:account-voice"
+      },
+      "yellow_name": {
+        "default": "mdi:rename"
+      }
+    },
+    "time": {
+      "start_time": {
+        "default": "mdi:clock-edit-outline"
       }
     }
   },

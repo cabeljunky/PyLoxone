@@ -108,7 +108,6 @@
       "category": "Security",
       "device_type": "NfcCodeTouch",
       "friendly_name": "Entry NFC NFC available",
-      "icon": "mdi:nfc",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "deviceState",
@@ -140,7 +139,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:nfc",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "nfc_available",
       "unit_of_measurement": null
@@ -973,7 +972,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Alarm signals off",
-      "icon": "mdi:bell-off",
       "platform": "loxone",
       "room": "Bathroom",
       "state_key": "areAlarmSignalsOff",
@@ -1005,7 +1003,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bell-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_signals_off",
       "unit_of_measurement": null
@@ -1018,7 +1016,6 @@
       "category": "Security",
       "device_type": "Pushbutton",
       "friendly_name": "Introduce Pushbutton Active",
-      "icon": "mdi:gesture-tap-button",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "active",
@@ -1050,7 +1047,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:gesture-tap-button",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active",
       "unit_of_measurement": null
@@ -1104,8 +1101,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Cooling period",
-      "icon": "mdi:snowflake"
+      "friendly_name": "PyLoxone Test Miniserver Cooling period"
     },
     "device": {
       "entry_type": "None",
@@ -1133,9 +1129,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:snowflake",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cooling_period",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -1143,8 +1139,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Heating period",
-      "icon": "mdi:radiator"
+      "friendly_name": "PyLoxone Test Miniserver Heating period"
     },
     "device": {
       "entry_type": "None",
@@ -1172,9 +1167,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:radiator",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "heating_period",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -1185,7 +1180,6 @@
       "category": "Comfort",
       "device_type": "AcControl",
       "friendly_name": "AC Hallway Toggle",
-      "icon": "mdi:power",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-0145-9204-ffff-16c6c7761793000069"
@@ -1216,7 +1210,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:power",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "toggle",
       "unit_of_measurement": null
@@ -1229,7 +1223,6 @@
       "category": "Security",
       "device_type": "PresenceDetector",
       "friendly_name": "Hallway Presence Presence off",
-      "icon": "mdi:account-off",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-014c-96c6-ffff-761792050726000076"
@@ -1260,7 +1253,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "presence_off",
       "unit_of_measurement": null
@@ -1273,7 +1266,6 @@
       "category": "Security",
       "device_type": "PresenceDetector",
       "friendly_name": "Hallway Presence Presence on",
-      "icon": "mdi:account-check",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-014c-96c6-ffff-761792050726000076"
@@ -1304,7 +1296,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:account-check",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "presence_on",
       "unit_of_measurement": null
@@ -1317,7 +1309,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Acknowledge",
-      "icon": "mdi:check-circle",
       "platform": "loxone",
       "room": "Bathroom",
       "uuid": "63746c3a-0152-9746-ffff-26f6f6d20536000082"
@@ -1348,7 +1339,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:check-circle",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "acknowledge",
       "unit_of_measurement": null
@@ -1361,7 +1352,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Mute",
-      "icon": "mdi:volume-off",
       "platform": "loxone",
       "room": "Bathroom",
       "uuid": "63746c3a-0152-9746-ffff-26f6f6d20536000082"
@@ -1392,7 +1382,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mute",
       "unit_of_measurement": null
@@ -1405,7 +1395,6 @@
       "category": "Security",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Start test alarm",
-      "icon": "mdi:fire-alert",
       "platform": "loxone",
       "room": "Bathroom",
       "uuid": "63746c3a-0152-9746-ffff-26f6f6d20536000082"
@@ -1436,7 +1425,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:fire-alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "start_test_alarm",
       "unit_of_measurement": null
@@ -1495,7 +1484,6 @@
       "category": "Comfort",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio All off",
-      "icon": "mdi:power-off",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-016e-96e7-ffff-96c6174696f6000110"
@@ -1526,7 +1514,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:power-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "all_off",
       "unit_of_measurement": null
@@ -1539,7 +1527,6 @@
       "category": "Comfort",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio Next output",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-016e-96e7-ffff-96c6174696f6000110"
@@ -1570,7 +1557,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_output",
       "unit_of_measurement": null
@@ -1583,7 +1570,6 @@
       "category": "Comfort",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio Previous output",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-016e-96e7-ffff-96c6174696f6000110"
@@ -1614,7 +1600,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous_output",
       "unit_of_measurement": null
@@ -1627,7 +1613,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Living Jalousie Full down",
-      "icon": "mdi:arrow-collapse-down",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0172-9766-ffff-e67204a616c6000114"
@@ -1658,7 +1643,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-collapse-down",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "full_down",
       "unit_of_measurement": null
@@ -1671,7 +1656,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Living Jalousie Full up",
-      "icon": "mdi:arrow-collapse-up",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0172-9766-ffff-e67204a616c6000114"
@@ -1702,7 +1686,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-collapse-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "full_up",
       "unit_of_measurement": null
@@ -1715,7 +1699,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Living Jalousie Stop",
-      "icon": "mdi:stop",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0172-9766-ffff-e67204a616c6000114"
@@ -1746,7 +1729,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:stop",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop",
       "unit_of_measurement": null
@@ -1759,7 +1742,6 @@
       "category": "Doors",
       "device_type": "Gate",
       "friendly_name": "Garden Gate Force close",
-      "icon": "mdi:gate",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-017f-9726-ffff-56e204761746000127"
@@ -1790,7 +1772,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:gate",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "force_close",
       "unit_of_measurement": null
@@ -1803,7 +1785,6 @@
       "category": "Doors",
       "device_type": "Gate",
       "friendly_name": "Garden Gate Force open",
-      "icon": "mdi:gate-open",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-017f-9726-ffff-56e204761746000127"
@@ -1834,7 +1815,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:gate-open",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "force_open",
       "unit_of_measurement": null
@@ -1847,7 +1828,6 @@
       "category": "Doors",
       "device_type": "Gate",
       "friendly_name": "Garden Gate Partially open",
-      "icon": "mdi:gate-arrow-right",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-017f-9726-ffff-56e204761746000127"
@@ -1878,7 +1858,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:gate-arrow-right",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "partially_open",
       "unit_of_measurement": null
@@ -1891,7 +1871,6 @@
       "category": "Comfort",
       "device_type": "LightControllerV2",
       "friendly_name": "Living Light Controller Next mood",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0183-9766-ffff-e67204c69676000131"
@@ -1922,7 +1901,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_mood",
       "unit_of_measurement": null
@@ -1935,7 +1914,6 @@
       "category": "Comfort",
       "device_type": "LightControllerV2",
       "friendly_name": "Living Light Controller Previous mood",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-0183-9766-ffff-e67204c69676000131"
@@ -1966,7 +1944,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous_mood",
       "unit_of_measurement": null
@@ -1979,7 +1957,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Full down",
-      "icon": "mdi:arrow-collapse-down",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -2010,7 +1987,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-collapse-down",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "full_down",
       "unit_of_measurement": null
@@ -2023,7 +2000,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Full up",
-      "icon": "mdi:arrow-collapse-up",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -2054,7 +2030,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-collapse-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "full_up",
       "unit_of_measurement": null
@@ -2067,7 +2043,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Shade",
-      "icon": "mdi:blinds",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -2098,7 +2073,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:blinds",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "shade",
       "unit_of_measurement": null
@@ -2111,7 +2086,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Stop",
-      "icon": "mdi:stop",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-019b-9766-ffff-6a616c6f756e3000c0"
@@ -2142,7 +2116,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:stop",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "stop",
       "unit_of_measurement": null
@@ -2155,7 +2129,6 @@
       "category": "Comfort",
       "device_type": "Ventilation",
       "friendly_name": "Kitchen Ventilation Acknowledge filter change",
-      "icon": "mdi:air-filter",
       "platform": "loxone",
       "room": "Kitchen",
       "uuid": "63746c3a-01ac-9746-ffff-8656e2056656000172"
@@ -2186,7 +2159,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:air-filter",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "acknowledge_filter_change",
       "unit_of_measurement": null
@@ -2199,7 +2172,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Next",
-      "icon": "mdi:skip-next",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -2230,7 +2202,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-next",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next",
       "unit_of_measurement": null
@@ -2243,7 +2215,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Next favourite",
-      "icon": "mdi:playlist-play",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -2274,7 +2245,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:playlist-play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "next_favourite",
       "unit_of_measurement": null
@@ -2287,7 +2258,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Pause",
-      "icon": "mdi:pause",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -2318,7 +2288,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "pause",
       "unit_of_measurement": null
@@ -2331,7 +2301,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Play",
-      "icon": "mdi:play",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -2362,7 +2331,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:play",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play",
       "unit_of_measurement": null
@@ -2375,7 +2344,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Previous",
-      "icon": "mdi:skip-previous",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -2406,7 +2374,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:skip-previous",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "previous",
       "unit_of_measurement": null
@@ -2419,7 +2387,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Volume down",
-      "icon": "mdi:volume-minus",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -2450,7 +2417,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-minus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_down",
       "unit_of_measurement": null
@@ -2463,7 +2430,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Volume up",
-      "icon": "mdi:volume-plus",
       "platform": "loxone",
       "room": "Parlour",
       "uuid": "63746c3a-01b6-9726-ffff-f75722041756000182"
@@ -2494,7 +2460,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-plus",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume_up",
       "unit_of_measurement": null
@@ -2507,7 +2473,6 @@
       "category": "Comfort",
       "device_type": "UpDownDigital",
       "friendly_name": "Stairwell Down",
-      "icon": "mdi:arrow-down",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01c2-96d7-ffff-f5726172626c000192"
@@ -2538,7 +2503,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-down",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "down",
       "unit_of_measurement": null
@@ -2551,7 +2516,6 @@
       "category": "Comfort",
       "device_type": "UpDownDigital",
       "friendly_name": "Stairwell Up",
-      "icon": "mdi:arrow-up",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01c2-96d7-ffff-f5726172626c000192"
@@ -2582,7 +2546,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:arrow-up",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "up",
       "unit_of_measurement": null
@@ -2595,7 +2559,6 @@
       "category": "Energy",
       "device_type": "EnergyManager2",
       "friendly_name": "Energy Manager 2 Manage now",
-      "icon": "mdi:refresh",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01e8-96d7-ffff-f656e65726779320001b0"
@@ -2626,7 +2589,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:refresh",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "manage_now",
       "unit_of_measurement": null
@@ -2685,8 +2648,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Operating mode schedule",
-      "icon": "mdi:calendar-clock"
+      "friendly_name": "PyLoxone Test Miniserver Operating mode schedule"
     },
     "device": {
       "entry_type": "None",
@@ -2714,9 +2676,9 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-clock",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "operating_mode_schedule",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -3975,7 +3937,6 @@
       "device_class": "duration",
       "device_type": "PresenceDetector",
       "friendly_name": "Hallway Presence Presence duration",
-      "icon": "mdi:timer-cog-outline",
       "max": 86400,
       "min": 1,
       "mode": "box",
@@ -4016,7 +3977,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": "duration",
-      "original_icon": "mdi:timer-cog-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "presence_duration",
       "unit_of_measurement": "s"
@@ -4137,7 +4098,6 @@
       "category": "Comfort",
       "device_type": "Dimmer",
       "friendly_name": "Standalone Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -4179,7 +4139,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-percent",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "position",
       "unit_of_measurement": "%"
@@ -4192,7 +4152,6 @@
       "category": "Comfort",
       "device_type": "EIBDimmer",
       "friendly_name": "EIB Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -4234,7 +4193,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-percent",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "position",
       "unit_of_measurement": "%"
@@ -4247,7 +4206,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Volume",
-      "icon": "mdi:volume-high",
       "max": 100,
       "min": 0,
       "mode": "slider",
@@ -4289,7 +4247,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "volume",
       "unit_of_measurement": "%"
@@ -4335,7 +4293,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-percent",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "position",
       "unit_of_measurement": "%"
@@ -4348,7 +4306,6 @@
       "category": "Security",
       "device_type": "IntercomV2",
       "friendly_name": "Entrance Intercom Bell images",
-      "icon": "mdi:image-multiple",
       "max": 100,
       "min": 0,
       "mode": "box",
@@ -4393,9 +4350,9 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:image-multiple",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "bell_images",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -4526,7 +4483,6 @@
   {
     "attributes": {
       "friendly_name": "Living Light Controller Mood",
-      "icon": "mdi:lightbulb-group",
       "options": []
     },
     "device": {
@@ -4557,7 +4513,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lightbulb-group",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "mood",
       "unit_of_measurement": null
@@ -4676,7 +4632,6 @@
       "device_class": "timestamp",
       "device_type": "NfcCodeTouch",
       "friendly_name": "Entry NFC Last access",
-      "icon": "mdi:history",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "historyDate",
@@ -4708,7 +4663,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:history",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "last_access",
       "unit_of_measurement": null
@@ -5201,7 +5156,6 @@
       "category": "Comfort",
       "device_type": "LoadManager",
       "friendly_name": "Load Manager Locked loads",
-      "icon": "mdi:power-plug-off",
       "locked_loads": [],
       "platform": "loxone",
       "room": "Parlour",
@@ -5238,7 +5192,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:power-plug-off",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "locked_loads",
       "unit_of_measurement": null
@@ -5762,7 +5716,6 @@
       "device_class": "enum",
       "device_type": "SmokeAlarm",
       "friendly_name": "Bathroom Smoke Alarm level",
-      "icon": "mdi:fire-alert",
       "options": [
         "none",
         "pre_alarm",
@@ -5805,7 +5758,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:fire-alert",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "alarm_level",
       "unit_of_measurement": null
@@ -5819,7 +5772,6 @@
       "device_class": "enum",
       "device_type": "Pushbutton",
       "friendly_name": "Introduce Pushbutton Button type",
-      "icon": "mdi:gesture-tap-button",
       "options": [
         "push_button",
         "scene",
@@ -5861,7 +5813,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:gesture-tap-button",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "button_type",
       "unit_of_measurement": null
@@ -5875,7 +5827,6 @@
       "device_class": "enum",
       "device_type": "Radio",
       "friendly_name": "Ventilation Radio Active output",
-      "icon": "mdi:radiobox-marked",
       "options": [
         "Uit",
         "Low",
@@ -5920,7 +5871,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:radiobox-marked",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active_output",
       "unit_of_measurement": null
@@ -5969,7 +5920,6 @@
       "category": "Comfort",
       "device_type": "LightControllerV2",
       "friendly_name": "Living Light Controller Active moods",
-      "icon": "mdi:lightbulb-multiple",
       "mood_ids": [],
       "platform": "loxone",
       "room": "Parlour",
@@ -6001,7 +5951,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:lightbulb-multiple",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "active_moods",
       "unit_of_measurement": null
@@ -6014,7 +5964,6 @@
       "category": "Doors",
       "device_type": "Jalousie",
       "friendly_name": "Terrace Jalousie Target position",
-      "icon": "mdi:target",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "targetPosition",
@@ -6047,7 +5996,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:target",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "target_position",
       "unit_of_measurement": "%"
@@ -6195,7 +6144,6 @@
       "category": "Comfort",
       "device_type": "Dimmer",
       "friendly_name": "Standalone Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "platform": "loxone",
       "room": "Bedroom",
       "state_key": "position",
@@ -6228,7 +6176,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-percent",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "position",
       "unit_of_measurement": "%"
@@ -6241,7 +6189,6 @@
       "category": "Comfort",
       "device_type": "EIBDimmer",
       "friendly_name": "EIB Dimmer Position",
-      "icon": "mdi:brightness-percent",
       "platform": "loxone",
       "room": "Bedroom",
       "state_key": "position",
@@ -6274,7 +6221,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-percent",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "position",
       "unit_of_measurement": "%"
@@ -6429,7 +6376,6 @@
       "category": "Security",
       "device_type": "Tracker",
       "friendly_name": "Home Alarm Alarm Sensors Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Hall",
       "uuid": "63746c3a-01a7-96d6-ffff-0416c61726d3000167/sensors"
@@ -6465,7 +6411,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:format-list-numbered",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_entries",
       "unit_of_measurement": null
@@ -6528,7 +6474,6 @@
       "device_class": "enum",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Play state",
-      "icon": "mdi:play-pause",
       "options": [
         "stopped",
         "paused",
@@ -6571,7 +6516,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "enum",
-      "original_icon": "mdi:play-pause",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "play_state",
       "unit_of_measurement": null
@@ -6584,7 +6529,6 @@
       "category": "Comfort",
       "device_type": "AudioZoneV2",
       "friendly_name": "Parlour Audio Zone Current volume",
-      "icon": "mdi:volume-high",
       "platform": "loxone",
       "room": "Parlour",
       "state_key": "volume",
@@ -6617,7 +6561,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:volume-high",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "current_volume",
       "unit_of_measurement": "%"
@@ -6702,7 +6646,6 @@
       "category": "Security",
       "device_type": "Tracker",
       "friendly_name": "Device Tracker Maximum entries",
-      "icon": "mdi:format-list-numbered",
       "platform": "loxone",
       "room": "Garden",
       "uuid": "63746c3a-01c4-96d7-ffff-f726636b6572000194"
@@ -6733,7 +6676,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:format-list-numbered",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "maximum_entries",
       "unit_of_measurement": null
@@ -6796,7 +6739,6 @@
       "device_class": "power",
       "device_type": "Wallbox",
       "friendly_name": "Wallbox Garage Power",
-      "icon": "mdi:ev-station",
       "platform": "loxone",
       "room": "Garden",
       "state_class": "measurement",
@@ -6832,7 +6774,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": "power",
-      "original_icon": "mdi:ev-station",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "power",
       "unit_of_measurement": "W"
@@ -6925,7 +6867,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-today",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "operating_mode",
       "unit_of_measurement": null
@@ -6938,7 +6880,6 @@
       "category": "Comfort",
       "device_type": "IRCV2Daytimer",
       "friendly_name": "Bedroom Controller Heating and Cooling Schedule",
-      "icon": "mdi:calendar-week",
       "platform": "loxone",
       "room": "Bedroom",
       "uuid": "7375623a-0138-9647-ffff-f6f6d20436f6000056"
@@ -6974,7 +6915,7 @@
       "entity_category": "None",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:calendar-week",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "schedule",
       "unit_of_measurement": null
@@ -7097,7 +7038,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:brightness-percent",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "position",
       "unit_of_measurement": "%"
@@ -7150,7 +7091,6 @@
     "attributes": {
       "device_class": "timestamp",
       "friendly_name": "PyLoxone Test Miniserver Loxone Last Keep Alive Message",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -7180,7 +7120,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": "timestamp",
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_last_keep_alive_message",
       "unit_of_measurement": null
@@ -7191,7 +7131,6 @@
   {
     "attributes": {
       "friendly_name": "PyLoxone Test Miniserver Loxone Notifications",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -7221,7 +7160,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_notifications",
       "unit_of_measurement": null
@@ -7232,7 +7171,6 @@
   {
     "attributes": {
       "friendly_name": "PyLoxone Test Miniserver Loxone Software Version",
-      "icon": "mdi:information-outline",
       "platform": "loxone",
       "uuid": ""
     },
@@ -7262,7 +7200,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:information-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "loxone_software_version",
       "unit_of_measurement": null
@@ -7272,8 +7210,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Time server",
-      "icon": "mdi:clock-check-outline"
+      "friendly_name": "PyLoxone Test Miniserver Time server"
     },
     "device": {
       "entry_type": "None",
@@ -7301,9 +7238,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:clock-check-outline",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "time_server",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -7311,8 +7248,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Time zone offset",
-      "icon": "mdi:map-clock-outline"
+      "friendly_name": "PyLoxone Test Miniserver Time zone offset"
     },
     "device": {
       "entry_type": "None",
@@ -7340,9 +7276,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:map-clock-outline",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "time_zone_offset",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -7350,8 +7286,7 @@
   },
   {
     "attributes": {
-      "friendly_name": "PyLoxone Test Miniserver Update channel",
-      "icon": "mdi:update"
+      "friendly_name": "PyLoxone Test Miniserver Update channel"
     },
     "device": {
       "entry_type": "None",
@@ -7379,9 +7314,9 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:update",
+      "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "update_channel",
       "unit_of_measurement": null
     },
     "state": "unavailable",
@@ -7555,7 +7490,6 @@
       "category": "Security",
       "device_type": "Alarm",
       "friendly_name": "Entrance Alarm Motion detection",
-      "icon": "mdi:motion-sensor",
       "platform": "loxone",
       "room": "Hall",
       "state_key": "disabledMove",
@@ -7587,7 +7521,7 @@
       "entity_category": "config",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:motion-sensor",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "motion_detection",
       "unit_of_measurement": null
@@ -7643,7 +7577,6 @@
       "collection_status": "off",
       "dropped_queue": 0,
       "friendly_name": "Audio diagnostics",
-      "icon": "mdi:bug-outline",
       "pending_preference": null,
       "preference_restart_risk": false,
       "retention_hours": 24,
@@ -7660,7 +7593,7 @@
       "entity_category": "diagnostic",
       "has_entity_name": true,
       "original_device_class": null,
-      "original_icon": "mdi:bug-outline",
+      "original_icon": null,
       "supported_features": 0,
       "translation_key": "audio_diagnostics",
       "unit_of_measurement": null

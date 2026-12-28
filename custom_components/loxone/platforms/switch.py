@@ -67,7 +67,6 @@ class AudioDiagnosticsSwitch(SwitchEntity):
     _attr_entity_category = EntityCategory.DIAGNOSTIC
     _attr_entity_registry_visible_default = False
     _attr_should_poll = False
-    _attr_icon = "mdi:bug-outline"
 
     def __init__(self, entry, diagnostics):
         self._attr_unique_id = entry.entry_id + "_audio_diagnostics"

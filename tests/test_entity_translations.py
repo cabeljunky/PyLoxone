@@ -19,6 +19,7 @@ from homeassistant.generated import languages
 from homeassistant.util import slugify
 
 WALLBOX = "5e1ec702-0001-4a7b-9c3d-1a2b3c4d5e71"
+SNAPSHOTS = Path(__file__).parent / "snapshots"
 TRANSLATIONS = Path(__file__).parents[1] / "custom_components" / "loxone" / "translations"
 
 
@@ -56,3 +57,17 @@ def test_every_entity_name_is_translated(language):
     missing = [f"{platform}.{key}" for platform, keys in english.items() for key in keys
                if "name" in keys[key] and "name" not in other.get(platform, {}).get(key, {})]
     assert missing == []
+
+
+def test_translated_entities_take_their_icon_from_icons_json():
+    """Rule icon-translations: an entity with a translation key has no icon of its own in the code."""
+    icons = json.loads((TRANSLATIONS.parent / "icons.json").read_text())["entity"]
+    in_code = []
+    for snapshot in SNAPSHOTS.glob("controls_*.json"):
+        for entity in json.loads(snapshot.read_text()):
+            if "registry" not in entity:
+                continue
+            key = entity["registry"]["translation_key"]
+            if key and entity["registry"]["original_icon"] and key in icons.get(entity["domain"], {}):
+                in_code.append(f"{snapshot.stem}: {entity['entity_id']}")
+    assert in_code == []

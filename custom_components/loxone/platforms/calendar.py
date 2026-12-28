@@ -35,6 +35,7 @@ from ..core.const import CONF_SCHEDULE_CALENDARS, DEFAULT_SCHEDULE_CALENDARS
 from ..controls import SetupContext, build_control_entities
 from ..controls.daytimer import OPERATING_MODE_SCHEDULE
 from ..miniserver import get_miniserver_from_hass
+from ..core.entity import TranslatedName
 
 # Values are pushed over the Miniserver's websocket and commands share that
 # one connection, which pyloxone-api serialises: no limit is needed here.
@@ -138,7 +139,7 @@ class OperatingModeScheduleCoordinator(DataUpdateCoordinator[list[dict]]):
         return entries
 
 
-class LoxoneOperatingModeCalendar(CoordinatorEntity[OperatingModeScheduleCoordinator], CalendarEntity):
+class LoxoneOperatingModeCalendar(TranslatedName, CoordinatorEntity[OperatingModeScheduleCoordinator], CalendarEntity):
     """The days on which the schedule switches an operating mode on."""
 
     _attr_has_entity_name = True

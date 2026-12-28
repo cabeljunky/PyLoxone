@@ -24,6 +24,7 @@ from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
 
 from ..core.entity import connection_state_signal
 from . import operating_modes as oms
+from ..core.entity import TranslatedName
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
@@ -91,7 +92,7 @@ class PeriodCoordinator(DataUpdateCoordinator[dict[str, str | None]]):
         return data
 
 
-class LoxonePeriodSensor(CoordinatorEntity[PeriodCoordinator], BinarySensorEntity):
+class LoxonePeriodSensor(TranslatedName, CoordinatorEntity[PeriodCoordinator], BinarySensorEntity):
     """On while today lies in the heating (cooling) period."""
 
     _attr_has_entity_name = True

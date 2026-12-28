@@ -131,10 +131,7 @@ class LoxoneDimmer(ControlEntity, LightEntity):
                     self._attr_available = True
             self.async_schedule_update_ha_state()
 
-    @cached_property
-    def icon(self):
-        """Return the sensor icon."""
-        return "mdi:brightness-6"
+    _attr_icon = "mdi:brightness-6"
 
 
 class EIBDimmer(LoxoneDimmer):
@@ -150,7 +147,4 @@ class EIBDimmer(LoxoneDimmer):
                 self.unique_id, self._attr_name, self.type, self.room
             )
 
-    @cached_property
-    def icon(self):
-        """Return the sensor icon."""
-        return "mdi:brightness-4"
+    _attr_icon = "mdi:brightness-4"
