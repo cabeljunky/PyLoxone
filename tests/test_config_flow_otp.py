@@ -90,6 +90,7 @@ def _fake_connection(monkeypatch):
 
 def _flow():
     entry = SimpleNamespace(
+        unique_id=None,
         options={
             "host": "10.0.0.2",
             "port": 80,

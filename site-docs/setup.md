@@ -34,6 +34,13 @@ The integration shows a repair issue when:
 - the Miniserver supports HTTPS but the integration connects over plain HTTP (the issue names the host to use for TLS),
 - the TLS certificate of the Miniserver has expired.
 
+## Discovery, a new address and reconfiguring
+
+- **Discovery**: when a Miniserver gets an address from the DHCP server of your network, Home Assistant offers it under **Settings → Devices & services → Discovered**, with its address filled in. Loxone gives its devices MAC addresses that start with `50:4F:94`.
+- **One entry per Miniserver**: the serial number of the Miniserver is the entry's unique ID. A second entry for the same Miniserver (also under another address) is refused. Entries made before this version get the serial number at their next start.
+- **A new address**: when DHCP gives a configured Miniserver another address, the entry follows it and reloads, if the entry has a plain IP address as host (also as `https://192.0.2.10/`). A host name or a Remote Connect address stays as you entered it.
+- **Reconfigure**: **Settings → Devices & services → PyLoxone → ⋮ → Reconfigure** changes the address, port, certificate check, user and password of the entry. The integration logs in with them first, and refuses an address that leads to another Miniserver (another serial number). The password is not stored; the new token is.
+
 ## LightControllerV2 Sub-Controls
 
 Each `LightControllerV2` in Loxone groups individual lighting outputs (dimmers, color pickers, switches) as sub-controls. These are registered in the Home Assistant entity registry but **disabled by default** to keep the UI clean.

@@ -116,10 +116,21 @@
           "audioserver_playback": "Audioserver: přehrávání, procházení, hlášení a zdroj přes Audioserver",
           "audioserver": "Audioserver: použít pro audio zóny (PyLoxone-Audio; ze souboru struktury)"
         }
+      },
+      "reconfigure": {
+        "title": "Překonfigurovat Loxone",
+        "description": "Změňte adresu nebo přihlášení tohoto Miniserveru. Integrace se s nimi přihlásí, než je uloží; uživatel s dvoufázovým ověřením je poté požádán o kód.",
+        "data": {}
       }
     },
     "error": {
       "invalid_audioserver_host": "Zadejte název hostitele nebo IP adresu Audioserveru bez portu, URL, cesty nebo přihlašovacích údajů."
+    },
+    "flow_title": "Loxone Miniserver ({host})",
+    "abort": {
+      "reconfigure_successful": "Nastavení Miniserveru bylo aktualizováno.",
+      "wrong_miniserver": "Tato adresa vede k jinému Miniserveru (jiné sériové číslo), než je ten tohoto záznamu.",
+      "already_in_progress": "Tento Miniserver se již nastavuje."
     }
   },
   "options": {

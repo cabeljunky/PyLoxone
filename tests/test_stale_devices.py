@@ -9,6 +9,8 @@ from __future__ import annotations
 
 from homeassistant.helpers import device_registry as dr
 
+from pytest_homeassistant_custom_component.common import MockConfigEntry
+
 from custom_components.loxone import async_remove_config_entry_device
 from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.core.devices import is_current
@@ -58,3 +60,13 @@ async def test_only_gone_devices_may_be_deleted(hass, mock_connection, mock_entr
     gone = registry.async_get_or_create(config_entry_id=mock_entry.entry_id, identifiers={(DOMAIN, GONE)},
                                         name="Old blind")
     assert await async_remove_config_entry_device(hass, mock_entry, gone) is True
+
+
+async def test_an_entry_without_unique_id_gets_the_serial(hass, mock_connection, mock_entry, setup_loxone_entry):
+    """Entries made before the unique ID get the Miniserver's serial number at setup."""
+    entry = MockConfigEntry(domain=DOMAIN, version=mock_entry.version, data=dict(mock_entry.data),
+                            options=dict(mock_entry.options))
+    assert entry.unique_id is None
+    await setup_loxone_entry(entry)
+    # The fixture's serial TEST-SERIAL-0001 without separators.
+    assert entry.unique_id == "TESTSERIAL0001"

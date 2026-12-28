@@ -39,7 +39,10 @@
       "single_instance_allowed": "Já configurado. Apenas uma configuração é possível.",
       "already_configured": "Este Miniserver já está configurado.",
       "invalid_import": "A configuração loxone: em configuration.yaml não pôde ser importada: o utilizador e a palavra-passe devem ser compatíveis com latin-1.",
-      "reauth_successful": "As credenciais foram atualizadas."
+      "reauth_successful": "As credenciais foram atualizadas.",
+      "reconfigure_successful": "As definições do Miniserver foram atualizadas.",
+      "wrong_miniserver": "Este endereço leva a outro Miniserver (outro número de série) que não o desta entrada.",
+      "already_in_progress": "Este Miniserver já está a ser configurado."
     },
     "step": {
       "user": {
@@ -63,12 +66,24 @@
           "username": "Utilizador",
           "password": "Palavra-passe"
         }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar Loxone",
+        "description": "Altere o endereço ou o início de sessão deste Miniserver. A integração inicia sessão com eles antes de os guardar; a um utilizador com verificação em dois passos é pedido o código a seguir.",
+        "data": {
+          "host": "IP do Miniserver",
+          "port": "Porta",
+          "verify_ssl": "Verificar o certificado TLS do Miniserver",
+          "username": "Utilizador",
+          "password": "Palavra-passe"
+        }
       }
     },
     "error": {
       "invalid_credentials_encoding": "O utilizador e a palavra-passe devem ser compatíveis com latin-1.",
       "invalid_audioserver_host": "Introduza um nome de host ou endereço IP simples do Audioserver, sem porta, URL, caminho ou credenciais."
-    }
+    },
+    "flow_title": "Loxone Miniserver ({host})"
   },
   "options": {
     "error": {

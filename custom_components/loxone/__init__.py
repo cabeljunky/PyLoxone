@@ -80,7 +80,7 @@ from .core.coordinator import (
 )
 from .core.entity import connection_state_signal
 from .core.entry import LoxoneConfigEntry, entry_coordinator, loaded_coordinators
-from .core.helpers import is_placeholder_value_table
+from .core.helpers import is_placeholder_value_table, normalized_serial
 from .core.issues import (
     create_public_key_issue,
     create_remote_connect_issue,
@@ -733,6 +733,14 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
     update_https_issues(hass, config_entry, coordinator.api)
 
     config_entry.runtime_data = coordinator
+
+    # The serial number is the entry's unique ID (rule unique-config-entry);
+    # entries made before it get it now, unless another entry has it.
+    serial = normalized_serial(coordinator.miniserver.serial)
+    if config_entry.unique_id is None and serial and not any(
+        entry.unique_id == serial for entry in hass.config_entries.async_entries(DOMAIN)
+    ):
+        hass.config_entries.async_update_entry(config_entry, unique_id=serial)
 
     def _update_miniserver_device() -> None:
         """Register the Miniserver itself as a device (firmware, serial

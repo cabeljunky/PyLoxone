@@ -8,6 +8,7 @@ https://home-assistant.io/components/loxone/
 import datetime
 import json
 import re
+from typing import Any
 
 from .const import DOMAIN, cfmt, normalize_lox_format
 from homeassistant.helpers.device_registry import DeviceInfo
@@ -343,3 +344,14 @@ def parse_sensor_keyword_rules(text: str | None) -> list[tuple[str, str]]:
 def _celsius_to(value: float, unit: str) -> float:
     """Convert a limit defined in °C to the entity's unit."""
     return TemperatureConverter.convert(value, UnitOfTemperature.CELSIUS, unit)
+
+
+def normalized_serial(value: Any) -> str | None:
+    """A Miniserver serial number as the entry's unique ID: ``504F94AABBCC``.
+
+    The Miniserver gives it with colons (``50:4F:94:AA:BB:CC``) in the
+    ``apiKey`` reply and without them in the structure file; its MAC
+    address is the same digits.
+    """
+    text = re.sub(r"[\s:.-]", "", str(value or "")).upper()
+    return text or None

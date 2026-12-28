@@ -78,7 +78,10 @@
       "single_instance_allowed": "Bereits konfiguriert",
       "already_configured": "Dieser Miniserver ist bereits eingerichtet.",
       "invalid_import": "Die loxone:-Konfiguration aus configuration.yaml konnte nicht importiert werden: Benutzername und Passwort müssen latin-1-kompatibel sein.",
-      "reauth_successful": "Die Zugangsdaten wurden aktualisiert."
+      "reauth_successful": "Die Zugangsdaten wurden aktualisiert.",
+      "reconfigure_successful": "Die Einstellungen des Miniservers wurden aktualisiert.",
+      "wrong_miniserver": "Diese Adresse führt zu einem anderen Miniserver (andere Seriennummer) als dem dieses Eintrags.",
+      "already_in_progress": "Dieser Miniserver wird bereits eingerichtet."
     },
     "step": {
       "user": {
@@ -125,6 +128,27 @@
         "data": {
           "otp": "Zwei-Schritt-Code"
         }
+      },
+      "reconfigure": {
+        "title": "Loxone neu konfigurieren",
+        "description": "Adresse oder Anmeldung dieses Miniservers ändern. Die Integration meldet sich damit an, bevor sie sie speichert; ein Benutzer mit Zwei-Faktor-Authentifizierung wird danach nach dem Code gefragt.",
+        "data": {
+          "host": "Miniserver Ip",
+          "port": "Port",
+          "verify_ssl": "TLS-Zertifikat des Miniservers prüfen",
+          "username": "Benutzer",
+          "password": "Password"
+        },
+        "data_description": {
+          "host": "Lokale IP-Adresse oder Hostname des Miniservers, `https://…` für TLS oder `connect.loxonecloud.com/` gefolgt von der Seriennummer für Loxone Remote Connect."
+        }
+      },
+      "reconfigure_otp": {
+        "title": "Zwei-Schritt-Verifizierung",
+        "description": "Bitte den aktuellen 6-stelligen Code aus der Authenticator-App eingeben. Der Code wird einmal für die Anmeldung genutzt und nicht gespeichert.",
+        "data": {
+          "otp": "Zwei-Schritt-Code"
+        }
       }
     },
     "error": {
@@ -143,7 +167,8 @@
       "otp_blocked": "Zu viele falsche Codes: Der Benutzer ist vorübergehend gesperrt. Bitte warten und erneut versuchen.",
       "otp_failed": "Der Miniserver hat die Zwei-Schritt-Anmeldung abgelehnt. Es werden nur Codes aus einer Authenticator-App (TOTP) unterstützt; Zwei-Schritt-Einstellungen des Benutzers und die Uhrzeit des Miniservers prüfen.",
       "invalid_audioserver_host": "Geben Sie einen einfachen Audioserver-Hostnamen oder eine IP-Adresse ohne Port, URL, Pfad oder Zugangsdaten ein."
-    }
+    },
+    "flow_title": "Loxone Miniserver ({host})"
   },
   "options": {
     "step": {

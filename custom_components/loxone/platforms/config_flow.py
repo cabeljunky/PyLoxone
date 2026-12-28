@@ -5,9 +5,11 @@ For more details about this component, please refer to the documentation at
 https://github.com/JoDehli/PyLoxone
 """
 
+import ipaddress
 import logging
 import re
 from typing import Any, Mapping, cast
+from urllib.parse import urlsplit
 
 import aiohttp
 import voluptuous as vol
@@ -18,6 +20,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.schema_config_entry_flow import (
     SchemaCommonFlowHandler, SchemaConfigFlowHandler, SchemaFlowError,
     SchemaFlowFormStep)
+from homeassistant.helpers.service_info.dhcp import DhcpServiceInfo
 from homeassistant.helpers.selector import (BooleanSelector, NumberSelector,
                                             NumberSelectorConfig,
                                             NumberSelectorMode, SelectSelector,
@@ -48,7 +51,7 @@ from ..core.const import (CONF_AUDIOSERVER, CONF_AUDIOSERVER_HOST, CONF_AUDIOSER
                     DEFAULT_VERIFY_SSL, DOMAIN,
                     IRC_SETPOINT_COMFORT_OFFSET, IRC_SETPOINT_MANUAL_OVERRIDE)
 from ..core.coordinator import CLIENT_INFO, cleared_token_data, is_user_blocked
-from ..core.helpers import parse_sensor_keyword_rules
+from ..core.helpers import normalized_serial, parse_sensor_keyword_rules
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -206,6 +209,41 @@ DATA_SCHEMA_REAUTH = vol.Schema(
 )
 
 # Second step of setup and reauth, only for a user with two-step verification (TOTP).
+DATA_SCHEMA_RECONFIGURE = vol.Schema(
+    {
+        vol.Required(CONF_HOST): TextSelector(),
+        vol.Required(CONF_PORT): NumberSelector(
+            NumberSelectorConfig(min=1, max=65535, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Required(CONF_VERIFY_SSL, default=DEFAULT_VERIFY_SSL): BooleanSelector(),
+        vol.Required(CONF_USERNAME): TextSelector(),
+        vol.Required(CONF_PASSWORD): TextSelector(
+            TextSelectorConfig(type=TextSelectorType.PASSWORD)
+        ),
+    }
+)
+
+
+def host_with_address(host: str, address: str) -> str | None:
+    """``host`` pointing to ``address``, or None when it is not a plain address.
+
+    Only a configured IP address (also as ``https://192.0.2.10:443/``) follows
+    a new DHCP lease; a host name or Remote Connect stays as it is.
+    """
+    text = str(host or "").strip()
+    parts = urlsplit(text if "://" in text else f"//{text}")
+    try:
+        ipaddress.ip_address(parts.hostname or "")
+    except ValueError:
+        return None
+    if parts.hostname == address:
+        return host
+    netloc = address if parts.port is None else f"{address}:{parts.port}"
+    if "://" not in text:
+        return netloc
+    return text.replace(parts.netloc, netloc, 1)
+
+
 DATA_SCHEMA_OTP = vol.Schema(
     {
         vol.Required(CONF_OTP): TextSelector(
@@ -305,10 +343,104 @@ class LoxoneFlowHandler(SchemaConfigFlowHandler, domain=DOMAIN):
     config_flow: dict[str, SchemaFlowFormStep] = {}
     options_flow = OPTIONS_FLOW
 
+    # The serial number of the Miniserver of the last login (the unique ID).
+    _serial: str | None = None
+    # The address a DHCP discovery found, suggested in the user form.
+    _discovered_host: str | None = None
+
     def async_config_entry_title(self, options: Mapping[str, Any]) -> str:
         """Return config entry title."""
         host = options.get(CONF_HOST, "Loxone")
         return f"PyLoxone ({host})"
+
+    async def async_step_dhcp(self, discovery_info: DhcpServiceInfo) -> ConfigFlowResult:
+        """A Miniserver got an address (``504F94…`` is Loxone's MAC prefix).
+
+        A configured Miniserver whose entry has a plain IP address follows
+        the new address; an unknown one is offered for setup.
+        """
+        serial = normalized_serial(discovery_info.macaddress)
+        await self.async_set_unique_id(serial)
+        address = discovery_info.ip
+        for entry in self._async_current_entries(include_ignore=True):
+            if entry.unique_id != serial:
+                continue
+            new_host = host_with_address(entry.options.get(CONF_HOST, ""), address)
+            if new_host is not None and new_host != entry.options.get(CONF_HOST):
+                self.hass.config_entries.async_update_entry(entry, options={**entry.options, CONF_HOST: new_host})
+                self.hass.config_entries.async_schedule_reload(entry.entry_id)
+            return self.async_abort(reason="already_configured")
+        self._abort_if_unique_id_configured()
+        self._discovered_host = address
+        self.context["title_placeholders"] = {"host": address}
+        return await self.async_step_user()
+
+    async def async_step_reconfigure(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """Change the address or the login of the Miniserver of this entry."""
+        entry = self._get_reconfigure_entry()
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            try:
+                user_input = await validate_loxone_setup(
+                    cast(SchemaCommonFlowHandler, None), dict(user_input)
+                )
+            except SchemaFlowError:
+                errors["base"] = "invalid_credentials_encoding"
+            else:
+                self._login_options = {**entry.options, **user_input}
+                try:
+                    return await self._async_finish_reconfigure(entry)
+                except LoxoneTwoStepError as err:
+                    if err.otp_required:
+                        return self._show_otp_form("reconfigure_otp", {})
+                    errors["base"] = _login_error_key(err)
+                except _LOGIN_ERRORS as err:
+                    errors["base"] = _login_error_key(err)
+        values = {**entry.options, **(user_input or {})}
+        return self._show_reconfigure_form(values, errors)
+
+    async def async_step_reconfigure_otp(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """Ask for the one-time code while reconfiguring."""
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            otp = str(user_input.get(CONF_OTP, "")).strip()
+            if not re.search(r"\d", otp):
+                return self._show_otp_form("reconfigure_otp", {"base": "otp_required"})
+            try:
+                return await self._async_finish_reconfigure(self._get_reconfigure_entry(), otp)
+            except _LOGIN_ERRORS as err:
+                errors["base"] = _login_error_key(err)
+            if errors["base"] == "invalid_auth":
+                return self._show_reconfigure_form(self._login_options, errors)
+        return self._show_otp_form("reconfigure_otp", errors)
+
+    def _show_reconfigure_form(self, values: Mapping[str, Any], errors: dict[str, str]) -> ConfigFlowResult:
+        suggested = {k: v for k, v in values.items() if k != CONF_PASSWORD}
+        return self.async_show_form(
+            step_id="reconfigure",
+            data_schema=self.add_suggested_values_to_schema(DATA_SCHEMA_RECONFIGURE, suggested),
+            errors=errors,
+        )
+
+    async def _async_finish_reconfigure(self, entry: Any, otp: str | None = None) -> ConfigFlowResult:
+        """Log in once; the entry keeps its Miniserver, with the new settings."""
+        options = dict(self._login_options)
+        token = await self._async_login(dict(entry.data), options, otp)
+        options.pop(CONF_PASSWORD, None)
+        if self._serial and entry.unique_id:
+            await self.async_set_unique_id(self._serial)
+            self._abort_if_unique_id_mismatch(reason="wrong_miniserver")
+        return self.async_update_reload_and_abort(
+            entry,
+            title=self.async_config_entry_title(options),
+            unique_id=entry.unique_id or self._serial,
+            options=options,
+            data_updates=token,
+        )
 
     async def async_step_user(
         self, user_input: dict[str, Any] | None = None
@@ -413,6 +545,8 @@ class LoxoneFlowHandler(SchemaConfigFlowHandler, domain=DOMAIN):
         self, values: Mapping[str, Any], errors: dict[str, str]
     ) -> ConfigFlowResult:
         suggested = {k: v for k, v in values.items() if k != CONF_PASSWORD}
+        if self._discovered_host and CONF_HOST not in suggested:
+            suggested[CONF_HOST] = self._discovered_host
         return self.async_show_form(
             step_id="user",
             data_schema=self.add_suggested_values_to_schema(
@@ -446,6 +580,10 @@ class LoxoneFlowHandler(SchemaConfigFlowHandler, domain=DOMAIN):
         options = dict(self._login_options)
         token = await self._async_login({}, options, otp)
         options.pop(CONF_PASSWORD, None)
+        if self._serial:
+            # The same Miniserver once (rule unique-config-entry).
+            await self.async_set_unique_id(self._serial, raise_on_progress=False)
+            self._abort_if_unique_id_configured()
         # Not the schema flow's ``async_create_entry``: it cannot set ``data``.
         return super(SchemaConfigFlowHandler, self).async_create_entry(
             title=self.async_config_entry_title(options),
@@ -460,8 +598,11 @@ class LoxoneFlowHandler(SchemaConfigFlowHandler, domain=DOMAIN):
         options = dict(self._login_options)
         token = await self._async_login(dict(entry.data), options, otp)
         options.pop(CONF_PASSWORD, None)
+        if self._serial and entry.unique_id:
+            await self.async_set_unique_id(self._serial)
+            self._abort_if_unique_id_mismatch(reason="wrong_miniserver")
         return self.async_update_reload_and_abort(
-            entry, options=options, data_updates=token
+            entry, unique_id=entry.unique_id or self._serial, options=options, data_updates=token
         )
 
     async def _async_login(
@@ -490,6 +631,10 @@ class LoxoneFlowHandler(SchemaConfigFlowHandler, domain=DOMAIN):
             )
         finally:
             await api.close()
+        structure = getattr(api, "structure_file", None)
+        self._serial = normalized_serial(getattr(api, "miniserver_serial", None)) or normalized_serial(
+            (structure.get("msInfo") or {}).get("serialNr") if isinstance(structure, dict) else None
+        )
         if store.token is None or not store.token.get("token"):
             raise LoxoneException("The Miniserver did not return a token")
         return store.token

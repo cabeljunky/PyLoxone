@@ -1,12 +1,19 @@
 {
   "domain": "loxone",
   "name": "PyLoxone",
-  "after_dependencies": ["recorder"],
+  "after_dependencies": [
+    "recorder"
+  ],
   "codeowners": [
     "@JoDehli"
   ],
   "config_flow": true,
   "dependencies": [],
+  "dhcp": [
+    {
+      "macaddress": "504F94*"
+    }
+  ],
   "documentation": "https://github.com/JoDehli/PyLoxone",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/JoDehli/PyLoxone/issues",

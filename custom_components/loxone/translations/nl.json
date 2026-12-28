@@ -78,7 +78,10 @@
       "single_instance_allowed": "Al geconfigureerd. Er is maar één configuratie mogelijk.",
       "already_configured": "Deze Miniserver is al geconfigureerd.",
       "invalid_import": "De loxone:-configuratie in configuration.yaml kon niet worden geïmporteerd: gebruikersnaam en wachtwoord moeten latin-1-compatibel zijn.",
-      "reauth_successful": "De inloggegevens zijn bijgewerkt."
+      "reauth_successful": "De inloggegevens zijn bijgewerkt.",
+      "reconfigure_successful": "De instellingen van de Miniserver zijn bijgewerkt.",
+      "wrong_miniserver": "Dit adres leidt naar een andere Miniserver (ander serienummer) dan die van deze invoer.",
+      "already_in_progress": "Deze Miniserver wordt al ingesteld."
     },
     "step": {
       "user": {
@@ -125,6 +128,27 @@
         "data": {
           "otp": "Tweestapscode"
         }
+      },
+      "reconfigure": {
+        "title": "Loxone opnieuw configureren",
+        "description": "Wijzig het adres of de aanmelding van deze Miniserver. De integratie meldt zich ermee aan voordat ze ze opslaat; een gebruiker met tweestapsverificatie wordt daarna om de code gevraagd.",
+        "data": {
+          "host": "IP-adres of hostnaam van de Miniserver",
+          "port": "Poort",
+          "verify_ssl": "Het TLS-certificaat van de Miniserver controleren",
+          "username": "Gebruiker",
+          "password": "Wachtwoord"
+        },
+        "data_description": {
+          "host": "Lokaal IP-adres of hostnaam van de Miniserver, `https://…` voor TLS, of `connect.loxonecloud.com/` gevolgd door het serienummer voor Loxone Remote Connect."
+        }
+      },
+      "reconfigure_otp": {
+        "title": "Verificatie in twee stappen",
+        "description": "Voer de huidige 6-cijferige code uit de authenticator-app in. De code wordt één keer gebruikt om in te loggen en wordt niet opgeslagen.",
+        "data": {
+          "otp": "Tweestapscode"
+        }
       }
     },
     "error": {
@@ -143,7 +167,8 @@
       "otp_blocked": "Te veel onjuiste codes: de gebruiker is tijdelijk geblokkeerd. Wacht even en probeer het opnieuw.",
       "otp_failed": "De Miniserver heeft de login in twee stappen geweigerd. Alleen codes uit een authenticator-app (TOTP) worden ondersteund; controleer de tweestapsinstellingen van de gebruiker en of de klok van de Miniserver goed staat.",
       "invalid_audioserver_host": "Voer alleen een Audioserver-hostnaam of IP-adres in, zonder poort, URL, pad of inloggegevens."
-    }
+    },
+    "flow_title": "Loxone Miniserver ({host})"
   },
   "options": {
     "step": {
