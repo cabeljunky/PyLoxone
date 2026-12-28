@@ -271,18 +271,6 @@ class LoxoneEntity(TranslatedName, Entity):
         return self._attr_available and self._connection_available()
 
     @staticmethod
-    def _clean_unit(lox_format):
-        lox_format = normalize_lox_format(lox_format)
-        search = re.search(cfmt, lox_format, flags=re.X)
-        if search:
-            unit = lox_format.replace(search.group(0).strip(), "").strip()
-            if unit == "%%":
-                unit = unit.replace("%%", "%")
-            return unit
-        else:
-            return lox_format
-
-    @staticmethod
     def _get_format(lox_format):
         lox_format = normalize_lox_format(lox_format)
         search = re.search(cfmt, lox_format, flags=re.X)
