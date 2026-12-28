@@ -17,6 +17,8 @@ from ..controls.audio_zone_v2.spotify_continuity import async_restore_dispatch_f
 
 _LOGGER = logging.getLogger(__name__)
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
 PARALLEL_UPDATES = 0
 DEFAULT_FORCE_UPDATE = False
 

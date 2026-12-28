@@ -27,6 +27,10 @@ from ..miniserver import get_miniserver_from_hass
 from ..controls.i_room_controller_v2.climate import LoxoneRoomControllerV2
 from ..controls.ac_control.climate import AC_RENAME_COMMANDS, LoxoneAcControl
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 _LOGGER = logging.getLogger(__name__)
 
 

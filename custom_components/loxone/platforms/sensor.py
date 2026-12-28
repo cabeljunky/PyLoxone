@@ -46,6 +46,10 @@ from ..miniserver import get_miniserver_from_hass
 from custom_components.loxone.core.entity import LoxoneEntity
 from custom_components.loxone import miniserver
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 NEW_SENSOR = "sensors"
 
 _LOGGER = logging.getLogger(__name__)

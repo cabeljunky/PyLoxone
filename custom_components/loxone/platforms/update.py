@@ -34,6 +34,10 @@ from homeassistant.helpers.update_coordinator import (
 from ..core.entity import connection_state_signal
 from ..miniserver import get_miniserver_from_hass
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
     from homeassistant.core import HomeAssistant

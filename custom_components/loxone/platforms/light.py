@@ -14,6 +14,10 @@ from ..controls import SetupContext, build_control_entities
 from ..controls.light_controller_v2.actions import ACTIONS as LIGHT_ACTIONS, async_handle_action
 from ..miniserver import get_miniserver_from_hass
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 _LOGGER = logging.getLogger(__name__)
 DEFAULT_NAME = "Loxone Light Controller V2"
 DEFAULT_FORCE_UPDATE = False

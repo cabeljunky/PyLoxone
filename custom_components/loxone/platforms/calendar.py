@@ -36,6 +36,10 @@ from ..controls import SetupContext, build_control_entities
 from ..controls.daytimer import OPERATING_MODE_SCHEDULE
 from ..miniserver import get_miniserver_from_hass
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
     from homeassistant.core import HomeAssistant

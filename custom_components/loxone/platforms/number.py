@@ -21,6 +21,10 @@ from ..controls.base import ControlEntity
 from ..core.helpers import clean_unit
 from ..miniserver import get_miniserver_from_hass
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 _LOGGER = logging.getLogger(__name__)
 
 # Types whose min, max and step come from the states, not from the details.

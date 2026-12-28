@@ -22,6 +22,10 @@ from ..core.helpers import (get_or_create_device)
 from ..miniserver import get_miniserver_from_hass
 from ..controls.smoke_alarm.states import smoke_alarm_device_class, SMOKE_ALARM_LEVELS, smoke_alarm_causes
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 _LOGGER = logging.getLogger(__name__)
 NEW_SENSOR = "binairy_sensors"
 DEFAULT_NAME = "Loxone Binary Sensor"

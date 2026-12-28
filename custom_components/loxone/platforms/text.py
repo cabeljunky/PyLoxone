@@ -19,6 +19,10 @@ from ..controls import SetupContext, build_control_entities
 from ..controls.base import ControlEntity
 from ..miniserver import get_miniserver_from_hass
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 _LOGGER = logging.getLogger(__name__)
 
 # HA rejects a text state longer than the entity's max (default 255).

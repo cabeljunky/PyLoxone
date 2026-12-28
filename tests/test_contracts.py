@@ -203,3 +203,11 @@ def test_the_root_holds_only_what_home_assistant_looks_for():
     assert files == {"__init__.py"} | stubs | ROOT_DATA
     assert dirs == ROOT_DIRS
 
+
+@pytest.mark.parametrize("module", sorted(_platform_modules()))
+def test_platform_sets_parallel_updates(module):
+    """Rule parallel-updates: every platform says how many updates run at once."""
+    tree = ast.parse((INTEGRATION / "platforms" / f"{module}.py").read_text())
+    assert any(isinstance(node, ast.Assign) and any(getattr(t, "id", None) == "PARALLEL_UPDATES" for t in node.targets)
+               for node in tree.body), f"platforms/{module}.py sets no PARALLEL_UPDATES"
+

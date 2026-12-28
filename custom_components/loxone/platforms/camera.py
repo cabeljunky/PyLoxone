@@ -18,6 +18,10 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from ..controls import SetupContext, build_control_entities
 from ..miniserver import get_miniserver_from_hass
 
+# Values are pushed over the Miniserver's websocket and commands share that
+# one connection, which pyloxone-api serialises: no limit is needed here.
+PARALLEL_UPDATES = 0
+
 _LOGGER = logging.getLogger(__name__)
 
 
