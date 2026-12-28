@@ -217,7 +217,12 @@ class WallboxModeEntity(ControlEntity):
         try:
             command = update_mode_command(self._charging_mode, **changes)
         except ValueError as err:
-            raise HomeAssistantError(f"{self._attr_name}: {err}") from err
+            raise HomeAssistantError(
+                f"{self._attr_name}: {err}",
+                translation_domain=DOMAIN,
+                translation_key="entity_error",
+                translation_placeholders={"name": str(self._attr_name), "err": str(err)},
+            ) from err
         self.send(command)
 
     def _extra_attributes(self) -> dict[str, Any]:

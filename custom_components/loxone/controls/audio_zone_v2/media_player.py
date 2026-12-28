@@ -875,7 +875,10 @@ class LoxoneAudioZoneV2(_MiniserverAudioZone):
             }.get(getattr(descriptor, "service", None), "Radio")
             raise HomeAssistantError(
                 f"Choose and play content in Browse media > {folder}. "
-                "Then use Source to return to this room's selection."
+                "Then use Source to return to this room's selection.",
+                translation_domain=DOMAIN,
+                translation_key="choose_and_play_content_in_browse",
+                translation_placeholders={"folder": str(folder)},
             ) from None
         except (AudioCommandError, ValueError, TimeoutError, ClientError):  # fmt: skip
             _LOGGER.warning("Audio source selection failed; no automatic retry was sent")
@@ -1297,22 +1300,44 @@ def audio_zone_play_media_command(media_type: str, media_id: str, announce: bool
     media_id = str(media_id).strip()
     if media_type == MEDIA_TYPE_FAVORITE:
         if not media_id.isdigit():
-            raise ServiceValidationError(f"A zone favourite is its number, not {media_id!r}")
+            raise ServiceValidationError(
+                f"A zone favourite is its number, not {media_id!r}",
+                translation_domain=DOMAIN,
+                translation_key="zone_favourite_its_number_not",
+                translation_placeholders={"media_id": repr(media_id)},
+            )
         return f"playZoneFav/{media_id}"
     if media_type == MEDIA_TYPE_TTS or (announce and "://" not in media_id):
         if not media_id:
-            raise ServiceValidationError("No text to speak")
+            raise ServiceValidationError(
+                "No text to speak",
+                translation_domain=DOMAIN,
+                translation_key="no_text_speak",
+            )
         text = quote(media_id, safe="")
         if volume is None:
             return f"tts/{text}"
         try:
             level = int(volume)
         except (TypeError, ValueError):
-            raise ServiceValidationError(f"The announcement volume is a number 0-100, not {volume!r}") from None
+            raise ServiceValidationError(
+                f"The announcement volume is a number 0-100, not {volume!r}",
+                translation_domain=DOMAIN,
+                translation_key="announcement_volume_number_0_100_not",
+                translation_placeholders={"volume": repr(volume)},
+            ) from None
         if not 0 <= level <= 100:
-            raise ServiceValidationError(f"The announcement volume is a number 0-100, not {volume!r}")
+            raise ServiceValidationError(
+                f"The announcement volume is a number 0-100, not {volume!r}",
+                translation_domain=DOMAIN,
+                translation_key="announcement_volume_number_0_100_not",
+                translation_placeholders={"volume": repr(volume)},
+            )
         return f"tts/{text}/{level}"
     raise ServiceValidationError(
         f"The Loxone zone plays favourites (media type {MEDIA_TYPE_FAVORITE!r}) and texts "
-        f"(media type {MEDIA_TYPE_TTS!r}), not {media_type!r}"
+        f"(media type {MEDIA_TYPE_TTS!r}), not {media_type!r}",
+        translation_domain=DOMAIN,
+        translation_key="loxone_zone_plays_favourites_media_type",
+        translation_placeholders={"favorite_type": repr(MEDIA_TYPE_FAVORITE), "tts_type": repr(MEDIA_TYPE_TTS), "media_type": repr(media_type)},
     )

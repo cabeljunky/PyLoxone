@@ -1091,6 +1091,282 @@
     },
     "audioserver_playback_unavailable": {
       "message": "Audio Server playback is unavailable. No room-start fallback was sent."
+    },
+    "selected_loxone_config_entry_not_loaded": {
+      "message": "The selected Loxone config entry is not loaded"
+    },
+    "no_loaded_loxone_miniserver_has_control": {
+      "message": "No loaded Loxone Miniserver has a control with uuid '{uuid}'"
+    },
+    "token_refresh_failed_for": {
+      "message": "Token refresh failed for '{title}': {err}"
+    },
+    "unknown_entity": {
+      "message": "Unknown entity '{entity_id}'"
+    },
+    "loxone_entry_not_loaded": {
+      "message": "The Loxone entry of '{entity_id}' is not loaded"
+    },
+    "could_not_get_activity_log": {
+      "message": "Could not get the activity log of '{uuid}': {err}"
+    },
+    "could_not_get_note": {
+      "message": "Could not get the note of '{uuid}': {err}"
+    },
+    "unknown_option": {
+      "message": "Unknown option {option}"
+    },
+    "not_entries_sensor_loxone_alarm_clock": {
+      "message": "{entity_id} is not the Entries sensor of a Loxone alarm clock"
+    },
+    "unknown_wake_alarm_sound": {
+      "message": "Unknown wake alarm sound {option}"
+    },
+    "unknown_operating_mode": {
+      "message": "Unknown operating mode {value}"
+    },
+    "alarm_name_must_not_be_empty": {
+      "message": "The alarm name {name} must not be empty or contain '/'"
+    },
+    "new_alarm_entry_needs_name_and": {
+      "message": "A new alarm entry needs a name and a time"
+    },
+    "new_alarm_entry_needs_its_operating": {
+      "message": "A new alarm entry needs its operating modes (or daily)"
+    },
+    "alarm_entry_needs_at_least_one": {
+      "message": "An alarm entry needs at least one operating mode"
+    },
+    "loxone_zone_plays_favourites_media_type": {
+      "message": "The Loxone zone plays favourites (media type {favorite_type}) and texts (media type {tts_type}), not {media_type}"
+    },
+    "zone_favourite_its_number_not": {
+      "message": "A zone favourite is its number, not {media_id}"
+    },
+    "no_text_speak": {
+      "message": "No text to speak"
+    },
+    "announcement_volume_number_0_100_not": {
+      "message": "The announcement volume is a number 0-100, not {volume}"
+    },
+    "choose_and_play_content_in_browse": {
+      "message": "Choose and play content in Browse media > {folder}. Then use Source to return to this room's selection."
+    },
+    "audioserver_did_not_confirm_loudness": {
+      "message": "The Audioserver did not confirm loudness {value}"
+    },
+    "timer_must_end_in_future": {
+      "message": "The timer must end in the future"
+    },
+    "current_mode_controller_not_known_yet": {
+      "message": "The current mode of the controller is not known yet"
+    },
+    "unknown_controller_mode": {
+      "message": "Unknown mode {option}"
+    },
+    "has_no_load": {
+      "message": "{entity_id} has no load {load}"
+    },
+    "not_active_loads_sensor_loxone_energy": {
+      "message": "{entity_id} is not the Active loads sensor of a Loxone energy manager"
+    },
+    "unknown_load_mode": {
+      "message": "Unknown load mode {option}"
+    },
+    "give_every_load_exactly_once_highest": {
+      "message": "Give every load exactly once, highest priority first"
+    },
+    "not_loxone_intelligent_room_controller_v2": {
+      "message": "{entity_id} is not a Loxone Intelligent Room Controller V2"
+    },
+    "not_in_automatic_operating_mode_needs": {
+      "message": "{entity_id} is not in an automatic operating mode; {what} needs a schedule to return to"
+    },
+    "temperature_outside": {
+      "message": "Temperature {temperature} is outside {min_temp}-{max_temp}"
+    },
+    "has_no_running_override_with_end": {
+      "message": "{entity_id} has no running override with an end time"
+    },
+    "entity_is_off": {
+      "message": "{entity_id} is off"
+    },
+    "step_must_not_be_0": {
+      "message": "The step must not be 0"
+    },
+    "eco_offset_must_be_at_least": {
+      "message": "The eco offset must be at least {minimum}"
+    },
+    "comfort_tolerance_must_be_from": {
+      "message": "The comfort tolerance must be from {low} to {high}"
+    },
+    "temperature_override_unknown": {
+      "message": "The temperature of the override is unknown"
+    },
+    "not_in_automatic_operating_mode_temporary": {
+      "message": "{entity_id} is not in an automatic operating mode; a temporary temperature needs a schedule to return to"
+    },
+    "duration_must_be_at_least_one": {
+      "message": "Duration must be at least one minute"
+    },
+    "duration_must_be_at_most_24": {
+      "message": "Duration must be at most 24 hours"
+    },
+    "intercom_control_unavailable_or_locked": {
+      "message": "Intercom control is unavailable or locked"
+    },
+    "voice_reply_must_not_contain": {
+      "message": "A voice reply must not contain '/'"
+    },
+    "could_not_send_intercom_command": {
+      "message": "Could not send the Intercom command"
+    },
+    "switch_on_end_position_adjustment_first": {
+      "message": "Switch on the end position adjustment first"
+    },
+    "unknown_mood": {
+      "message": "Unknown mood {option}"
+    },
+    "has_no_mood_with_id": {
+      "message": "{entity_id} has no mood with the id {mood_id}"
+    },
+    "has_no_light_circuit": {
+      "message": "{entity_id} has no light circuit {key}"
+    },
+    "not_loxone_light_controller_v2": {
+      "message": "{entity_id} is not a Loxone Light Controller V2"
+    },
+    "mood_static_and_cannot_be_changed": {
+      "message": "The mood {name} is static and cannot be changed or deleted"
+    },
+    "there_already_mood_named": {
+      "message": "There already is a mood named {name}"
+    },
+    "position_must_be_below": {
+      "message": "The position must be below {count}"
+    },
+    "id_reserved": {
+      "message": "The id {new_id} is reserved"
+    },
+    "has_no_presence_detection": {
+      "message": "{entity_id} has no presence detection"
+    },
+    "has_no_master_brightness": {
+      "message": "{entity_id} has no master brightness"
+    },
+    "has_no_colour_circuit": {
+      "message": "{entity_id} has no colour circuit {key}"
+    },
+    "times_are_not_known_yet_give": {
+      "message": "The times are not known yet, give both"
+    },
+    "switch_and_has_no_brightness": {
+      "message": "{name} is a switch and has no brightness"
+    },
+    "say_whether_switch_on_or_off": {
+      "message": "Say whether to switch on or off"
+    },
+    "colour_circuit_type": {
+      "message": "{name} is a colour circuit of type {kind}"
+    },
+    "give_colour_or_white_tone_not": {
+      "message": "Give a colour or a white tone, not both"
+    },
+    "white_tone_range": {
+      "message": "{name} supports {tw_min}-{tw_max} K"
+    },
+    "give_colour_hue_and_saturation_or": {
+      "message": "Give a colour (hue and saturation) or a white tone"
+    },
+    "only_supports_white_tones": {
+      "message": "{name} only supports white tones"
+    },
+    "give_brightness_for_dimmer": {
+      "message": "Give a brightness for the dimmer {name}"
+    },
+    "one_time_pulse_must_be_in": {
+      "message": "The one-time pulse must be in the future"
+    },
+    "loxone_radio_block_locked_and_ignores": {
+      "message": "Loxone Radio block {name} is locked and ignores selections"
+    },
+    "target_temperature_not_known_yet": {
+      "message": "The target temperature is not known yet"
+    },
+    "target_temperature_sensor_not_known_yet": {
+      "message": "The target temperature of the sensor is not known yet"
+    },
+    "name_must_not_contain": {
+      "message": "The name must not contain '/'"
+    },
+    "unknown_control": {
+      "message": "Unknown control {option}"
+    },
+    "entity_error": {
+      "message": "{name}: {err}"
+    },
+    "unknown_operating_mode_2": {
+      "message": "Unknown operating mode '{value}'"
+    },
+    "entry_uuid_required": {
+      "message": "entry_uuid is required"
+    },
+    "loxone_entry_not_loaded_2": {
+      "message": "The Loxone entry '{entry_id}' is not loaded"
+    },
+    "unknown_calendar_mode": {
+      "message": "Unknown calendar mode '{value}'"
+    },
+    "invalid_attributes": {
+      "message": "Invalid attributes: {err}"
+    },
+    "could_not_do": {
+      "message": "Could not {what}: {err}"
+    },
+    "could_not_get_operating_mode_schedule": {
+      "message": "Could not get the operating mode schedule: {err}"
+    },
+    "no_loxone_control": {
+      "message": "No Loxone control {uuid}"
+    },
+    "give_entity_id_or_uuid": {
+      "message": "Give entity_id or uuid"
+    },
+    "recorder_not_running": {
+      "message": "The recorder is not running"
+    },
+    "has_no_accumulated_statistics_statisticv2": {
+      "message": "{name} has no accumulated statistics (statisticV2)"
+    },
+    "miniserver_connection_not_encrypted_http_statistics": {
+      "message": "The Miniserver connection is not encrypted (http): the statistics are read with the user's password in HTTP basic authentication. Set allow_unencrypted to read them anyway."
+    },
+    "not_loxone_entity": {
+      "message": "{entity_id} is not a Loxone entity"
+    },
+    "command_failed": {
+      "message": "{command} failed: {err}"
+    },
+    "not_loxone_ac_control": {
+      "message": "{entity_id} is not a Loxone AC control"
+    },
+    "not_loxone_intelligent_room_controller_v2_2": {
+      "message": "{entity_id} is not a Loxone Intelligent Room Controller V2; a temporary temperature is only supported there"
+    },
+    "cannot_be_moved_step_by_step": {
+      "message": "{entity_id} cannot be moved step by step"
+    },
+    "no_alarm_entry": {
+      "message": "{entity_id}: no alarm entry {entry}"
+    },
+    "several_alarm_entries": {
+      "message": "{entity_id}: several alarm entries are named {entry}; give the id"
+    },
+    "no_miniserver_loaded": {
+      "message": "No Loxone Miniserver is loaded"
+    },
+    "several_miniservers_loaded": {
+      "message": "Several Miniservers are loaded: give config_entry_id"
     }
   }
 }

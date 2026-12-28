@@ -18,6 +18,7 @@ from homeassistant.helpers import config_validation as cv
 from homeassistant.util import dt as dt_util
 
 from ...core.const import SENDDOMAIN
+from ...core.const import DOMAIN
 
 LOXONE_EPOCH = datetime(2009, 1, 1)  # naive, UTC based
 # ``override/3/...``: the manual override timer ("fixed setpoint" of an automatic mode).
@@ -127,13 +128,19 @@ class RoomControllerActionsMixin:
         if not 0 <= self._operating_number() < MANUAL_FROM:
             raise ServiceValidationError(
                 f"{self.entity_id} is not in an automatic operating mode; "
-                f"{what} needs a schedule to return to"
+                f"{what} needs a schedule to return to",
+                translation_domain=DOMAIN,
+                translation_key="not_in_automatic_operating_mode_needs",
+                translation_placeholders={"entity_id": str(self.entity_id), "what": str(what)},
             )
 
     def _check_temperature(self, temperature: float) -> None:
         if not self.min_temp <= temperature <= self.max_temp:
             raise ServiceValidationError(
-                f"Temperature {temperature} is outside {self.min_temp}-{self.max_temp}"
+                f"Temperature {temperature} is outside {self.min_temp}-{self.max_temp}",
+                translation_domain=DOMAIN,
+                translation_key="temperature_outside",
+                translation_placeholders={"temperature": str(temperature), "min_temp": str(self.min_temp), "max_temp": str(self.max_temp)},
             )
 
     def set_temperature_mode(self, mode: str, until: datetime) -> None:
@@ -153,7 +160,10 @@ class RoomControllerActionsMixin:
         """New end for the running override: the same override, started again."""
         if self._override_until_local() is None:
             raise ServiceValidationError(
-                f"{self.entity_id} has no running override with an end time"
+                f"{self.entity_id} has no running override with an end time",
+                translation_domain=DOMAIN,
+                translation_key="has_no_running_override_with_end",
+                translation_placeholders={"entity_id": str(self.entity_id)},
             )
         active = int(self.get_state_value("activeMode"))
         if active >= 256:
@@ -163,7 +173,11 @@ class RoomControllerActionsMixin:
             # NOT CHECKED on a Miniserver: keep the temperature it holds.
             target = self.get_state_value("tempTarget")
             if target is None:
-                raise ServiceValidationError("The temperature of the override is unknown")
+                raise ServiceValidationError(
+                    "The temperature of the override is unknown",
+                    translation_domain=DOMAIN,
+                    translation_key="temperature_override_unknown",
+                )
             temperature = f"{target:.6f}"
         else:
             temperature = "NaN"
@@ -175,7 +189,12 @@ class RoomControllerActionsMixin:
         self._check_temperature(temperature)
         operating = self._operating_number()
         if operating == OFF:
-            raise ServiceValidationError(f"{self.entity_id} is off")
+            raise ServiceValidationError(
+                f"{self.entity_id} is off",
+                translation_domain=DOMAIN,
+                translation_key="entity_is_off",
+                translation_placeholders={"entity_id": str(self.entity_id)},
+            )
         if until is None:
             # Unlimited is not an override but the manual operating mode.
             if operating < MANUAL_FROM:
@@ -217,9 +236,18 @@ class RoomControllerActionsMixin:
     def step_temperature(self, step: float) -> None:
         """Raise or lower the target temperature by ``step``, as -/+ in the app."""
         if step == 0:
-            raise ServiceValidationError("The step must not be 0")
+            raise ServiceValidationError(
+                "The step must not be 0",
+                translation_domain=DOMAIN,
+                translation_key="step_must_not_be_0",
+            )
         if self._operating_number() == OFF:
-            raise ServiceValidationError(f"{self.entity_id} is off")
+            raise ServiceValidationError(
+                f"{self.entity_id} is off",
+                translation_domain=DOMAIN,
+                translation_key="entity_is_off",
+                translation_placeholders={"entity_id": str(self.entity_id)},
+            )
         direction = "increase" if step > 0 else "decrease"
         self._send_command(f"{direction}temperature/{abs(step):.6f}")
         self.schedule_update_ha_state()
@@ -228,11 +256,19 @@ class RoomControllerActionsMixin:
         """One of the six stored temperatures of the room controller."""
         if setting.startswith("eco") and value < MIN_ECO_OFFSET:
             raise ServiceValidationError(
-                f"The eco offset must be at least {MIN_ECO_OFFSET}"
+                f"The eco offset must be at least {MIN_ECO_OFFSET}",
+                translation_domain=DOMAIN,
+                translation_key="eco_offset_must_be_at_least",
+                translation_placeholders={"minimum": str(MIN_ECO_OFFSET)},
             )
         low, high = COMFORT_TOLERANCE
         if setting == "comfort_tolerance" and not low <= value <= high:
-            raise ServiceValidationError(f"The comfort tolerance must be from {low} to {high}")
+            raise ServiceValidationError(
+                f"The comfort tolerance must be from {low} to {high}",
+                translation_domain=DOMAIN,
+                translation_key="comfort_tolerance_must_be_from",
+                translation_placeholders={"low": str(low), "high": str(high)},
+            )
         self._send_command(f"{TEMPERATURE_SETTINGS[setting]}/{value:.6f}")
         self.schedule_update_ha_state()
 
@@ -242,6 +278,9 @@ async def async_handle_action(entity: Any, call, method: str, fields: list[str])
     other climate entities get a clear error instead of a missing method."""
     if not isinstance(entity, RoomControllerActionsMixin):
         raise ServiceValidationError(
-            f"{entity.entity_id} is not a Loxone Intelligent Room Controller V2"
+            f"{entity.entity_id} is not a Loxone Intelligent Room Controller V2",
+            translation_domain=DOMAIN,
+            translation_key="not_loxone_intelligent_room_controller_v2",
+            translation_placeholders={"entity_id": str(entity.entity_id)},
         )
     getattr(entity, method)(**{name: call.data[name] for name in fields if name in call.data})

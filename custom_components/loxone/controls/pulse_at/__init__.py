@@ -26,6 +26,7 @@ from homeassistant.exceptions import ServiceValidationError
 from ..base import ControlEntity, SetupContext
 from ..spec import (LOXONE_EPOCH, BinarySpec, ButtonSpec, NumberSpec, SensorSpec, integer, loxone_time,
                    spec_controls)
+from ...core.const import DOMAIN
 
 
 def clock_time(value: Any) -> str | None:
@@ -85,7 +86,11 @@ class PulseOneTime(_PulseAtEntity, DateTimeEntity):
             value = value.replace(tzinfo=dt.UTC)
         seconds = int((value - LOXONE_EPOCH).total_seconds())
         if value <= dt.datetime.now(dt.UTC):
-            raise ServiceValidationError("The one-time pulse must be in the future")
+            raise ServiceValidationError(
+                "The one-time pulse must be in the future",
+                translation_domain=DOMAIN,
+                translation_key="one_time_pulse_must_be_in",
+            )
         self.send(f"setOneTimePulse/{seconds}")
 
 

@@ -64,6 +64,7 @@ from ..spec import (
     temperature_unit,
     text,
 )
+from ...core.const import DOMAIN
 
 DEVICE_STATE = {0: "running", 1: "offline", 2: "off", 3: "error", 4: "asleep"}
 # Index in sensorInfo / setSensor -> (key prefix, name prefix, target state).
@@ -150,9 +151,17 @@ class _SensorSetting(_SteakEntity):
 
     def _set_sensor(self, target: float | None, name: str) -> None:
         if target is None:
-            raise ServiceValidationError("The target temperature of the sensor is not known yet")
+            raise ServiceValidationError(
+                "The target temperature of the sensor is not known yet",
+                translation_domain=DOMAIN,
+                translation_key="target_temperature_sensor_not_known_yet",
+            )
         if "/" in name:
-            raise ServiceValidationError("The name must not contain '/'")
+            raise ServiceValidationError(
+                "The name must not contain '/'",
+                translation_domain=DOMAIN,
+                translation_key="name_must_not_contain",
+            )
         self.send(f"setSensor/{self._index}/{target:g}/{name}")
 
 
@@ -243,7 +252,12 @@ class SteakActiveControlSelect(_SteakEntity, SelectEntity):
 
     async def async_select_option(self, option: str) -> None:
         if option not in self._controls:
-            raise ServiceValidationError(f"Unknown control {option!r}")
+            raise ServiceValidationError(
+                f"Unknown control {option!r}",
+                translation_domain=DOMAIN,
+                translation_key="unknown_control",
+                translation_placeholders={"option": repr(option)},
+            )
         self.send(f"setActive/{self._controls.index(option)}")
 
 

@@ -211,3 +211,39 @@ def test_platform_sets_parallel_updates(module):
     assert any(isinstance(node, ast.Assign) and any(getattr(t, "id", None) == "PARALLEL_UPDATES" for t in node.targets)
                for node in tree.body), f"platforms/{module}.py sets no PARALLEL_UPDATES"
 
+
+
+def _raised_errors():
+    """(path, line, key, placeholders) of every HomeAssistantError / ServiceValidationError raised."""
+    found = []
+    for path in sorted(INTEGRATION.rglob("*.py")):
+        for node in ast.walk(ast.parse(path.read_text())):
+            if not (isinstance(node, ast.Raise) and isinstance(node.exc, ast.Call)):
+                continue
+            func = node.exc.func
+            name = func.id if isinstance(func, ast.Name) else getattr(func, "attr", None)
+            if name not in {"HomeAssistantError", "ServiceValidationError"}:
+                continue
+            kwargs = {k.arg: k.value for k in node.exc.keywords if k.arg}
+            key = kwargs.get("translation_key")
+            placeholders = kwargs.get("translation_placeholders")
+            found.append((
+                f"{path.relative_to(INTEGRATION)}:{node.lineno}",
+                key.value if isinstance(key, ast.Constant) else None,
+                sorted(k.value for k in placeholders.keys) if isinstance(placeholders, ast.Dict) else [],
+            ))
+    return found
+
+
+def test_every_raised_error_is_translated():
+    """Rule exception-translations: the frontend shows the error in the user's language."""
+    messages = _translation("en")["exceptions"]
+    problems = []
+    for where, key, placeholders in _raised_errors():
+        if key is None:
+            problems.append(f"{where}: no translation_key")
+        elif key not in messages:
+            problems.append(f"{where}: {key} not in en.json exceptions")
+        elif sorted(re.findall(r"\{(\w+)\}", messages[key]["message"])) != placeholders:
+            problems.append(f"{where}: placeholders of {key} differ from en.json")
+    assert problems == []

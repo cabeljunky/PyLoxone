@@ -59,6 +59,7 @@ from homeassistant.exceptions import HomeAssistantError
 
 from ..base import ControlDef, ControlEntity, SetupContext
 from ..spec import BinarySpec, ButtonSpec, online, SensorSpec, SwitchSpec, integer, mapped, number, spec_controls, text
+from ...core.const import DOMAIN
 
 _LOGGER = logging.getLogger(__name__)
 KEEPALIVE = 4.0
@@ -181,7 +182,11 @@ class EndPositionAdjuster:
 
     async def output(self, hass, bit: int, on: bool) -> None:
         if on and not self.active:
-            raise HomeAssistantError("Switch on the end position adjustment first")
+            raise HomeAssistantError(
+                "Switch on the end position adjustment first",
+                translation_domain=DOMAIN,
+                translation_key="switch_on_end_position_adjustment_first",
+            )
         self.bits = (self.bits | bit) if on else (self.bits & ~bit)
         self.send(f"endPosAdjustment/{self.bits}")
         if self.bits and (self._output_task is None or self._output_task.done()):

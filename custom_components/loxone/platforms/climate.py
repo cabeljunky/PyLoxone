@@ -26,6 +26,7 @@ from ..controls.i_room_controller_v2.actions import (ACTIONS as IRC_ACTIONS, asy
 from ..miniserver import get_miniserver_from_hass
 from ..controls.i_room_controller_v2.climate import LoxoneRoomControllerV2
 from ..controls.ac_control.climate import AC_RENAME_COMMANDS, LoxoneAcControl
+from ..core.const import DOMAIN
 
 # Values are pushed over the Miniserver's websocket and commands share that
 # one connection, which pyloxone-api serialises: no limit is needed here.
@@ -129,7 +130,12 @@ AC_ACTIONS: dict[str, tuple[dict, str]] = {
 
 async def _async_handle_ac_action(entity, call, method: str, fields: list[str]) -> None:
     if not isinstance(entity, LoxoneAcControl):
-        raise ServiceValidationError(f"{entity.entity_id} is not a Loxone AC control")
+        raise ServiceValidationError(
+            f"{entity.entity_id} is not a Loxone AC control",
+            translation_domain=DOMAIN,
+            translation_key="not_loxone_ac_control",
+            translation_placeholders={"entity_id": str(entity.entity_id)},
+        )
     getattr(entity, method)(**{name: call.data[name] for name in fields if name in call.data})
 
 
@@ -152,7 +158,10 @@ async def _async_set_temporary_temperature(entity, call: ServiceCall) -> None:
     if not isinstance(entity, LoxoneRoomControllerV2):
         raise ServiceValidationError(
             f"{entity.entity_id} is not a Loxone Intelligent Room Controller V2; "
-            "a temporary temperature is only supported there"
+            "a temporary temperature is only supported there",
+            translation_domain=DOMAIN,
+            translation_key="not_loxone_intelligent_room_controller_v2_2",
+            translation_placeholders={"entity_id": str(entity.entity_id)},
         )
     entity.set_temporary_temperature(
         call.data[ATTR_TEMPERATURE], call.data.get(ATTR_DURATION)

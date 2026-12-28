@@ -41,12 +41,24 @@ def _coordinator(hass: HomeAssistant, call):
     entry_id = call.data.get(ATTR_CONFIG_ENTRY_ID)
     if entry_id:
         if entry_id not in loaded:
-            raise HomeAssistantError(f"The Loxone entry '{entry_id}' is not loaded")
+            raise HomeAssistantError(
+                f"The Loxone entry '{entry_id}' is not loaded",
+                translation_domain=DOMAIN,
+                translation_key="loxone_entry_not_loaded_2",
+                translation_placeholders={"entry_id": str(entry_id)},
+            )
         return loaded[entry_id]
     if len(loaded) != 1:
+        if not loaded:
+            raise HomeAssistantError(
+                "No Loxone Miniserver is loaded",
+                translation_domain=DOMAIN,
+                translation_key="no_miniserver_loaded",
+            )
         raise HomeAssistantError(
-            "No Loxone Miniserver is loaded" if not loaded
-            else "Several Miniservers are loaded: give config_entry_id"
+            "Several Miniservers are loaded: give config_entry_id",
+            translation_domain=DOMAIN,
+            translation_key="several_miniservers_loaded",
         )
     return next(iter(loaded.values()))
 
@@ -60,7 +72,12 @@ def _operating_mode(value, names: dict[int, str]) -> int:
     for mode_id, name in names.items():
         if name.casefold() == str(value).strip().casefold():
             return mode_id
-    raise HomeAssistantError(f"Unknown operating mode '{value}'")
+    raise HomeAssistantError(
+        f"Unknown operating mode '{value}'",
+        translation_domain=DOMAIN,
+        translation_key="unknown_operating_mode_2",
+        translation_placeholders={"value": str(value)},
+    )
 
 
 def _calendar_mode(value) -> int:
@@ -72,7 +89,12 @@ def _calendar_mode(value) -> int:
     try:
         return int(oms.CalendarMode[str(value).strip().upper()])
     except KeyError as err:
-        raise HomeAssistantError(f"Unknown calendar mode '{value}'") from err
+        raise HomeAssistantError(
+            f"Unknown calendar mode '{value}'",
+            translation_domain=DOMAIN,
+            translation_key="unknown_calendar_mode",
+            translation_placeholders={"value": str(value)},
+        ) from err
 
 
 def _entry_command(coordinator, call, uuid: str | None) -> str:
@@ -81,7 +103,12 @@ def _entry_command(coordinator, call, uuid: str | None) -> str:
     try:
         attributes = oms.normalize_attributes(calendar_mode, call.data.get(ATTR_ATTRIBUTES))
     except ValueError as err:
-        raise HomeAssistantError(f"Invalid attributes: {err}") from err
+        raise HomeAssistantError(
+            f"Invalid attributes: {err}",
+            translation_domain=DOMAIN,
+            translation_key="invalid_attributes",
+            translation_placeholders={"err": str(err)},
+        ) from err
     return oms.entry_command(
         call.data.get(ATTR_NAME) or "",
         _operating_mode(call.data.get(ATTR_OPERATING_MODE), names),
@@ -95,7 +122,12 @@ async def _send(coordinator, command: str, what: str):
     try:
         return await oms.async_request(coordinator.api, command)
     except ERRORS as err:
-        raise HomeAssistantError(f"Could not {what}: {err}") from err
+        raise HomeAssistantError(
+            f"Could not {what}: {err}",
+            translation_domain=DOMAIN,
+            translation_key="could_not_do",
+            translation_placeholders={"what": str(what), "err": str(err)},
+        ) from err
 
 
 async def async_handle_get_schedule(hass: HomeAssistant, call) -> dict:
@@ -104,7 +136,12 @@ async def async_handle_get_schedule(hass: HomeAssistant, call) -> dict:
     try:
         entries = await oms.async_get_entries(coordinator.api)
     except ERRORS as err:
-        raise HomeAssistantError(f"Could not get the operating mode schedule: {err}") from err
+        raise HomeAssistantError(
+            f"Could not get the operating mode schedule: {err}",
+            translation_domain=DOMAIN,
+            translation_key="could_not_get_operating_mode_schedule",
+            translation_placeholders={"err": str(err)},
+        ) from err
     names = oms.operating_mode_names(coordinator.api.structure_file)
     result = []
     for entry in entries:
@@ -126,7 +163,11 @@ async def async_handle_update_entry(hass: HomeAssistant, call) -> None:
     coordinator = _coordinator(hass, call)
     uuid = call.data.get(ATTR_ENTRY_UUID)
     if not uuid:
-        raise HomeAssistantError("entry_uuid is required")
+        raise HomeAssistantError(
+            "entry_uuid is required",
+            translation_domain=DOMAIN,
+            translation_key="entry_uuid_required",
+        )
     await _send(coordinator, _entry_command(coordinator, call, uuid), "update the entry")
 
 
@@ -134,7 +175,11 @@ async def async_handle_delete_entry(hass: HomeAssistant, call) -> None:
     coordinator = _coordinator(hass, call)
     uuid = call.data.get(ATTR_ENTRY_UUID)
     if not uuid:
-        raise HomeAssistantError("entry_uuid is required")
+        raise HomeAssistantError(
+            "entry_uuid is required",
+            translation_domain=DOMAIN,
+            translation_key="entry_uuid_required",
+        )
     await _send(coordinator, oms.delete_command(uuid), "delete the entry")
 
 

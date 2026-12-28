@@ -341,14 +341,22 @@ class IntercomActor(IntercomEntity):
 
     async def _command(self, command, uuid=None):
         if not self.available:
-            raise HomeAssistantError("Intercom control is unavailable or locked")
+            raise HomeAssistantError(
+                "Intercom control is unavailable or locked",
+                translation_domain=DOMAIN,
+                translation_key="intercom_control_unavailable_or_locked",
+            )
         try:
             async with asyncio.timeout(COMMAND_TIMEOUT):
                 await self.device.coordinator.api.send_websocket_command(uuid or self.device.action_uuid, command)
         except Exception as error:
             # The error text may carry connection details; log the type only.
             _LOGGER.warning("Intercom command failed (%s)", type(error).__name__)
-            raise HomeAssistantError("Could not send the Intercom command") from None
+            raise HomeAssistantError(
+                "Could not send the Intercom command",
+                translation_domain=DOMAIN,
+                translation_key="could_not_send_intercom_command",
+            ) from None
 
 
 class IntercomMute(IntercomActor, SwitchEntity):
@@ -435,7 +443,11 @@ class IntercomReplies(IntercomActor, TextEntity):
     async def async_set_value(self, value):
         replies = [part.strip() for part in value.split("|") if part.strip()]
         if any("/" in reply for reply in replies):
-            raise HomeAssistantError("A voice reply must not contain '/'")
+            raise HomeAssistantError(
+                "A voice reply must not contain '/'",
+                translation_domain=DOMAIN,
+                translation_key="voice_reply_must_not_contain",
+            )
         await self._command("setAnswers/" + "/".join(replies))
 
 
@@ -510,7 +522,12 @@ class IntercomVideoSetting(IntercomActor, SelectEntity):
                 command = "setframerate" if self._part == "framerate" else "setresolution"
                 await self._command(f"{command}/{1 if self._internal else 0}/{ident}")
                 return
-        raise HomeAssistantError(f"Unknown option {option!r}")
+        raise HomeAssistantError(
+            f"Unknown option {option!r}",
+            translation_domain=DOMAIN,
+            translation_key="unknown_option",
+            translation_placeholders={"option": repr(option)},
+        )
 
 
 class IntercomBellImages(IntercomActor, RestoreNumber):

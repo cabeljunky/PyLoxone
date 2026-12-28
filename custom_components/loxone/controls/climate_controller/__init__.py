@@ -255,7 +255,11 @@ class ClimateTimer(ControlEntity, DateTimeEntity):
     async def async_set_value(self, value: dt.datetime) -> None:
         until = _loxone_seconds(value)
         if until <= _loxone_seconds(dt.datetime.now(dt.UTC)):
-            raise ServiceValidationError("The timer must end in the future")
+            raise ServiceValidationError(
+                "The timer must end in the future",
+                translation_domain=DOMAIN,
+                translation_key="timer_must_end_in_future",
+            )
         self.send(self.command(until))
 
 
@@ -282,7 +286,11 @@ class _ModeTimerCommand:
 
     def _mode_timer_command(self, until: int) -> str:
         if self._mode is None:
-            raise ServiceValidationError("The current mode of the controller is not known yet")
+            raise ServiceValidationError(
+                "The current mode of the controller is not known yet",
+                translation_domain=DOMAIN,
+                translation_key="current_mode_controller_not_known_yet",
+            )
         return f"startmodetimer/{self._mode}/{until}/{self._mode_after()}"
 
 
@@ -332,7 +340,12 @@ class ModeAfterTimerSelect(ControlEntity, SelectEntity, RestoreEntity):
 
     async def async_select_option(self, option: str) -> None:
         if option not in self._attr_options:
-            raise ServiceValidationError(f"Unknown mode {option!r}")
+            raise ServiceValidationError(
+                f"Unknown mode {option!r}",
+                translation_domain=DOMAIN,
+                translation_key="unknown_controller_mode",
+                translation_placeholders={"option": repr(option)},
+            )
         self._attr_current_option = option
         self.async_write_ha_state()
 

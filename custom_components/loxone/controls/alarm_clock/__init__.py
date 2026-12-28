@@ -91,6 +91,7 @@ from ..spec import (
     number,
     spec_controls,
 )
+from ...core.const import DOMAIN
 
 DEVICE_STATE = {0: "none", 1: "offline", 2: "online"}
 
@@ -385,9 +386,18 @@ class AlarmEntriesSensor(AlarmClockSensor):
                    if str(item.get("name", "")).casefold() == key.casefold()]
         if len(matches) == 1:
             return matches[0]
+        if not matches:
+            raise ServiceValidationError(
+                f"{self.entity_id}: no alarm entry {entry!r}",
+                translation_domain=DOMAIN,
+                translation_key="no_alarm_entry",
+                translation_placeholders={"entity_id": str(self.entity_id), "entry": repr(entry)},
+            )
         raise ServiceValidationError(
-            f"{self.entity_id}: no alarm entry {entry!r}" if not matches
-            else f"{self.entity_id}: several alarm entries are named {entry!r}; give the id"
+            f"{self.entity_id}: several alarm entries are named {entry!r}; give the id",
+            translation_domain=DOMAIN,
+            translation_key="several_alarm_entries",
+            translation_placeholders={"entity_id": str(self.entity_id), "entry": repr(entry)},
         )
 
     def _mode_id(self, value: Any) -> int:
@@ -398,9 +408,19 @@ class AlarmEntriesSensor(AlarmClockSensor):
             for mode in sorted(known):
                 if mode_name(self._names, mode).casefold() == str(value).strip().casefold():
                     return mode
-            raise ServiceValidationError(f"Unknown operating mode {value!r}") from None
+            raise ServiceValidationError(
+                f"Unknown operating mode {value!r}",
+                translation_domain=DOMAIN,
+                translation_key="unknown_operating_mode",
+                translation_placeholders={"value": repr(value)},
+            ) from None
         if mode < 0:
-            raise ServiceValidationError(f"Unknown operating mode {value!r}")
+            raise ServiceValidationError(
+                f"Unknown operating mode {value!r}",
+                translation_domain=DOMAIN,
+                translation_key="unknown_operating_mode",
+                translation_placeholders={"value": repr(value)},
+            )
         return mode
 
     def set_alarm_clock_entry(self, entry: str | None = None, name: str | None = None,
@@ -413,14 +433,27 @@ class AlarmEntriesSensor(AlarmClockSensor):
             ids = [int(entry_id) for entry_id in entries if entry_id.isdigit()]
             entry_id = str(max(ids, default=0) + 1)
             if name is None or time is None:
-                raise ServiceValidationError("A new alarm entry needs a name and a time")
+                raise ServiceValidationError(
+                    "A new alarm entry needs a name and a time",
+                    translation_domain=DOMAIN,
+                    translation_key="new_alarm_entry_needs_name_and",
+                )
             if not modes and not daily:
-                raise ServiceValidationError("A new alarm entry needs its operating modes (or daily)")
+                raise ServiceValidationError(
+                    "A new alarm entry needs its operating modes (or daily)",
+                    translation_domain=DOMAIN,
+                    translation_key="new_alarm_entry_needs_its_operating",
+                )
         else:
             entry_id, existing = self._find(entry)
         name = existing.get("name", "") if name is None else name.strip()
         if not name or "/" in name:
-            raise ServiceValidationError(f"The alarm name {name!r} must not be empty or contain '/'")
+            raise ServiceValidationError(
+                f"The alarm name {name!r} must not be empty or contain '/'",
+                translation_domain=DOMAIN,
+                translation_key="alarm_name_must_not_be_empty",
+                translation_placeholders={"name": repr(name)},
+            )
         seconds = (integer(existing.get("alarmTime")) if time is None
                    else time.hour * 3600 + time.minute * 60 + time.second)
         is_active = bool(existing.get("isActive", True)) if active is None else active
@@ -432,7 +465,11 @@ class AlarmEntriesSensor(AlarmClockSensor):
             if daily:
                 mode_ids = sorted({*mode_ids, *WEEKDAY_MODES})
             if not mode_ids:
-                raise ServiceValidationError("An alarm entry needs at least one operating mode")
+                raise ServiceValidationError(
+                    "An alarm entry needs at least one operating mode",
+                    translation_domain=DOMAIN,
+                    translation_key="alarm_entry_needs_at_least_one",
+                )
             last = ",".join(str(mode) for mode in mode_ids)
         self.send(f"entryList/put/{entry_id}/{name}/{seconds}/{int(is_active)}/{last}")
 
@@ -460,7 +497,12 @@ ACTIONS = {
 async def async_handle_action(entity: Any, call, method: str, fields: list[str]) -> None:
     """Registered for the whole sensor platform: other sensors get a clear error."""
     if not isinstance(entity, AlarmEntriesSensor):
-        raise ServiceValidationError(f"{entity.entity_id} is not the Entries sensor of a Loxone alarm clock")
+        raise ServiceValidationError(
+            f"{entity.entity_id} is not the Entries sensor of a Loxone alarm clock",
+            translation_domain=DOMAIN,
+            translation_key="not_entries_sensor_loxone_alarm_clock",
+            translation_placeholders={"entity_id": str(entity.entity_id)},
+        )
     getattr(entity, method)(**{name: call.data[name] for name in fields if name in call.data})
 
 
@@ -506,7 +548,12 @@ class WakeAlarmSoundSelect(ControlEntity, SelectEntity):
             if name == option:
                 self.send(f"setWakeAlarmSound/{sound}")
                 return
-        raise ServiceValidationError(f"Unknown wake alarm sound {option!r}")
+        raise ServiceValidationError(
+            f"Unknown wake alarm sound {option!r}",
+            translation_domain=DOMAIN,
+            translation_key="unknown_wake_alarm_sound",
+            translation_placeholders={"option": repr(option)},
+        )
 
 
 def _sound_select(control: dict, ctx: SetupContext) -> list:

@@ -61,6 +61,7 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 
 from ...core.const import SENDDOMAIN
+from ...core.const import DOMAIN
 
 # The web interface sends id 9 for every new mood and the Miniserver hands out
 # the first free id itself (it answered 3 twice). We send the first free id from
@@ -243,13 +244,21 @@ class LightControllerActionsMixin:
         for mood in self._moodlist:
             if mood.get("id") == mood_id:
                 return mood
-        raise ServiceValidationError(f"{self.entity_id} has no mood with the id {mood_id}")
+        raise ServiceValidationError(
+            f"{self.entity_id} has no mood with the id {mood_id}",
+            translation_domain=DOMAIN,
+            translation_key="has_no_mood_with_id",
+            translation_placeholders={"entity_id": str(self.entity_id), "mood_id": str(mood_id)},
+        )
 
     def _editable_mood(self, mood_id: int) -> dict:
         mood = self._mood(mood_id)
         if mood.get("static"):
             raise ServiceValidationError(
-                f"The mood {mood.get('name')!r} is static and cannot be changed or deleted"
+                f"The mood {mood.get('name')!r} is static and cannot be changed or deleted",
+                translation_domain=DOMAIN,
+                translation_key="mood_static_and_cannot_be_changed",
+                translation_placeholders={"name": repr(mood.get('name'))},
             )
         return mood
 
@@ -278,7 +287,12 @@ class LightControllerActionsMixin:
         interface sends 9 and got 3); find the mood by its name afterwards.
         """
         if any(mood.get("name") == name for mood in self._moodlist):
-            raise ServiceValidationError(f"There already is a mood named {name!r}")
+            raise ServiceValidationError(
+                f"There already is a mood named {name!r}",
+                translation_domain=DOMAIN,
+                translation_key="there_already_mood_named",
+                translation_placeholders={"name": repr(name)},
+            )
         used = {mood.get("id") for mood in self._moodlist}
         new_id = FIRST_NEW_MOOD_ID
         while new_id in used or new_id in (ALL_ON_MOOD_ID, OFF_MOOD_ID):
@@ -301,7 +315,12 @@ class LightControllerActionsMixin:
         """
         self._editable_mood(mood_id)
         if any(m.get("name") == name and m.get("id") != mood_id for m in self._moodlist):
-            raise ServiceValidationError(f"There already is a mood named {name!r}")
+            raise ServiceValidationError(
+                f"There already is a mood named {name!r}",
+                translation_domain=DOMAIN,
+                translation_key="there_already_mood_named",
+                translation_placeholders={"name": repr(name)},
+            )
         self._send_command(f"setmoodname/{mood_id}/{name}")
         self.schedule_update_ha_state()
 
@@ -317,7 +336,10 @@ class LightControllerActionsMixin:
         self._mood(mood_id)
         if position >= len(self._moodlist):
             raise ServiceValidationError(
-                f"The position must be below {len(self._moodlist)}"
+                f"The position must be below {len(self._moodlist)}",
+                translation_domain=DOMAIN,
+                translation_key="position_must_be_below",
+                translation_placeholders={"count": str(len(self._moodlist))},
             )
         self._send_command(f"{MOVE_COMMANDS[list]}/{mood_id}/{position}")
         self.schedule_update_ha_state()
@@ -330,7 +352,12 @@ class LightControllerActionsMixin:
         """
         self._editable_mood(mood_id)
         if new_id in (ALL_ON_MOOD_ID, OFF_MOOD_ID):
-            raise ServiceValidationError(f"The id {new_id} is reserved")
+            raise ServiceValidationError(
+                f"The id {new_id} is reserved",
+                translation_domain=DOMAIN,
+                translation_key="id_reserved",
+                translation_placeholders={"new_id": str(new_id)},
+            )
         self._send_command(f"setmoodid/{mood_id}/{new_id}")
         self.schedule_update_ha_state()
 
@@ -365,7 +392,12 @@ class LightControllerActionsMixin:
         The current setting is bit 2 (value 2) of the ``presence`` attribute.
         """
         if "presence" not in self.states:
-            raise ServiceValidationError(f"{self.entity_id} has no presence detection")
+            raise ServiceValidationError(
+                f"{self.entity_id} has no presence detection",
+                translation_domain=DOMAIN,
+                translation_key="has_no_presence_detection",
+                translation_placeholders={"entity_id": str(self.entity_id)},
+            )
         self._send_command(f"presence/{'on' if enabled else 'off'}")
         self.schedule_update_ha_state()
 
@@ -375,7 +407,12 @@ class LightControllerActionsMixin:
         for circuit in self._circuits:
             if circuit["key"] == key:
                 return circuit
-        raise ServiceValidationError(f"{self.entity_id} has no light circuit {key!r}")
+        raise ServiceValidationError(
+            f"{self.entity_id} has no light circuit {key!r}",
+            translation_domain=DOMAIN,
+            translation_key="has_no_light_circuit",
+            translation_placeholders={"entity_id": str(self.entity_id), "key": repr(key)},
+        )
 
     def rename_circuit(self, circuit: str, name: str) -> None:
         """Rename one light circuit.
@@ -405,23 +442,47 @@ class LightControllerActionsMixin:
         kind = info["type"]
         if kind == "Switch":
             if brightness is not None:
-                raise ServiceValidationError(f"{info['name']} is a switch and has no brightness")
+                raise ServiceValidationError(
+                    f"{info['name']} is a switch and has no brightness",
+                    translation_domain=DOMAIN,
+                    translation_key="switch_and_has_no_brightness",
+                    translation_placeholders={"name": str(info['name'])},
+                )
             if on is None:
-                raise ServiceValidationError("Say whether to switch on or off")
+                raise ServiceValidationError(
+                    "Say whether to switch on or off",
+                    translation_domain=DOMAIN,
+                    translation_key="say_whether_switch_on_or_off",
+                )
             self._send_to(info["uuid"], "on" if on else "off")
         elif kind in ("Dimmer", "EIBDimmer"):
             if brightness is None:
                 if on is not False:
-                    raise ServiceValidationError(f"Give a brightness for the dimmer {info['name']}")
+                    raise ServiceValidationError(
+                        f"Give a brightness for the dimmer {info['name']}",
+                        translation_domain=DOMAIN,
+                        translation_key="give_brightness_for_dimmer",
+                        translation_placeholders={"name": str(info['name'])},
+                    )
                 brightness = 0.0
             self._send_to(info["uuid"], f"{brightness:.6f}")
         else:
-            raise ServiceValidationError(f"{info['name']} is a colour circuit of type {kind}")
+            raise ServiceValidationError(
+                f"{info['name']} is a colour circuit of type {kind}",
+                translation_domain=DOMAIN,
+                translation_key="colour_circuit_type",
+                translation_placeholders={"name": str(info['name']), "kind": str(kind)},
+            )
         self.schedule_update_ha_state()
 
     def set_master_brightness(self, brightness: float) -> None:
         if not self._master_value_uuid:
-            raise ServiceValidationError(f"{self.entity_id} has no master brightness")
+            raise ServiceValidationError(
+                f"{self.entity_id} has no master brightness",
+                translation_domain=DOMAIN,
+                translation_key="has_no_master_brightness",
+                translation_placeholders={"entity_id": str(self.entity_id)},
+            )
         self._send_to(self._master_value_uuid, f"{brightness:.6f}")
         self.schedule_update_ha_state()
 
@@ -431,7 +492,12 @@ class LightControllerActionsMixin:
         """A colour circuit, or ``masterColor``, with its uuid and Kelvin range."""
         picker = (self._pickers or {}).get(key)
         if picker is None:
-            raise ServiceValidationError(f"{self.entity_id} has no colour circuit {key!r}")
+            raise ServiceValidationError(
+                f"{self.entity_id} has no colour circuit {key!r}",
+                translation_domain=DOMAIN,
+                translation_key="has_no_colour_circuit",
+                translation_placeholders={"entity_id": str(self.entity_id), "key": repr(key)},
+            )
         return picker
 
     def set_color(
@@ -449,18 +515,34 @@ class LightControllerActionsMixin:
         picker = self._picker(circuit)
         if color_temp_kelvin is not None:
             if hue is not None:
-                raise ServiceValidationError("Give a colour or a white tone, not both")
+                raise ServiceValidationError(
+                    "Give a colour or a white tone, not both",
+                    translation_domain=DOMAIN,
+                    translation_key="give_colour_or_white_tone_not",
+                )
             if not picker["tw_min"] <= color_temp_kelvin <= picker["tw_max"]:
                 raise ServiceValidationError(
-                    f"{picker['name']} supports {picker['tw_min']}-{picker['tw_max']} K"
+                    f"{picker['name']} supports {picker['tw_min']}-{picker['tw_max']} K",
+                    translation_domain=DOMAIN,
+                    translation_key="white_tone_range",
+                    translation_placeholders={"name": str(picker['name']), "tw_min": str(picker['tw_min']), "tw_max": str(picker['tw_max'])},
                 )
             command = f"temp({round(brightness)},{color_temp_kelvin})"
         elif hue is not None:
             if picker["picker"] == "TunableWhite":
-                raise ServiceValidationError(f"{picker['name']} only supports white tones")
+                raise ServiceValidationError(
+                    f"{picker['name']} only supports white tones",
+                    translation_domain=DOMAIN,
+                    translation_key="only_supports_white_tones",
+                    translation_placeholders={"name": str(picker['name'])},
+                )
             command = f"hsv({round(hue) % 360},{round(saturation)},{round(brightness)})"
         else:
-            raise ServiceValidationError("Give a colour (hue and saturation) or a white tone")
+            raise ServiceValidationError(
+                "Give a colour (hue and saturation) or a white tone",
+                translation_domain=DOMAIN,
+                translation_key="give_colour_hue_and_saturation_or",
+            )
         self._send_to(picker["uuid"], command)
         self.schedule_update_ha_state()
 
@@ -482,7 +564,11 @@ class LightControllerActionsMixin:
         start = from_minutes if from_minutes is not None else config.get("from")
         end = until_minutes if until_minutes is not None else config.get("until")
         if start is None or end is None:
-            raise ServiceValidationError("The times are not known yet, give both")
+            raise ServiceValidationError(
+                "The times are not known yet, give both",
+                translation_domain=DOMAIN,
+                translation_key="times_are_not_known_yet_give",
+            )
         value = {"mode": 0 if mode == "sun" else 1, "from": int(start), "until": int(end)}
         self._send_command(
             "setdaylightconfig/" + json.dumps(value, separators=(",", ":"))
@@ -528,6 +614,9 @@ async def async_handle_action(entity: Any, call, method: str, fields: list[str])
     other lights get a clear error instead of a missing method."""
     if not isinstance(entity, LightControllerActionsMixin):
         raise ServiceValidationError(
-            f"{entity.entity_id} is not a Loxone Light Controller V2"
+            f"{entity.entity_id} is not a Loxone Light Controller V2",
+            translation_domain=DOMAIN,
+            translation_key="not_loxone_light_controller_v2",
+            translation_placeholders={"entity_id": str(entity.entity_id)},
         )
     getattr(entity, method)(**{name: call.data[name] for name in fields if name in call.data})

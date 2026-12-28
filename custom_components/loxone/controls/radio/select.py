@@ -10,6 +10,7 @@ from homeassistant.exceptions import HomeAssistantError
 from ...core.const import SENDDOMAIN
 from ...core.helpers import parse_control_lock
 from ..base import ControlEntity
+from ...core.const import DOMAIN
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -147,7 +148,10 @@ class LoxoneSelect(ControlEntity, SelectEntity):
         # caller of the select service.
         if self._locked:
             raise HomeAssistantError(
-                f"Loxone Radio block {self._attr_name} is locked and ignores selections"
+                f"Loxone Radio block {self._attr_name} is locked and ignores selections",
+                translation_domain=DOMAIN,
+                translation_key="loxone_radio_block_locked_and_ignores",
+                translation_placeholders={"name": str(self._attr_name)},
             )
         number = self._option_to_num.get(option)
         if number is None:

@@ -29,6 +29,7 @@ from ...core.const import (
 )
 from ...core.helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
 from .actions import IRC_OVERRIDE_MANUAL_MODE_ID, LOXONE_EPOCH, RoomControllerActionsMixin
+from ...core.const import DOMAIN
 
 OPMODETOLOXONE = {
     HVACMode.HEAT_COOL: 3,
@@ -494,16 +495,30 @@ class LoxoneRoomControllerV2(RoomControllerActionsMixin, LoxoneEntity, ClimateEn
         if self.operating_mode not in AUTO_OPERATING_MODES:
             raise ServiceValidationError(
                 f"{self.entity_id} is not in an automatic operating mode; a "
-                "temporary temperature needs a schedule to return to"
+                "temporary temperature needs a schedule to return to",
+                translation_domain=DOMAIN,
+                translation_key="not_in_automatic_operating_mode_temporary",
+                translation_placeholders={"entity_id": str(self.entity_id)},
             )
         if not self.min_temp <= temperature <= self.max_temp:
             raise ServiceValidationError(
-                f"Temperature {temperature} is outside {self.min_temp}-{self.max_temp}"
+                f"Temperature {temperature} is outside {self.min_temp}-{self.max_temp}",
+                translation_domain=DOMAIN,
+                translation_key="temperature_outside",
+                translation_placeholders={"temperature": str(temperature), "min_temp": str(self.min_temp), "max_temp": str(self.max_temp)},
             )
         if duration is not None and duration < MIN_OVERRIDE_DURATION:
-            raise ServiceValidationError("Duration must be at least one minute")
+            raise ServiceValidationError(
+                "Duration must be at least one minute",
+                translation_domain=DOMAIN,
+                translation_key="duration_must_be_at_least_one",
+            )
         if duration is not None and duration > MAX_OVERRIDE_DURATION:
-            raise ServiceValidationError("Duration must be at most 24 hours")
+            raise ServiceValidationError(
+                "Duration must be at most 24 hours",
+                translation_domain=DOMAIN,
+                translation_key="duration_must_be_at_most_24",
+            )
         hours = duration.total_seconds() / 3600 if duration is not None else None
         self.hass.bus.fire(
             SENDDOMAIN,

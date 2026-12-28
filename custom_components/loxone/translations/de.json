@@ -1081,6 +1081,282 @@
     },
     "audioserver_playback_unavailable": {
       "message": "Die Wiedergabe über den Audio Server ist nicht verfügbar. Es wurde kein Startbefehl für die Raum-Standardquelle gesendet."
+    },
+    "selected_loxone_config_entry_not_loaded": {
+      "message": "Der ausgewählte Loxone-Konfigurationseintrag ist nicht geladen"
+    },
+    "no_loaded_loxone_miniserver_has_control": {
+      "message": "Kein geladener Loxone Miniserver hat einen Baustein mit der UUID '{uuid}'"
+    },
+    "token_refresh_failed_for": {
+      "message": "Erneuern des Tokens für '{title}' fehlgeschlagen: {err}"
+    },
+    "unknown_entity": {
+      "message": "Unbekannte Entität '{entity_id}'"
+    },
+    "loxone_entry_not_loaded": {
+      "message": "Der Loxone-Eintrag von '{entity_id}' ist nicht geladen"
+    },
+    "could_not_get_activity_log": {
+      "message": "Das Aktivitätsprotokoll von '{uuid}' konnte nicht gelesen werden: {err}"
+    },
+    "could_not_get_note": {
+      "message": "Die Notiz von '{uuid}' konnte nicht gelesen werden: {err}"
+    },
+    "unknown_option": {
+      "message": "Unbekannte Option {option}"
+    },
+    "not_entries_sensor_loxone_alarm_clock": {
+      "message": "{entity_id} ist nicht der Einträge-Sensor eines Loxone-Weckers"
+    },
+    "unknown_wake_alarm_sound": {
+      "message": "Unbekannter Weckton {option}"
+    },
+    "unknown_operating_mode": {
+      "message": "Unbekannte Betriebsart {value}"
+    },
+    "alarm_name_must_not_be_empty": {
+      "message": "Der Weckername {name} darf nicht leer sein und kein '/' enthalten"
+    },
+    "new_alarm_entry_needs_name_and": {
+      "message": "Ein neuer Weckeintrag braucht einen Namen und eine Uhrzeit"
+    },
+    "new_alarm_entry_needs_its_operating": {
+      "message": "Ein neuer Weckeintrag braucht seine Betriebsarten (oder täglich)"
+    },
+    "alarm_entry_needs_at_least_one": {
+      "message": "Ein Weckeintrag braucht mindestens eine Betriebsart"
+    },
+    "loxone_zone_plays_favourites_media_type": {
+      "message": "Die Loxone-Zone spielt Favoriten (Medientyp {favorite_type}) und Texte (Medientyp {tts_type}), nicht {media_type}"
+    },
+    "zone_favourite_its_number_not": {
+      "message": "Ein Zonenfavorit ist seine Nummer, nicht {media_id}"
+    },
+    "no_text_speak": {
+      "message": "Kein Text zum Sprechen"
+    },
+    "announcement_volume_number_0_100_not": {
+      "message": "Die Lautstärke der Durchsage ist eine Zahl von 0 bis 100, nicht {volume}"
+    },
+    "choose_and_play_content_in_browse": {
+      "message": "Wähle Inhalte unter Medien durchsuchen > {folder} und spiele sie ab. Mit Quelle kehrst du danach zur Auswahl dieses Raums zurück."
+    },
+    "audioserver_did_not_confirm_loudness": {
+      "message": "Der Audioserver hat Loudness {value} nicht bestätigt"
+    },
+    "timer_must_end_in_future": {
+      "message": "Der Timer muss in der Zukunft enden"
+    },
+    "current_mode_controller_not_known_yet": {
+      "message": "Die aktuelle Betriebsart des Reglers ist noch nicht bekannt"
+    },
+    "unknown_controller_mode": {
+      "message": "Unbekannter Modus {option}"
+    },
+    "has_no_load": {
+      "message": "{entity_id} hat keinen Verbraucher {load}"
+    },
+    "not_active_loads_sensor_loxone_energy": {
+      "message": "{entity_id} ist nicht der Sensor der aktiven Verbraucher eines Loxone-Energiemanagers"
+    },
+    "unknown_load_mode": {
+      "message": "Unbekannter Verbrauchermodus {option}"
+    },
+    "give_every_load_exactly_once_highest": {
+      "message": "Gib jeden Verbraucher genau einmal an, höchste Priorität zuerst"
+    },
+    "not_loxone_intelligent_room_controller_v2": {
+      "message": "{entity_id} ist kein Loxone Intelligenter Raumregler V2"
+    },
+    "not_in_automatic_operating_mode_needs": {
+      "message": "{entity_id} ist nicht in einer automatischen Betriebsart; {what} braucht einen Zeitplan, zu dem zurückgekehrt wird"
+    },
+    "temperature_outside": {
+      "message": "Die Temperatur {temperature} liegt außerhalb von {min_temp}-{max_temp}"
+    },
+    "has_no_running_override_with_end": {
+      "message": "{entity_id} hat keine laufende Übersteuerung mit Endzeit"
+    },
+    "entity_is_off": {
+      "message": "{entity_id} ist aus"
+    },
+    "step_must_not_be_0": {
+      "message": "Der Schritt darf nicht 0 sein"
+    },
+    "eco_offset_must_be_at_least": {
+      "message": "Die Eco-Absenkung muss mindestens {minimum} betragen"
+    },
+    "comfort_tolerance_must_be_from": {
+      "message": "Die Komfort-Toleranz muss zwischen {low} und {high} liegen"
+    },
+    "temperature_override_unknown": {
+      "message": "Die Temperatur der Übersteuerung ist unbekannt"
+    },
+    "not_in_automatic_operating_mode_temporary": {
+      "message": "{entity_id} ist nicht in einer automatischen Betriebsart; eine vorübergehende Temperatur braucht einen Zeitplan, zu dem zurückgekehrt wird"
+    },
+    "duration_must_be_at_least_one": {
+      "message": "Die Dauer muss mindestens eine Minute betragen"
+    },
+    "duration_must_be_at_most_24": {
+      "message": "Die Dauer darf höchstens 24 Stunden betragen"
+    },
+    "intercom_control_unavailable_or_locked": {
+      "message": "Der Intercom-Baustein ist nicht verfügbar oder gesperrt"
+    },
+    "voice_reply_must_not_contain": {
+      "message": "Eine Sprachantwort darf kein '/' enthalten"
+    },
+    "could_not_send_intercom_command": {
+      "message": "Der Intercom-Befehl konnte nicht gesendet werden"
+    },
+    "switch_on_end_position_adjustment_first": {
+      "message": "Schalte zuerst die Endlagenjustierung ein"
+    },
+    "unknown_mood": {
+      "message": "Unbekannte Stimmung {option}"
+    },
+    "has_no_mood_with_id": {
+      "message": "{entity_id} hat keine Stimmung mit der ID {mood_id}"
+    },
+    "has_no_light_circuit": {
+      "message": "{entity_id} hat keinen Lichtkreis {key}"
+    },
+    "not_loxone_light_controller_v2": {
+      "message": "{entity_id} ist kein Loxone Lichtsteuerung V2"
+    },
+    "mood_static_and_cannot_be_changed": {
+      "message": "Die Stimmung {name} ist fest und kann nicht geändert oder gelöscht werden"
+    },
+    "there_already_mood_named": {
+      "message": "Es gibt bereits eine Stimmung mit dem Namen {name}"
+    },
+    "position_must_be_below": {
+      "message": "Die Position muss kleiner als {count} sein"
+    },
+    "id_reserved": {
+      "message": "Die ID {new_id} ist reserviert"
+    },
+    "has_no_presence_detection": {
+      "message": "{entity_id} hat keine Präsenzerkennung"
+    },
+    "has_no_master_brightness": {
+      "message": "{entity_id} hat keine Master-Helligkeit"
+    },
+    "has_no_colour_circuit": {
+      "message": "{entity_id} hat keinen Farbkreis {key}"
+    },
+    "times_are_not_known_yet_give": {
+      "message": "Die Zeiten sind noch nicht bekannt, gib beide an"
+    },
+    "switch_and_has_no_brightness": {
+      "message": "{name} ist ein Schalter und hat keine Helligkeit"
+    },
+    "say_whether_switch_on_or_off": {
+      "message": "Gib an, ob ein- oder ausgeschaltet werden soll"
+    },
+    "colour_circuit_type": {
+      "message": "{name} ist ein Farbkreis vom Typ {kind}"
+    },
+    "give_colour_or_white_tone_not": {
+      "message": "Gib eine Farbe oder einen Weißton an, nicht beides"
+    },
+    "white_tone_range": {
+      "message": "{name} unterstützt {tw_min}-{tw_max} K"
+    },
+    "give_colour_hue_and_saturation_or": {
+      "message": "Gib eine Farbe (Farbton und Sättigung) oder einen Weißton an"
+    },
+    "only_supports_white_tones": {
+      "message": "{name} unterstützt nur Weißtöne"
+    },
+    "give_brightness_for_dimmer": {
+      "message": "Gib eine Helligkeit für den Dimmer {name} an"
+    },
+    "one_time_pulse_must_be_in": {
+      "message": "Der einmalige Impuls muss in der Zukunft liegen"
+    },
+    "loxone_radio_block_locked_and_ignores": {
+      "message": "Der Loxone-Radiotasten-Baustein {name} ist gesperrt und ignoriert die Auswahl"
+    },
+    "target_temperature_not_known_yet": {
+      "message": "Die Zieltemperatur ist noch nicht bekannt"
+    },
+    "target_temperature_sensor_not_known_yet": {
+      "message": "Die Zieltemperatur des Fühlers ist noch nicht bekannt"
+    },
+    "name_must_not_contain": {
+      "message": "Der Name darf kein '/' enthalten"
+    },
+    "unknown_control": {
+      "message": "Unbekannter Baustein {option}"
+    },
+    "entity_error": {
+      "message": "{name}: {err}"
+    },
+    "unknown_operating_mode_2": {
+      "message": "Unbekannte Betriebsart '{value}'"
+    },
+    "entry_uuid_required": {
+      "message": "entry_uuid ist erforderlich"
+    },
+    "loxone_entry_not_loaded_2": {
+      "message": "Der Loxone-Eintrag '{entry_id}' ist nicht geladen"
+    },
+    "unknown_calendar_mode": {
+      "message": "Unbekannter Kalendermodus '{value}'"
+    },
+    "invalid_attributes": {
+      "message": "Ungültige Attribute: {err}"
+    },
+    "could_not_do": {
+      "message": "{what} nicht möglich: {err}"
+    },
+    "could_not_get_operating_mode_schedule": {
+      "message": "Der Betriebszeiten-Zeitplan konnte nicht gelesen werden: {err}"
+    },
+    "no_loxone_control": {
+      "message": "Kein Loxone-Baustein {uuid}"
+    },
+    "give_entity_id_or_uuid": {
+      "message": "Gib entity_id oder uuid an"
+    },
+    "recorder_not_running": {
+      "message": "Der Recorder läuft nicht"
+    },
+    "has_no_accumulated_statistics_statisticv2": {
+      "message": "{name} hat keine aufsummierte Statistik (statisticV2)"
+    },
+    "miniserver_connection_not_encrypted_http_statistics": {
+      "message": "Die Verbindung zum Miniserver ist nicht verschlüsselt (http): die Statistik wird mit dem Passwort des Benutzers per HTTP-Basic-Authentifizierung gelesen. Setze allow_unencrypted, um sie trotzdem zu lesen."
+    },
+    "not_loxone_entity": {
+      "message": "{entity_id} ist keine Loxone-Entität"
+    },
+    "command_failed": {
+      "message": "{command} fehlgeschlagen: {err}"
+    },
+    "not_loxone_ac_control": {
+      "message": "{entity_id} ist kein Loxone-Klimagerät"
+    },
+    "not_loxone_intelligent_room_controller_v2_2": {
+      "message": "{entity_id} ist kein Loxone Intelligenter Raumregler V2; eine vorübergehende Temperatur gibt es nur dort"
+    },
+    "cannot_be_moved_step_by_step": {
+      "message": "{entity_id} kann nicht schrittweise bewegt werden"
+    },
+    "no_alarm_entry": {
+      "message": "{entity_id}: kein Weckeintrag {entry}"
+    },
+    "several_alarm_entries": {
+      "message": "{entity_id}: mehrere Weckeinträge heißen {entry}; gib die ID an"
+    },
+    "no_miniserver_loaded": {
+      "message": "Kein Loxone Miniserver ist geladen"
+    },
+    "several_miniservers_loaded": {
+      "message": "Mehrere Miniserver sind geladen: gib config_entry_id an"
     }
   }
 }

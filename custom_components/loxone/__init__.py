@@ -138,14 +138,19 @@ async def _async_handle_refresh_token(hass: HomeAssistant, call) -> None:
         or coordinator.api is None
     ):
         raise HomeAssistantError(
-            "The selected Loxone config entry is not loaded"
+            "The selected Loxone config entry is not loaded",
+            translation_domain=DOMAIN,
+            translation_key="selected_loxone_config_entry_not_loaded",
         )
 
     try:
         await coordinator.api.async_refresh_token()
     except Exception as err:
         raise HomeAssistantError(
-            f"Token refresh failed for '{config_entry.title}': {err}"
+            f"Token refresh failed for '{config_entry.title}': {err}",
+            translation_domain=DOMAIN,
+            translation_key="token_refresh_failed_for",
+            translation_placeholders={"title": str(config_entry.title), "err": str(err)},
         ) from err
 
 
@@ -233,11 +238,19 @@ def _resolve_command_target(
     if entity_id is not None:
         entity = er.async_get(hass).async_get(entity_id)
         if entity is None:
-            raise HomeAssistantError(f"Unknown entity '{entity_id}'")
+            raise HomeAssistantError(
+                f"Unknown entity '{entity_id}'",
+                translation_domain=DOMAIN,
+                translation_key="unknown_entity",
+                translation_placeholders={"entity_id": str(entity_id)},
+            )
         coordinator = entry_coordinator(hass, entity.config_entry_id)
         if not isinstance(coordinator, LoxoneCoordinator):
             raise HomeAssistantError(
-                f"The Loxone entry of '{entity_id}' is not loaded"
+                f"The Loxone entry of '{entity_id}' is not loaded",
+                translation_domain=DOMAIN,
+                translation_key="loxone_entry_not_loaded",
+                translation_placeholders={"entity_id": str(entity_id)},
             )
         return coordinator, entity.unique_id
 
@@ -245,7 +258,10 @@ def _resolve_command_target(
     coordinator = _coordinator_for_uuid(hass, uuid)
     if coordinator is None:
         raise HomeAssistantError(
-            f"No loaded Loxone Miniserver has a control with uuid '{uuid}'"
+            f"No loaded Loxone Miniserver has a control with uuid '{uuid}'",
+            translation_domain=DOMAIN,
+            translation_key="no_loaded_loxone_miniserver_has_control",
+            translation_placeholders={"uuid": str(uuid)},
         )
     return coordinator, uuid
 
@@ -302,7 +318,10 @@ async def _async_handle_get_control_history(hass: HomeAssistant, call) -> dict:
         ValueError,
     ) as err:
         raise HomeAssistantError(
-            f"Could not get the activity log of '{uuid}': {err}"
+            f"Could not get the activity log of '{uuid}': {err}",
+            translation_domain=DOMAIN,
+            translation_key="could_not_get_activity_log",
+            translation_placeholders={"uuid": str(uuid), "err": str(err)},
         ) from err
     return {"entries": entries}
 
@@ -321,7 +340,10 @@ async def _async_handle_get_control_notes(hass: HomeAssistant, call) -> dict:
         ValueError,
     ) as err:
         raise HomeAssistantError(
-            f"Could not get the note of '{uuid}': {err}"
+            f"Could not get the note of '{uuid}': {err}",
+            translation_domain=DOMAIN,
+            translation_key="could_not_get_note",
+            translation_placeholders={"uuid": str(uuid), "err": str(err)},
         ) from err
     return {"notes": notes}
 

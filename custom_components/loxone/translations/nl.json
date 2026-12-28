@@ -1091,6 +1091,282 @@
     },
     "audioserver_playback_unavailable": {
       "message": "Afspelen via Audio Server is niet beschikbaar. Er is geen opdracht verzonden om de standaardbron van de ruimte te starten."
+    },
+    "selected_loxone_config_entry_not_loaded": {
+      "message": "De gekozen Loxone-configuratie is niet geladen"
+    },
+    "no_loaded_loxone_miniserver_has_control": {
+      "message": "Geen geladen Loxone Miniserver heeft een blok met uuid '{uuid}'"
+    },
+    "token_refresh_failed_for": {
+      "message": "Vernieuwen van het token voor '{title}' mislukt: {err}"
+    },
+    "unknown_entity": {
+      "message": "Onbekende entiteit '{entity_id}'"
+    },
+    "loxone_entry_not_loaded": {
+      "message": "De Loxone-configuratie van '{entity_id}' is niet geladen"
+    },
+    "could_not_get_activity_log": {
+      "message": "Het activiteitenlogboek van '{uuid}' kon niet worden gelezen: {err}"
+    },
+    "could_not_get_note": {
+      "message": "De notitie van '{uuid}' kon niet worden gelezen: {err}"
+    },
+    "unknown_option": {
+      "message": "Onbekende optie {option}"
+    },
+    "not_entries_sensor_loxone_alarm_clock": {
+      "message": "{entity_id} is niet de sensor Items van een Loxone-wekker"
+    },
+    "unknown_wake_alarm_sound": {
+      "message": "Onbekend wekgeluid {option}"
+    },
+    "unknown_operating_mode": {
+      "message": "Onbekende bedrijfsmodus {value}"
+    },
+    "alarm_name_must_not_be_empty": {
+      "message": "De wekkernaam {name} mag niet leeg zijn en geen '/' bevatten"
+    },
+    "new_alarm_entry_needs_name_and": {
+      "message": "Een nieuw wekitem heeft een naam en een tijd nodig"
+    },
+    "new_alarm_entry_needs_its_operating": {
+      "message": "Een nieuw wekitem heeft zijn bedrijfsmodi nodig (of dagelijks)"
+    },
+    "alarm_entry_needs_at_least_one": {
+      "message": "Een wekitem heeft minstens één bedrijfsmodus nodig"
+    },
+    "loxone_zone_plays_favourites_media_type": {
+      "message": "De Loxone-zone speelt favorieten (mediatype {favorite_type}) en teksten (mediatype {tts_type}), niet {media_type}"
+    },
+    "zone_favourite_its_number_not": {
+      "message": "Een zonefavoriet is zijn nummer, niet {media_id}"
+    },
+    "no_text_speak": {
+      "message": "Geen tekst om uit te spreken"
+    },
+    "announcement_volume_number_0_100_not": {
+      "message": "Het volume van de omroep is een getal van 0 tot 100, niet {volume}"
+    },
+    "choose_and_play_content_in_browse": {
+      "message": "Kies en speel inhoud af onder Media bladeren > {folder}. Ga daarna met Bron terug naar de keuze van deze ruimte."
+    },
+    "audioserver_did_not_confirm_loudness": {
+      "message": "De Audioserver heeft loudness {value} niet bevestigd"
+    },
+    "timer_must_end_in_future": {
+      "message": "De timer moet in de toekomst eindigen"
+    },
+    "current_mode_controller_not_known_yet": {
+      "message": "De huidige modus van de regelaar is nog niet bekend"
+    },
+    "unknown_controller_mode": {
+      "message": "Onbekende modus {option}"
+    },
+    "has_no_load": {
+      "message": "{entity_id} heeft geen verbruiker {load}"
+    },
+    "not_active_loads_sensor_loxone_energy": {
+      "message": "{entity_id} is niet de sensor Actieve verbruikers van een Loxone-energiemanager"
+    },
+    "unknown_load_mode": {
+      "message": "Onbekende verbruikersmodus {option}"
+    },
+    "give_every_load_exactly_once_highest": {
+      "message": "Geef elke verbruiker precies één keer op, hoogste prioriteit eerst"
+    },
+    "not_loxone_intelligent_room_controller_v2": {
+      "message": "{entity_id} is geen Loxone Intelligente ruimteregelaar V2"
+    },
+    "not_in_automatic_operating_mode_needs": {
+      "message": "{entity_id} staat niet in een automatische bedrijfsmodus; {what} heeft een schema nodig om naar terug te keren"
+    },
+    "temperature_outside": {
+      "message": "Temperatuur {temperature} ligt buiten {min_temp}-{max_temp}"
+    },
+    "has_no_running_override_with_end": {
+      "message": "{entity_id} heeft geen lopende overbrugging met een eindtijd"
+    },
+    "entity_is_off": {
+      "message": "{entity_id} staat uit"
+    },
+    "step_must_not_be_0": {
+      "message": "De stap mag niet 0 zijn"
+    },
+    "eco_offset_must_be_at_least": {
+      "message": "De eco-verlaging moet minstens {minimum} zijn"
+    },
+    "comfort_tolerance_must_be_from": {
+      "message": "De comforttolerantie moet tussen {low} en {high} liggen"
+    },
+    "temperature_override_unknown": {
+      "message": "De temperatuur van de overbrugging is onbekend"
+    },
+    "not_in_automatic_operating_mode_temporary": {
+      "message": "{entity_id} staat niet in een automatische bedrijfsmodus; een tijdelijke temperatuur heeft een schema nodig om naar terug te keren"
+    },
+    "duration_must_be_at_least_one": {
+      "message": "De duur moet minstens één minuut zijn"
+    },
+    "duration_must_be_at_most_24": {
+      "message": "De duur mag hoogstens 24 uur zijn"
+    },
+    "intercom_control_unavailable_or_locked": {
+      "message": "Het Intercom-blok is niet beschikbaar of vergrendeld"
+    },
+    "voice_reply_must_not_contain": {
+      "message": "Een spraakantwoord mag geen '/' bevatten"
+    },
+    "could_not_send_intercom_command": {
+      "message": "De Intercom-opdracht kon niet worden verstuurd"
+    },
+    "switch_on_end_position_adjustment_first": {
+      "message": "Schakel eerst de eindpositie-afstelling in"
+    },
+    "unknown_mood": {
+      "message": "Onbekende sfeer {option}"
+    },
+    "has_no_mood_with_id": {
+      "message": "{entity_id} heeft geen sfeer met id {mood_id}"
+    },
+    "has_no_light_circuit": {
+      "message": "{entity_id} heeft geen lichtkring {key}"
+    },
+    "not_loxone_light_controller_v2": {
+      "message": "{entity_id} is geen Loxone Lichtsturing V2"
+    },
+    "mood_static_and_cannot_be_changed": {
+      "message": "De sfeer {name} is vast en kan niet worden gewijzigd of verwijderd"
+    },
+    "there_already_mood_named": {
+      "message": "Er is al een sfeer met de naam {name}"
+    },
+    "position_must_be_below": {
+      "message": "De positie moet kleiner zijn dan {count}"
+    },
+    "id_reserved": {
+      "message": "De id {new_id} is gereserveerd"
+    },
+    "has_no_presence_detection": {
+      "message": "{entity_id} heeft geen aanwezigheidsdetectie"
+    },
+    "has_no_master_brightness": {
+      "message": "{entity_id} heeft geen masterhelderheid"
+    },
+    "has_no_colour_circuit": {
+      "message": "{entity_id} heeft geen kleurkring {key}"
+    },
+    "times_are_not_known_yet_give": {
+      "message": "De tijden zijn nog niet bekend, geef ze allebei op"
+    },
+    "switch_and_has_no_brightness": {
+      "message": "{name} is een schakelaar en heeft geen helderheid"
+    },
+    "say_whether_switch_on_or_off": {
+      "message": "Geef aan of er aan- of uitgeschakeld moet worden"
+    },
+    "colour_circuit_type": {
+      "message": "{name} is een kleurkring van het type {kind}"
+    },
+    "give_colour_or_white_tone_not": {
+      "message": "Geef een kleur of een wittint op, niet allebei"
+    },
+    "white_tone_range": {
+      "message": "{name} ondersteunt {tw_min}-{tw_max} K"
+    },
+    "give_colour_hue_and_saturation_or": {
+      "message": "Geef een kleur (tint en verzadiging) of een wittint op"
+    },
+    "only_supports_white_tones": {
+      "message": "{name} ondersteunt alleen wittinten"
+    },
+    "give_brightness_for_dimmer": {
+      "message": "Geef een helderheid op voor de dimmer {name}"
+    },
+    "one_time_pulse_must_be_in": {
+      "message": "De eenmalige puls moet in de toekomst liggen"
+    },
+    "loxone_radio_block_locked_and_ignores": {
+      "message": "Het Loxone-radioknoppenblok {name} is vergrendeld en negeert keuzes"
+    },
+    "target_temperature_not_known_yet": {
+      "message": "De doeltemperatuur is nog niet bekend"
+    },
+    "target_temperature_sensor_not_known_yet": {
+      "message": "De doeltemperatuur van de sensor is nog niet bekend"
+    },
+    "name_must_not_contain": {
+      "message": "De naam mag geen '/' bevatten"
+    },
+    "unknown_control": {
+      "message": "Onbekend blok {option}"
+    },
+    "entity_error": {
+      "message": "{name}: {err}"
+    },
+    "unknown_operating_mode_2": {
+      "message": "Onbekende bedrijfsmodus '{value}'"
+    },
+    "entry_uuid_required": {
+      "message": "entry_uuid is verplicht"
+    },
+    "loxone_entry_not_loaded_2": {
+      "message": "De Loxone-configuratie '{entry_id}' is niet geladen"
+    },
+    "unknown_calendar_mode": {
+      "message": "Onbekende kalendermodus '{value}'"
+    },
+    "invalid_attributes": {
+      "message": "Ongeldige attributen: {err}"
+    },
+    "could_not_do": {
+      "message": "{what} is niet gelukt: {err}"
+    },
+    "could_not_get_operating_mode_schedule": {
+      "message": "Het schema van de bedrijfsmodi kon niet worden gelezen: {err}"
+    },
+    "no_loxone_control": {
+      "message": "Geen Loxone-blok {uuid}"
+    },
+    "give_entity_id_or_uuid": {
+      "message": "Geef entity_id of uuid op"
+    },
+    "recorder_not_running": {
+      "message": "De recorder draait niet"
+    },
+    "has_no_accumulated_statistics_statisticv2": {
+      "message": "{name} heeft geen opgetelde statistiek (statisticV2)"
+    },
+    "miniserver_connection_not_encrypted_http_statistics": {
+      "message": "De verbinding met de Miniserver is niet versleuteld (http): de statistiek wordt gelezen met het wachtwoord van de gebruiker via HTTP-basisauthenticatie. Zet allow_unencrypted om ze toch te lezen."
+    },
+    "not_loxone_entity": {
+      "message": "{entity_id} is geen Loxone-entiteit"
+    },
+    "command_failed": {
+      "message": "{command} mislukt: {err}"
+    },
+    "not_loxone_ac_control": {
+      "message": "{entity_id} is geen Loxone-airco"
+    },
+    "not_loxone_intelligent_room_controller_v2_2": {
+      "message": "{entity_id} is geen Loxone Intelligente ruimteregelaar V2; een tijdelijke temperatuur kan alleen daar"
+    },
+    "cannot_be_moved_step_by_step": {
+      "message": "{entity_id} kan niet stap voor stap worden bewogen"
+    },
+    "no_alarm_entry": {
+      "message": "{entity_id}: geen wekitem {entry}"
+    },
+    "several_alarm_entries": {
+      "message": "{entity_id}: meerdere wekitems heten {entry}; geef de id op"
+    },
+    "no_miniserver_loaded": {
+      "message": "Er is geen Loxone Miniserver geladen"
+    },
+    "several_miniservers_loaded": {
+      "message": "Er zijn meerdere Miniservers geladen: geef config_entry_id op"
     }
   }
 }

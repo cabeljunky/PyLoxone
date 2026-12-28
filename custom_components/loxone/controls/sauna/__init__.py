@@ -43,6 +43,7 @@ from ..spec import (
     spec_controls,
     temperature_unit,
 )
+from ...core.const import DOMAIN
 
 TYPES = ("Sauna", "SaunaVapor")
 MODES = {0: "Off", 1: "Finnish manual", 2: "Humidity manual", 3: "Finnish automatic",
@@ -60,7 +61,11 @@ class OnAtTargetButton(MultiStateEntity, ButtonEntity):
     async def async_press(self) -> None:
         target = number(self._values.get("tempTarget"))
         if target is None:
-            raise ServiceValidationError("The target temperature is not known yet")
+            raise ServiceValidationError(
+                "The target temperature is not known yet",
+                translation_domain=DOMAIN,
+                translation_key="target_temperature_not_known_yet",
+            )
         self.send(f"ontemp/{target:g}")
 
 

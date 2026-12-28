@@ -41,6 +41,7 @@ from ...core.const import EVENT
 from ..base import ControlEntity, SetupContext
 from ..spec import (ButtonSpec, NumberSpec, SensorSpec, SpecSensor, build_spec_entities, json_value,
                    spec_controls)
+from ...core.const import DOMAIN
 
 LOAD_ACTIONS = ("activate", "deactivate", "automatic")
 
@@ -107,7 +108,12 @@ class EnergyLoadSelect(ControlEntity, SelectEntity):
 
     async def async_select_option(self, option: str) -> None:
         if option not in LOAD_COMMANDS:
-            raise ServiceValidationError(f"Unknown load mode {option!r}")
+            raise ServiceValidationError(
+                f"Unknown load mode {option!r}",
+                translation_domain=DOMAIN,
+                translation_key="unknown_load_mode",
+                translation_placeholders={"option": repr(option)},
+            )
         self.send(f"{self._load_uuid}/{LOAD_COMMANDS[option]}")
 
 
@@ -149,7 +155,12 @@ class LoadsSensor(SpecSensor):
             if wanted in (str(item.get("uuid")), str(item.get("name")), str(item.get("id"))):
                 if item.get("uuid"):
                     return str(item["uuid"])
-        raise ServiceValidationError(f"{self.entity_id} has no load {load!r}")
+        raise ServiceValidationError(
+            f"{self.entity_id} has no load {load!r}",
+            translation_domain=DOMAIN,
+            translation_key="has_no_load",
+            translation_placeholders={"entity_id": str(self.entity_id), "load": repr(load)},
+        )
 
     def set_load(self, load: str, action: str) -> None:
         self.send(f"{self._load_uuid(load)}/{action}")
@@ -158,7 +169,11 @@ class LoadsSensor(SpecSensor):
         uuids = [self._load_uuid(load) for load in loads]
         known = {str(item["uuid"]) for item in _loads(self._raw) if item.get("uuid")}
         if len(set(uuids)) != len(uuids) or set(uuids) != known:
-            raise ServiceValidationError("Give every load exactly once, highest priority first")
+            raise ServiceValidationError(
+                "Give every load exactly once, highest priority first",
+                translation_domain=DOMAIN,
+                translation_key="give_every_load_exactly_once_highest",
+            )
         self.send("order/" + ",".join(uuids))
 
 
@@ -175,7 +190,12 @@ ACTIONS = {
 async def async_handle_action(entity: Any, call, method: str, fields: list[str]) -> None:
     """Registered for the whole sensor platform: other sensors get a clear error."""
     if not isinstance(entity, LoadsSensor):
-        raise ServiceValidationError(f"{entity.entity_id} is not the Active loads sensor of a Loxone energy manager")
+        raise ServiceValidationError(
+            f"{entity.entity_id} is not the Active loads sensor of a Loxone energy manager",
+            translation_domain=DOMAIN,
+            translation_key="not_active_loads_sensor_loxone_energy",
+            translation_placeholders={"entity_id": str(entity.entity_id)},
+        )
     getattr(entity, method)(**{name: call.data[name] for name in fields if name in call.data})
 
 

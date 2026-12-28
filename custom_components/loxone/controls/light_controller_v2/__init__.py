@@ -31,6 +31,7 @@ from homeassistant.exceptions import ServiceValidationError
 from ...core.helpers import add_room_and_cat_to_value_values, get_or_create_device
 from ..base import ControlDef, ControlEntity, SetupContext
 from ..spec import ButtonSpec, spec_controls
+from ...core.const import DOMAIN
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -275,7 +276,12 @@ class LightMoodSelect(_MoodEntity, SelectEntity):
             if name == option:
                 self.send(f"changeTo/{mood}")
                 return
-        raise ServiceValidationError(f"Unknown mood {option!r}")
+        raise ServiceValidationError(
+            f"Unknown mood {option!r}",
+            translation_domain=DOMAIN,
+            translation_key="unknown_mood",
+            translation_placeholders={"option": repr(option)},
+        )
 
 
 class LightActiveMoodsSensor(_MoodEntity, SensorEntity):

@@ -152,7 +152,9 @@ class StatisticsClient:
         if api.scheme != "https" and not allow_unencrypted:
             raise ServiceValidationError(
                 "The Miniserver connection is not encrypted (http): the statistics are read with the user's "
-                "password in HTTP basic authentication. Set allow_unencrypted to read them anyway."
+                "password in HTTP basic authentication. Set allow_unencrypted to read them anyway.",
+                translation_domain=DOMAIN,
+                translation_key="miniserver_connection_not_encrypted_http_statistics",
             )
         from pyloxone_api.loxone_http_client import LoxoneAsyncHttpClient
 
@@ -165,7 +167,12 @@ class StatisticsClient:
             async with self._client.get(f"/{command}") as response:
                 return await response.read()
         except Exception as err:  # noqa: BLE001 - the library raises several kinds
-            raise HomeAssistantError(f"{command.split('/')[2]} failed: {err}") from err
+            raise HomeAssistantError(
+                f"{command.split('/')[2]} failed: {err}",
+                translation_domain=DOMAIN,
+                translation_key="command_failed",
+                translation_placeholders={"command": str(command.split('/')[2]), "err": str(err)},
+            ) from err
 
     async def info(self, uuid: str) -> dict[str, int]:
         """group id -> activeSince (Unix UTC)."""
@@ -193,11 +200,20 @@ def _resolve(hass: HomeAssistant, call: ServiceCall) -> tuple[Any, dict]:
     if call.data.get(ATTR_ENTITY_ID):
         entry = er.async_get(hass).async_get(call.data[ATTR_ENTITY_ID])
         if entry is None or entry.platform != DOMAIN:
-            raise ServiceValidationError(f"{call.data[ATTR_ENTITY_ID]} is not a Loxone entity")
+            raise ServiceValidationError(
+                f"{call.data[ATTR_ENTITY_ID]} is not a Loxone entity",
+                translation_domain=DOMAIN,
+                translation_key="not_loxone_entity",
+                translation_placeholders={"entity_id": str(call.data[ATTR_ENTITY_ID])},
+            )
         match = UUID_PREFIX.match(entry.unique_id or "")
         uuid = match.group(0) if match else entry.unique_id
     if not uuid:
-        raise ServiceValidationError("Give entity_id or uuid")
+        raise ServiceValidationError(
+            "Give entity_id or uuid",
+            translation_domain=DOMAIN,
+            translation_key="give_entity_id_or_uuid",
+        )
     for coordinator in loaded_coordinators(hass):
         if not isinstance(coordinator, LoxoneCoordinator):
             continue
@@ -207,19 +223,33 @@ def _resolve(hass: HomeAssistant, call: ServiceCall) -> tuple[Any, dict]:
         controls = (coordinator.api.structure_file or {}).get("controls") or {}
         if uuid in controls:
             return coordinator, controls[uuid]
-    raise ServiceValidationError(f"No Loxone control {uuid}")
+    raise ServiceValidationError(
+        f"No Loxone control {uuid}",
+        translation_domain=DOMAIN,
+        translation_key="no_loxone_control",
+        translation_placeholders={"uuid": str(uuid)},
+    )
 
 
 async def async_handle_import(hass: HomeAssistant, call: ServiceCall) -> dict:
     if "recorder" not in hass.config.components:
-        raise HomeAssistantError("The recorder is not running")
+        raise HomeAssistantError(
+            "The recorder is not running",
+            translation_domain=DOMAIN,
+            translation_key="recorder_not_running",
+        )
     from homeassistant.components.recorder.statistics import async_add_external_statistics
 
     coordinator, control = _resolve(hass, call)
     uuid = control["uuidAction"]
     outputs = accumulated_outputs(control)
     if not outputs:
-        raise ServiceValidationError(f"{control.get('name')} has no accumulated statistics (statisticV2)")
+        raise ServiceValidationError(
+            f"{control.get('name')} has no accumulated statistics (statisticV2)",
+            translation_domain=DOMAIN,
+            translation_key="has_no_accumulated_statistics_statisticv2",
+            translation_placeholders={"name": str(control.get('name'))},
+        )
     client = StatisticsClient(hass, coordinator.api, call.data[ATTR_ALLOW_UNENCRYPTED])
     active_since = await client.info(uuid)
     now = dt_util.utcnow()

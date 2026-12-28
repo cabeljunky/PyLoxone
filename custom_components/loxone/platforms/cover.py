@@ -23,6 +23,7 @@ from ..core.const import (SERVICE_DISABLE_SUN_AUTOMATION,
                     SERVICE_WINDOW_SLIGHTLY_OPEN, SUPPORT_SLIGHTLY_OPEN)
 from ..controls import SetupContext, build_control_entities
 from ..miniserver import get_miniserver_from_hass
+from ..core.const import DOMAIN
 
 # Values are pushed over the Miniserver's websocket and commands share that
 # one connection, which pyloxone-api serialises: no limit is needed here.
@@ -39,7 +40,12 @@ async def _async_step_cover(entity, call) -> None:
     A tap sends "pulse"; holding the button sends "start" and, on release, "stop".
     """
     if not hasattr(entity, "step"):
-        raise ServiceValidationError(f"{entity.entity_id} cannot be moved step by step")
+        raise ServiceValidationError(
+            f"{entity.entity_id} cannot be moved step by step",
+            translation_domain=DOMAIN,
+            translation_key="cannot_be_moved_step_by_step",
+            translation_placeholders={"entity_id": str(entity.entity_id)},
+        )
     entity.step(call.data["direction"], call.data.get("action", "pulse"))
 
 

@@ -45,6 +45,7 @@ from homeassistant.exceptions import ServiceValidationError
 
 from ..base import ControlDef, MultiStateEntity, SetupContext
 from ..spec import ButtonSpec, SensorSpec, integer, json_value, number, spec_controls, temperature_unit, unix_time
+from ...core.const import DOMAIN
 
 TYPES = ("AcControl", "ACControl")
 PAUSE_REASONS = ("timer", "door_window", "load_shedding", "silent_mode", "heating_prohibited",
@@ -135,7 +136,12 @@ class AcSettingSelect(_AcSetting, SelectEntity):
             if name == option:
                 self.send(self._command.format(value=ident))
                 return
-        raise ServiceValidationError(f"Unknown option {option!r}")
+        raise ServiceValidationError(
+            f"Unknown option {option!r}",
+            translation_domain=DOMAIN,
+            translation_key="unknown_option",
+            translation_placeholders={"option": repr(option)},
+        )
 
 
 class AcSettingNumber(_AcSetting, NumberEntity):

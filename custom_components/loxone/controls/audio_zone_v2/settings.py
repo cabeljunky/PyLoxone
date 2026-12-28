@@ -18,6 +18,7 @@ from homeassistant.exceptions import HomeAssistantError
 
 from .audioserver import AudioCommandError, zone_audio
 from ..base import ControlEntity, SetupContext
+from ...core.const import DOMAIN
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -63,7 +64,12 @@ class LoudnessSwitch(ControlEntity, SwitchEntity):
         try:
             await self._commands.async_set_loudness(self._player, enabled)
         except (AudioCommandError, ValueError, TimeoutError) as err:
-            raise HomeAssistantError(f"The Audioserver did not confirm loudness {'on' if enabled else 'off'}") from err
+            raise HomeAssistantError(
+                f"The Audioserver did not confirm loudness {'on' if enabled else 'off'}",
+                translation_domain=DOMAIN,
+                translation_key="audioserver_did_not_confirm_loudness",
+                translation_placeholders={"value": str('on' if enabled else 'off')},
+            ) from err
         self._attr_is_on = enabled
         self.async_write_ha_state()
 
