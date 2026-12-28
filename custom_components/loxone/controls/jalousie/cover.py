@@ -15,8 +15,8 @@ from homeassistant.components.cover import (
 from homeassistant.const import STATE_OFF, STATE_ON
 from homeassistant.core import HomeAssistant
 
-from ...const import SENDDOMAIN, SUPPORT_QUICK_SHADE, SUPPORT_SUN_AUTOMATION
-from ...helpers import map_range
+from ...core.const import SENDDOMAIN, SUPPORT_QUICK_SHADE, SUPPORT_SUN_AUTOMATION
+from ...core.helpers import map_range
 from ..base import ControlEntity
 from . import ROOF_SHADE_TYPE, open_direction
 from . import animation as jalousie_animation

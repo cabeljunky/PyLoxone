@@ -40,8 +40,8 @@ from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.util import dt as dt_util
 
-from .const import DOMAIN
-from .helpers import clean_unit
+from ..core.const import DOMAIN
+from ..core.helpers import clean_unit
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -168,7 +168,7 @@ class StatisticsClient:
 
     async def info(self, uuid: str) -> dict[str, int]:
         """group id -> activeSince (Unix UTC)."""
-        from . import operating_mode_schedule as oms
+        from . import operating_modes as oms
 
         value = oms.parse_reply(await self.get(f"jdev/sps/getStatisticInfo/{uuid}"), "getStatisticInfo")
         groups = value if isinstance(value, list) else []
@@ -177,7 +177,7 @@ class StatisticsClient:
     async def hourly_diff(self, uuid: str, start: int, until: int, group: str, output: str) -> list:
         data = await self.get(f"jdev/sps/getStatistic/{uuid}/diff/{start}/{until}/hour/{group}/{output}")
         if data.lstrip()[:1] == b"{":  # an LL error instead of binary data
-            from . import operating_mode_schedule as oms
+            from . import operating_modes as oms
 
             oms.parse_reply(data, "getStatistic")
             return []
@@ -186,7 +186,7 @@ class StatisticsClient:
 
 def _resolve(hass: HomeAssistant, call: ServiceCall) -> tuple[Any, dict]:
     """The coordinator and the control of the call."""
-    from .coordinator import LoxoneCoordinator
+    from ..core.coordinator import LoxoneCoordinator
 
     uuid = call.data.get(ATTR_UUID)
     if call.data.get(ATTR_ENTITY_ID):

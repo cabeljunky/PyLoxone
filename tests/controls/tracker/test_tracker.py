@@ -2,7 +2,7 @@
 
 from homeassistant.const import Platform
 
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core.const import DOMAIN
 from tests.spec_helpers import build, make_control, push
 from tests.device_info import field
 

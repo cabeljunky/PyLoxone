@@ -12,7 +12,7 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.components.climate import HVACMode
 from custom_components.loxone.controls.i_room_controller_v2.climate import AUTO_OPERATING_MODES, ActiveMode, ActiveState, LoxoneRoomControllerV2, OperatingMode
 from custom_components.loxone.controls.i_room_controller.climate import LoxoneRoomController
-from custom_components.loxone.const import (IRC_SETPOINT_COMFORT_OFFSET,
+from custom_components.loxone.core.const import (IRC_SETPOINT_COMFORT_OFFSET,
                                             IRC_SETPOINT_MANUAL_OVERRIDE,
                                             PRESET_SCHEDULE)
 

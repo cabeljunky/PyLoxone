@@ -18,7 +18,7 @@ from custom_components.loxone.platforms.sensor import (
     UNAMBIGUOUS_UNITS,
     match_sensor_description,
 )
-from custom_components.loxone.helpers import clean_unit
+from custom_components.loxone.core.helpers import clean_unit
 
 
 # ============================================================================

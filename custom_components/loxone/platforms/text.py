@@ -13,7 +13,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
-from ..const import SENDDOMAIN
+from ..core.const import SENDDOMAIN
 from homeassistant.const import Platform
 from ..controls import SetupContext, build_control_entities
 from ..controls.base import ControlEntity

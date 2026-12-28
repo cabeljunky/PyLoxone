@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 
 import pytest
 
-from custom_components.loxone.helpers import get_datetime_from_loxone
+from custom_components.loxone.core.helpers import get_datetime_from_loxone
 
 
 @pytest.fixture

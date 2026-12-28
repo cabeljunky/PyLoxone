@@ -7,9 +7,9 @@ from unittest.mock import AsyncMock
 import pytest
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.loxone import schedule_actions as actions
-from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.coordinator import LoxoneCoordinator
+from custom_components.loxone.miniserver import operating_mode_actions as actions
+from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone.core.coordinator import LoxoneCoordinator
 
 STRUCTURE = {"operatingModes": {"3": "Holiday", "11": "Vacation"}}
 

@@ -15,7 +15,7 @@ from homeassistant.exceptions import ConfigEntryAuthFailed
 
 import custom_components.loxone as loxone_init
 from custom_components.loxone import _reload_on_options_change, async_setup_entry
-from custom_components.loxone.coordinator import _ConfigEntryTokenStore
+from custom_components.loxone.core.coordinator import _ConfigEntryTokenStore
 
 
 class _ConfigEntries:

@@ -7,7 +7,7 @@ from typing import Any
 from homeassistant.components.cover import ATTR_POSITION, CoverDeviceClass, CoverEntity, CoverEntityFeature
 from homeassistant.core import HomeAssistant
 
-from ...const import SENDDOMAIN, SUPPORT_SLIGHTLY_OPEN
+from ...core.const import SENDDOMAIN, SUPPORT_SLIGHTLY_OPEN
 from ..base import ControlEntity
 
 # Structure File, Window, state "type" (since Miniserver 15.3):

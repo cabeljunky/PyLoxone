@@ -44,7 +44,7 @@ from homeassistant.components.sensor import SensorEntity
 from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import EntityCategory, Platform
 
-from ..helpers import LOXONE_EPOCH, clean_unit, temperature_unit_from_format
+from ..core.helpers import LOXONE_EPOCH, clean_unit, temperature_unit_from_format
 from .base import ControlDef, ControlEntity, SetupContext
 
 # --- Value helpers ------------------------------------------------------------

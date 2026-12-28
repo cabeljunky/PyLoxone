@@ -22,8 +22,8 @@ from typing import Any
 
 from homeassistant.helpers import device_registry as dr
 
-from ...const import DOMAIN
-from ...helpers import get_room_name_from_room_uuid
+from ...core.const import DOMAIN
+from ...core.helpers import get_room_name_from_room_uuid
 
 CENTRAL_TYPES = frozenset({
     "CentralAlarm", "CentralAudioZone", "CentralGate", "CentralJalousie",

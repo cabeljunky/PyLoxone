@@ -20,7 +20,7 @@ from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 import voluptuous as vol
 from voluptuous import All, Optional, Range
 
-from ..const import (CONF_HVAC_AUTO_MODE, SERVICE_SET_TEMPORARY_TEMPERATURE)
+from ..core.const import (CONF_HVAC_AUTO_MODE, SERVICE_SET_TEMPORARY_TEMPERATURE)
 from ..controls import SetupContext, build_control_entities
 from ..controls.i_room_controller_v2.actions import (ACTIONS as IRC_ACTIONS, async_handle_action)
 from ..miniserver import get_miniserver_from_hass

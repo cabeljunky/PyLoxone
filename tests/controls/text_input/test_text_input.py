@@ -5,7 +5,7 @@ from __future__ import annotations
 import asyncio
 from types import SimpleNamespace
 
-from custom_components.loxone.const import LOXONE_PLATFORMS, Platform
+from custom_components.loxone.core.const import LOXONE_PLATFORMS, Platform
 from custom_components.loxone.platforms.text import MAX_TEXT_LENGTH, LoxoneText
 
 

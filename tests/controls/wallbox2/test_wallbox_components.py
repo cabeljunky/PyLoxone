@@ -7,8 +7,8 @@ from homeassistant.components.sensor import SensorDeviceClass
 from homeassistant.const import Platform
 from homeassistant.helpers import device_registry as dr
 
-from custom_components.loxone import helpers
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core import helpers
+from custom_components.loxone.core.const import DOMAIN
 from tests.device_info import field
 from tests.spec_helpers import build, make_control, push
 

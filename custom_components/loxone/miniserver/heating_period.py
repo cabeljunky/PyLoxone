@@ -22,15 +22,15 @@ from homeassistant.util import dt as dt_util
 from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
                                      LoxoneTimeOutError)
 
-from . import connection_state_signal
-from . import operating_mode_schedule as oms
-from .const import DOMAIN
+from .. import connection_state_signal
+from . import operating_modes as oms
+from ..core.const import DOMAIN
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
     from homeassistant.core import HomeAssistant
 
-    from .miniserver import MiniServer
+    from . import MiniServer
 
 _LOGGER = logging.getLogger(__name__)
 

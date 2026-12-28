@@ -6,7 +6,7 @@ import logging
 
 import pytest
 
-from custom_components.loxone.helpers import parse_lox_color, parse_lox_json
+from custom_components.loxone.core.helpers import parse_lox_color, parse_lox_json
 from custom_components.loxone.controls.color_picker_v2.light import _parse_color
 from custom_components.loxone.controls.light_controller_v2.light import \
     LoxoneLightControllerV2

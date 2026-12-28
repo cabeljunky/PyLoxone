@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from ...const import SENDDOMAIN
+from ...core.const import SENDDOMAIN
 from ..switch.switch import LoxoneSwitch
 
 

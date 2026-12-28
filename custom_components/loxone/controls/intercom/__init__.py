@@ -34,7 +34,7 @@ from homeassistant.components.sensor import SensorDeviceClass
 from homeassistant.const import EntityCategory, Platform
 from homeassistant.util import dt as dt_util
 
-from ...helpers import add_room_and_cat_to_value_values
+from ...core.helpers import add_room_and_cat_to_value_values
 from ..base import ControlDef, SetupContext, sub_control
 from ..spec import BinarySpec, ButtonSpec, SensorSpec, spec_controls, text
 

@@ -42,8 +42,8 @@ from homeassistant.const import EntityCategory, Platform, UnitOfEnergy, UnitOfPo
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import device_registry as dr
 
-from ...const import DOMAIN
-from ...helpers import get_or_create_device
+from ...core.const import DOMAIN
+from ...core.helpers import get_or_create_device
 from ..base import ControlDef, ControlEntity, SetupContext
 from ..spec import (BinarySpec, SelectSpec, SensorSpec, SpecBinarySensor,
                    SpecSelect, SpecSensor, build_spec_entities, integer,

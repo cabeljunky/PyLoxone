@@ -6,7 +6,7 @@ from homeassistant.components.sensor import SensorDeviceClass, SensorEntity, Sen
 from homeassistant.const import PERCENTAGE, UnitOfEnergy, UnitOfVolume
 from homeassistant.helpers.entity import DeviceInfo
 
-from ...const import DOMAIN
+from ...core.const import DOMAIN
 from ...platforms.sensor import LoxoneSensor
 
 ENERGY_UNITS = frozenset(

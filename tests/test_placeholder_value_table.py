@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from custom_components.loxone.helpers import is_placeholder_value_table
+from custom_components.loxone.core.helpers import is_placeholder_value_table
 
 
 def test_placeholder_table_is_dropped_once_text_uuid_is_known():

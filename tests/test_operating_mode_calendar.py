@@ -6,7 +6,7 @@ from unittest.mock import AsyncMock
 
 from homeassistant.util import dt as dt_util
 
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core.const import DOMAIN
 
 ENTRIES = [
     {"uuid": "e1", "name": "Christmas", "operatingMode": 3, "calMode": 0, "calModeAttr": "12/25"},

@@ -14,7 +14,7 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.util import dt as dt_util
 
 from ... import LoxoneEntity
-from ...const import (
+from ...core.const import (
     CLIMATE_DEMAND_KEY,
     CLIMATE_EVENT,
     CONF_HVAC_AUTO_MODE,
@@ -27,7 +27,7 @@ from ...const import (
     PRESET_SCHEDULE,
     SENDDOMAIN,
 )
-from ...helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
+from ...core.helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
 from .actions import IRC_OVERRIDE_MANUAL_MODE_ID, LOXONE_EPOCH, RoomControllerActionsMixin
 
 OPMODETOLOXONE = {

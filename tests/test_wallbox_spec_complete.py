@@ -8,8 +8,8 @@ from homeassistant.exceptions import HomeAssistantError
 
 from homeassistant.const import Platform
 
-from custom_components.loxone import helpers
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core import helpers
+from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls import wallbox_manager
 from custom_components.loxone.controls.wallbox2 import update_mode_command
 from custom_components.loxone.controls.wallbox_manager import node_value_command, parse_node_values

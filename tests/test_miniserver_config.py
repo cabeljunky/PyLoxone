@@ -6,8 +6,8 @@ from unittest.mock import AsyncMock
 
 from pyloxone_api.exceptions import LoxoneCommandError
 
-from custom_components.loxone import miniserver_config
-from custom_components.loxone.operating_mode_schedule import _reply_matcher
+from custom_components.loxone.miniserver import settings as miniserver_config
+from custom_components.loxone.miniserver.operating_modes import _reply_matcher
 
 VALUES = {"ntp": "pool.ntp.org", "timezoneoffset": "60", "updatelevel": "Release"}
 

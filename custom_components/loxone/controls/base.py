@@ -19,8 +19,8 @@ from homeassistant.components.sensor import SensorEntity
 from homeassistant.const import EntityCategory, Platform
 
 from .. import LoxoneEntity
-from ..const import DOMAIN, SENDDOMAIN
-from ..helpers import get_or_create_device
+from ..core.const import DOMAIN, SENDDOMAIN
+from ..core.helpers import get_or_create_device
 
 
 def _strings(value: Any) -> Iterator[str]:

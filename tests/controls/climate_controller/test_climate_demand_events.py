@@ -3,7 +3,7 @@
 import json
 from unittest.mock import AsyncMock, MagicMock, patch
 
-from custom_components.loxone.const import CLIMATE_EVENT
+from custom_components.loxone.core.const import CLIMATE_EVENT
 from custom_components.loxone.controls.climate_controller.sensor import LoxoneClimateController
 
 CONTROLS_UUID = "controls-state-uuid"
@@ -84,7 +84,7 @@ def test_room_controller_writes_state_only_on_change():
 async def test_room_controller_added_late_picks_up_known_demand():
     from custom_components.loxone import LoxoneEntity
     from custom_components.loxone.controls.i_room_controller_v2.climate import LoxoneRoomControllerV2
-    from custom_components.loxone.const import CLIMATE_DEMAND_KEY
+    from custom_components.loxone.core.const import CLIMATE_DEMAND_KEY
 
     rc = LoxoneRoomControllerV2.__new__(LoxoneRoomControllerV2)
     rc.hass = MagicMock()

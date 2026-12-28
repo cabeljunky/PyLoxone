@@ -30,8 +30,8 @@ from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
                                      LoxoneTimeOutError)
 
 from .. import connection_state_signal
-from .. import operating_mode_schedule as oms
-from ..const import CONF_SCHEDULE_CALENDARS, DEFAULT_SCHEDULE_CALENDARS, DOMAIN
+from ..miniserver import operating_modes as oms
+from ..core.const import CONF_SCHEDULE_CALENDARS, DEFAULT_SCHEDULE_CALENDARS, DOMAIN
 from ..controls import SetupContext, build_control_entities
 from ..controls.daytimer import OPERATING_MODE_SCHEDULE
 from ..miniserver import get_miniserver_from_hass

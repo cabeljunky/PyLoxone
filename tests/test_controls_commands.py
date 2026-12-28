@@ -30,7 +30,7 @@ from homeassistant.helpers import entity_registry as er
 from homeassistant.components.cover import CoverEntityFeature
 
 from custom_components.loxone.controls.jalousie import cover as cover_module
-from custom_components.loxone.const import (
+from custom_components.loxone.core.const import (
     DOMAIN,
     SERVICE_DISABLE_SUN_AUTOMATION,
     SERVICE_ENABLE_SUN_AUTOMATION,

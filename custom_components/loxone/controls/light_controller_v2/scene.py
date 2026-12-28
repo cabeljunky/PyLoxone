@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from homeassistant.components.scene import Scene
 
-from ...const import SENDDOMAIN
+from ...core.const import SENDDOMAIN
 
 
 class Loxonelightscene(Scene):

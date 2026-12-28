@@ -1,6 +1,6 @@
 """Edge cases of helper functions reported by the University of Ulm fuzzing work (#292)."""
 
-from custom_components.loxone.helpers import get_all, map_range
+from custom_components.loxone.core.helpers import get_all, map_range
 
 
 def test_map_range_maps_within_range():

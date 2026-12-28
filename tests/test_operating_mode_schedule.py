@@ -8,7 +8,7 @@ from unittest.mock import AsyncMock
 import pytest
 from pyloxone_api.exceptions import LoxoneCommandError
 
-from custom_components.loxone import operating_mode_schedule as oms
+from custom_components.loxone.miniserver import operating_modes as oms
 
 D = dt.date
 

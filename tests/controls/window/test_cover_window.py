@@ -20,7 +20,7 @@ from homeassistant.const import STATE_CLOSED, STATE_OPEN, STATE_OPENING, STATE_U
 from homeassistant.exceptions import ServiceNotSupported
 from homeassistant.helpers import entity_registry as er
 
-from custom_components.loxone.const import SUPPORT_SLIGHTLY_OPEN
+from custom_components.loxone.core.const import SUPPORT_SLIGHTLY_OPEN
 
 WINDOW = "63746c3a-017b-9746-ffff-8656e2057696000123"
 POSITION = "36333734-017c-9336-ffff-d303137622d3000124"

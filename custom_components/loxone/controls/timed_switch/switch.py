@@ -5,7 +5,7 @@ from __future__ import annotations
 from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import STATE_UNKNOWN
 
-from ...const import SENDDOMAIN
+from ...core.const import SENDDOMAIN
 from ..base import ControlEntity
 
 

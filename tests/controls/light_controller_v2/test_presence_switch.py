@@ -14,8 +14,8 @@ import pytest
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.const import EntityCategory
 
-from custom_components.loxone import helpers
-from custom_components.loxone.const import DOMAIN, SENDDOMAIN
+from custom_components.loxone.core import helpers
+from custom_components.loxone.core.const import DOMAIN, SENDDOMAIN
 from custom_components.loxone.controls.light_controller_v2.switch import LoxoneLightPresenceSwitch
 
 CONTROL = {

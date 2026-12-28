@@ -11,8 +11,8 @@ import pytest
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.helpers import issue_registry as ir
 
-from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.coordinator import (
+from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone.core.coordinator import (
     CLIENT_INFO,
     _ConfigEntryTokenStore,
     cleared_token_data,
@@ -274,7 +274,7 @@ async def test_public_key_mismatch_stops_setup_and_offers_repair(hass, mock_conn
     from homeassistant.components.repairs import DOMAIN as REPAIRS_DOMAIN
     from homeassistant.setup import async_setup_component
 
-    from custom_components.loxone.repairs import async_create_fix_flow
+    from custom_components.loxone.platforms.repairs import async_create_fix_flow
 
     assert await async_setup_component(hass, REPAIRS_DOMAIN, {})
     flow = await async_create_fix_flow(hass, issue.issue_id, issue.data)
@@ -309,7 +309,7 @@ async def test_public_key_mismatch_while_running_creates_issue_without_reload(
 
 
 async def test_unknown_repair_issue_is_rejected(hass):
-    from custom_components.loxone.repairs import async_create_fix_flow
+    from custom_components.loxone.platforms.repairs import async_create_fix_flow
 
     with pytest.raises(ValueError):
         await async_create_fix_flow(hass, "something_else", None)

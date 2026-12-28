@@ -5,7 +5,7 @@ import datetime as dt
 from homeassistant.const import Platform
 from homeassistant.util import dt as dt_util
 
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls import SetupContext, build_control_entities
 from custom_components.loxone.controls.daytimer import mode_name, mode_names_from_list
 from tests.spec_helpers import build, loxconfig, make_control, push

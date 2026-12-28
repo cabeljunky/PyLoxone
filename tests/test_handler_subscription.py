@@ -27,7 +27,7 @@ from unittest.mock import patch
 import pytest
 from homeassistant.helpers.entity_platform import async_get_platforms
 
-from custom_components.loxone.const import DOMAIN, EVENT
+from custom_components.loxone.core.const import DOMAIN, EVENT
 from custom_components.loxone import LoxoneEntity
 from custom_components.loxone.controls.base import collect_uuids
 

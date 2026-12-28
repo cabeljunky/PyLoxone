@@ -6,7 +6,7 @@ from types import SimpleNamespace
 from homeassistant.const import Platform
 from homeassistant.util import dt as dt_util
 
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls import SetupContext, build_control_entities
 from custom_components.loxone.controls.daytimer import (
     OPERATING_MODE_SCHEDULE, day_mode, mode_order_from_list)
@@ -151,7 +151,7 @@ async def test_schedule_calendars_are_set_up(hass, mock_connection, mock_entry, 
 
 
 def test_calendar_option_in_the_setup_and_options_forms():
-    from custom_components.loxone.config_flow import DATA_SCHEMA_OPTIONS, DATA_SCHEMA_SETUP
+    from custom_components.loxone.platforms.config_flow import DATA_SCHEMA_OPTIONS, DATA_SCHEMA_SETUP
 
     for schema in (DATA_SCHEMA_SETUP, DATA_SCHEMA_OPTIONS):
         (key,) = [key for key in schema.schema if key == "generate_schedule_calendars"]

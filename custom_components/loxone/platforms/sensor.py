@@ -35,15 +35,16 @@ from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 from homeassistant.util import dt as dt_util
 
 from homeassistant.const import Platform
-from ..const import (CONF_ACTIONID,
+from ..core.const import (CONF_ACTIONID,
                     CONF_SENSOR_KEYWORDS, DOMAIN, SENDDOMAIN,
                     THROTTLE_KEEP_ALIVE_TIME)
 from ..controls import SetupContext, build_control_entities
-from ..helpers import (clean_unit, get_datetime_from_loxone, get_device,
+from ..core.helpers import (clean_unit, get_datetime_from_loxone, get_device,
                       get_or_create_device, parse_sensor_keyword_rules,
                       temperature_unit_from_format)
 from ..miniserver import get_miniserver_from_hass
-from custom_components.loxone import LoxoneEntity, miniserver
+from custom_components.loxone import LoxoneEntity
+from custom_components.loxone import miniserver
 
 NEW_SENSOR = "sensors"
 
@@ -249,7 +250,7 @@ async def async_setup_platform(
     # Devices from yaml
     if config:
         # Setup all Sensors in Yaml-File
-        from ..unique_id_migration import rename_yaml_sensor
+        from ..core.unique_id_migration import rename_yaml_sensor
 
         rename_yaml_sensor(hass, config.get("uuidAction", ""), config.get("name", ""))
         new_sensor = LoxoneCustomSensor(**config)
@@ -303,7 +304,7 @@ async def async_setup_entry(
     )
 
     # Settings of the Miniserver itself (not a control).
-    from ..miniserver_config import miniserver_config_entities
+    from ..miniserver.settings import miniserver_config_entities
 
     entities.extend(miniserver_config_entities(hass, config_entry, miniserver))
 

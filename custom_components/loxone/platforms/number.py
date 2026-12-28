@@ -15,10 +15,10 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
 from homeassistant.const import Platform
-from ..const import SENDDOMAIN
+from ..core.const import SENDDOMAIN
 from ..controls import SetupContext, build_control_entities
 from ..controls.base import ControlEntity
-from ..helpers import clean_unit
+from ..core.helpers import clean_unit
 from ..miniserver import get_miniserver_from_hass
 
 _LOGGER = logging.getLogger(__name__)

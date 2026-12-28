@@ -4,9 +4,9 @@ from homeassistant.components.light import (ATTR_BRIGHTNESS, ColorMode,
                                             LightEntity)
 from homeassistant.const import STATE_UNKNOWN
 
-from ...const import SENDDOMAIN
+from ...core.const import SENDDOMAIN
 from ..base import ControlEntity
-from ...helpers import (get_or_create_device, light_circuit_device, hass_to_lox, lox2hass_mapped,
+from ...core.helpers import (get_or_create_device, light_circuit_device, hass_to_lox, lox2hass_mapped,
                        lox_to_hass)
 
 

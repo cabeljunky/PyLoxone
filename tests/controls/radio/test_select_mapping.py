@@ -6,7 +6,7 @@ from types import SimpleNamespace
 import pytest
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.loxone.helpers import parse_control_lock
+from custom_components.loxone.core.helpers import parse_control_lock
 from custom_components.loxone.controls.radio.select import ALL_OFF_VALUE, LoxoneSelect, build_option_maps
 
 

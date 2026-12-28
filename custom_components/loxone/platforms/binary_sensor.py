@@ -18,7 +18,7 @@ from homeassistant.const import Platform
 from .. import LoxoneEntity
 from ..controls import SetupContext, build_control_entities
 from ..controls.base import ControlEntity
-from ..helpers import (get_or_create_device)
+from ..core.helpers import (get_or_create_device)
 from ..miniserver import get_miniserver_from_hass
 from ..controls.smoke_alarm.states import smoke_alarm_device_class, SMOKE_ALARM_LEVELS, smoke_alarm_causes
 
@@ -84,7 +84,7 @@ async def async_setup_entry(
         )
     )
     # Heating and cooling period of the Miniserver (not a control).
-    from ..heating_period import heating_period_entities
+    from ..miniserver.heating_period import heating_period_entities
 
     entities.extend(heating_period_entities(hass, config_entry, miniserver))
     async_add_entities(entities)

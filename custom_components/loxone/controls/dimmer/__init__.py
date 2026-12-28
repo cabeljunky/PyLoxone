@@ -69,7 +69,7 @@ def _circuit_of(control: dict) -> dict | None:
 
 def _master(control: dict, parent: dict, entities: list) -> list:
     """The master brightness's entities on the controller's device, like its light."""
-    from ...helpers import get_or_create_device
+    from ...core.helpers import get_or_create_device
     from ..light_controller_v2 import MASTER_NAMES
 
     controller = parent.get("name", "")
@@ -91,7 +91,7 @@ def _build(control: dict, ctx: SetupContext, specs, cls) -> list:
     if parent is not None and _is_master(control, parent, ctx):
         return _master(control, parent, entities)
     if parent is not None:
-        from ...helpers import light_circuit_device
+        from ...core.helpers import light_circuit_device
 
         # The light's device: named "{controller}-{circuit}" like the light.
         name = f"{parent.get('name', '')}-{control.get('name', '')}"

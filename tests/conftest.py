@@ -122,8 +122,8 @@ def mock_connection(hass, loxapp3, enable_custom_integrations, offline_firmware_
       live listener does (the ``loxone_event`` bus event entities subscribe to)
     * ``sent`` -- list of ``{"uuid", "value", "code"}`` dicts, one per command
     """
-    from custom_components.loxone import helpers
-    from custom_components.loxone.const import EVENT
+    from custom_components.loxone.core import helpers
+    from custom_components.loxone.core.const import EVENT
     from pyloxone_api.connection import LoxoneConnection
 
     # Devices are cached per uuid in a module-level dict in ``helpers``; a

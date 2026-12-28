@@ -18,7 +18,7 @@ from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 from homeassistant.util import dt as dt_util
 
 from homeassistant.const import Platform
-from ..const import DOMAIN, SENDDOMAIN
+from ..core.const import DOMAIN, SENDDOMAIN
 from ..controls import SetupContext, build_control_entities
 from ..controls.base import ControlEntity
 from ..miniserver import get_miniserver_from_hass

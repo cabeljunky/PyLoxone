@@ -6,8 +6,8 @@ from homeassistant.components.sensor import SensorDeviceClass, SensorEntity, Sen
 from homeassistant.const import EntityCategory
 from homeassistant.helpers.entity import DeviceInfo
 
-from ...const import EVENT
-from ...helpers import temperature_unit_from_format
+from ...core.const import EVENT
+from ...core.helpers import temperature_unit_from_format
 
 # IRoomControllerV2 overrideReason (structure file spec: overrideEntries.reason).
 OVERRIDE_REASONS = {

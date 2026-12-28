@@ -20,7 +20,7 @@ from types import SimpleNamespace
 from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
 from custom_components.loxone.controls.window.cover import LoxoneWindow
 from custom_components.loxone.controls.gate.cover import LoxoneGate
-from custom_components.loxone.const import SENDDOMAIN
+from custom_components.loxone.core.const import SENDDOMAIN
 
 
 def _entity(cls, **attrs):

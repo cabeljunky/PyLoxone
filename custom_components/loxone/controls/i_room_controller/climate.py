@@ -9,8 +9,8 @@ from homeassistant.components.climate import ClimateEntity
 from homeassistant.components.climate.const import ClimateEntityFeature, HVACAction, HVACMode
 
 from ... import LoxoneEntity
-from ...const import CONF_HVAC_AUTO_MODE, SENDDOMAIN
-from ...helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
+from ...core.const import CONF_HVAC_AUTO_MODE, SENDDOMAIN
+from ...core.helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
 
 _LOGGER = logging.getLogger(__name__)
 

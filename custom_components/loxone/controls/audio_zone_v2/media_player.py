@@ -35,8 +35,8 @@ from pyloxone_audio import selection as audio_selection
 from pyloxone_audio.native import AudioCommandError, AudioRepeatMode, audio_mode_supported, audio_player_id
 
 from ... import LoxoneEntity
-from ...const import DEFAULT_AUDIO_ZONE_V2_PLAY_STATE, DOMAIN, SENDDOMAIN
-from ...helpers import get_or_create_device
+from ...core.const import DEFAULT_AUDIO_ZONE_V2_PLAY_STATE, DOMAIN, SENDDOMAIN
+from ...core.helpers import get_or_create_device
 from . import announcement as audio_announcement
 from . import sources as audio_sources
 from .artwork import decoded_cover, music_placeholder

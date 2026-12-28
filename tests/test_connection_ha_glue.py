@@ -209,7 +209,7 @@ class TestTokenChangeCallback:
         """
         from unittest.mock import patch
 
-        from custom_components.loxone.coordinator import _ConfigEntryTokenStore
+        from custom_components.loxone.core.coordinator import _ConfigEntryTokenStore
 
         entry = SimpleNamespace(
             entry_id="entry-a",
@@ -233,7 +233,7 @@ class TestTokenChangeCallback:
             "hash_alg": "SHA256",
         }
 
-        with patch("custom_components.loxone.coordinator._LOGGER.info") as info:
+        with patch("custom_components.loxone.core.coordinator._LOGGER.info") as info:
             store.save(refreshed_token)
 
         assert len(saved) == 1
@@ -255,7 +255,7 @@ class TestRefreshTokenServiceRouting:
         from types import SimpleNamespace
 
         from custom_components.loxone import _async_handle_refresh_token
-        from custom_components.loxone.const import DOMAIN
+        from custom_components.loxone.core.const import DOMAIN
 
         calls: list[str] = []
 
@@ -290,7 +290,7 @@ class TestRefreshTokenServiceRouting:
         from homeassistant.exceptions import HomeAssistantError
 
         from custom_components.loxone import _async_handle_refresh_token
-        from custom_components.loxone.const import DOMAIN
+        from custom_components.loxone.core.const import DOMAIN
 
         hass = SimpleNamespace(data={DOMAIN: {}})
         call = SimpleNamespace(data={"config_entry_id": "not-loaded"})
@@ -301,7 +301,7 @@ class TestRefreshTokenServiceRouting:
     @pytest.mark.asyncio
     async def test_global_service_registers_once(self, hass):
         from custom_components.loxone import async_setup
-        from custom_components.loxone.const import (
+        from custom_components.loxone.core.const import (
             DOMAIN,
             SERVICE_REFRESH_TOKEN,
         )
@@ -316,7 +316,7 @@ class TestCoordinatorTokenCleanup:
 
     @pytest.mark.asyncio
     async def test_cleanup_does_not_kill_token_by_default(self):
-        from custom_components.loxone.coordinator import LoxoneCoordinator
+        from custom_components.loxone.core.coordinator import LoxoneCoordinator
 
         calls = []
 
@@ -337,7 +337,7 @@ class TestCoordinatorTokenCleanup:
 
     @pytest.mark.asyncio
     async def test_cleanup_kills_token_on_request(self):
-        from custom_components.loxone.coordinator import LoxoneCoordinator
+        from custom_components.loxone.core.coordinator import LoxoneCoordinator
 
         calls = []
 

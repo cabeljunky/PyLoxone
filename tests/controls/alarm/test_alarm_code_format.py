@@ -12,7 +12,7 @@ from homeassistant.components.alarm_control_panel.const import (
 )
 
 from custom_components.loxone.controls.alarm.alarm_control_panel import LoxoneAlarm
-from custom_components.loxone.const import SECUREDSENDDOMAIN, SENDDOMAIN
+from custom_components.loxone.core.const import SECUREDSENDDOMAIN, SENDDOMAIN
 
 
 def _alarm(is_secured: bool) -> LoxoneAlarm:

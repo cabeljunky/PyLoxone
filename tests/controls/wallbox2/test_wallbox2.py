@@ -14,7 +14,7 @@ import asyncio
 import json
 from types import SimpleNamespace
 
-from custom_components.loxone.const import SENDDOMAIN
+from custom_components.loxone.core.const import SENDDOMAIN
 from homeassistant.const import Platform
 
 from custom_components.loxone.controls import SetupContext, build_control_entities

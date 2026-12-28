@@ -12,7 +12,7 @@ from homeassistant.core import callback
 from homeassistant.helpers.aiohttp_client import async_aiohttp_proxy_web, async_get_clientsession
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
 
-from ...const import DOMAIN
+from ...core.const import DOMAIN
 from ..base import ControlEntity
 from . import first_jpeg, stream_url
 
@@ -64,7 +64,7 @@ class LoxoneIntercomCamera(ControlEntity, Camera):
         return getattr(loxone, "api", None)
 
     async def _async_load_details(self) -> None:
-        from ... import operating_mode_schedule as oms
+        from ...miniserver import operating_modes as oms
 
         api = self._api()
         if api is None or not getattr(api, "is_connected", False):

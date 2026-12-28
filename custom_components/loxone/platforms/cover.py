@@ -18,7 +18,7 @@ from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 from homeassistant.const import Platform
 import voluptuous as vol
 from homeassistant.exceptions import ServiceValidationError
-from ..const import (SERVICE_DISABLE_SUN_AUTOMATION,
+from ..core.const import (SERVICE_DISABLE_SUN_AUTOMATION,
                     SERVICE_ENABLE_SUN_AUTOMATION, SERVICE_QUICK_SHADE,
                     SERVICE_WINDOW_SLIGHTLY_OPEN, SUPPORT_SLIGHTLY_OPEN)
 from ..controls import SetupContext, build_control_entities

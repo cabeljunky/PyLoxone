@@ -7,8 +7,8 @@ from types import SimpleNamespace
 
 import pytest
 
-from custom_components.loxone import config_flow
-from custom_components.loxone.config_flow import LoxoneFlowHandler
+from custom_components.loxone.platforms import config_flow
+from custom_components.loxone.platforms.config_flow import LoxoneFlowHandler
 
 
 @pytest.fixture(autouse=True)

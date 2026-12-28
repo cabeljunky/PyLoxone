@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from homeassistant.core import callback
 
-from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.router import MessageRouter, build_subscription_index
+from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone.core.router import MessageRouter, build_subscription_index
 
 
 class Recorder:

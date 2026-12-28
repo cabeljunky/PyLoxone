@@ -17,8 +17,8 @@ from custom_components.loxone.controls.audio_zone_v2.audioserver import (
     setup_audioservers,
     zone_server,
 )
-from custom_components.loxone.config_flow import validate_loxone_setup
-from custom_components.loxone.const import CONF_AUDIOSERVER, CONF_AUDIOSERVER_HOST, CONF_AUDIOSERVER_PLAYBACK, DOMAIN
+from custom_components.loxone.platforms.config_flow import validate_loxone_setup
+from custom_components.loxone.core.const import CONF_AUDIOSERVER, CONF_AUDIOSERVER_HOST, CONF_AUDIOSERVER_PLAYBACK, DOMAIN
 from custom_components.loxone.controls.audio_zone_v2.media_player import LoxoneAudioZoneV2, audio_zone_entity
 
 ENTRY_ID = "entry-1"
@@ -176,7 +176,7 @@ async def test_options_are_validated(options, error):
 
 
 async def test_diagnostics_keep_the_structure_file(hass):
-    from custom_components.loxone.diagnostics import async_get_config_entry_diagnostics
+    from custom_components.loxone.platforms.diagnostics import async_get_config_entry_diagnostics
 
     structure = {"controls": {}}
     coordinator = SimpleNamespace(miniserver=SimpleNamespace(lox_config=SimpleNamespace(json=structure)),

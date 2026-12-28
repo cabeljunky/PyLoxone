@@ -6,7 +6,7 @@ import asyncio
 from types import SimpleNamespace
 
 from custom_components.loxone import async_migrate_entry
-from custom_components.loxone.const import (
+from custom_components.loxone.core.const import (
     CONF_LIGHTCONTROLLER_SUBCONTROLS_GEN,
     CONF_SCENE_GEN_DELAY,
     CONF_VERIFY_SSL,

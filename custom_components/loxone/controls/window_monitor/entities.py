@@ -58,8 +58,8 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.entity import EntityCategory
 
 from ... import LoxoneEntity
-from ...const import DOMAIN
-from ...helpers import get_or_create_device, get_room_name_from_room_uuid
+from ...core.const import DOMAIN
+from ...core.helpers import get_or_create_device, get_room_name_from_room_uuid
 
 _LOGGER = logging.getLogger(__name__)
 

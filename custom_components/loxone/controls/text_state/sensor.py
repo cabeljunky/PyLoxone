@@ -6,7 +6,7 @@ import json
 import logging
 from typing import Any
 
-from ...helpers import get_or_create_device
+from ...core.helpers import get_or_create_device
 
 _LOGGER = logging.getLogger(__name__)
 from ...platforms.sensor import LoxoneTextSensor

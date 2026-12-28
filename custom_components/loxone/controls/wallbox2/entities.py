@@ -34,7 +34,7 @@ from homeassistant.components.select import SelectEntity
 from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import EntityCategory, UnitOfPower
 
-from ...const import SENDDOMAIN
+from ...core.const import SENDDOMAIN
 from ..base import ControlEntity
 
 _LOGGER = logging.getLogger(__name__)

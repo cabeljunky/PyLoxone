@@ -9,8 +9,8 @@ from homeassistant.components.sensor import SensorEntity
 
 from custom_components.loxone import LoxoneEntity
 
-from ...const import CLIMATE_DEMAND_KEY, CLIMATE_EVENT
-from ...helpers import get_or_create_device
+from ...core.const import CLIMATE_DEMAND_KEY, CLIMATE_EVENT
+from ...core.helpers import get_or_create_device
 
 _LOGGER = logging.getLogger(__name__)
 

@@ -9,8 +9,9 @@ import pytest
 
 from homeassistant.const import Platform
 
-from custom_components.loxone import controls, helpers
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone import controls
+from custom_components.loxone.core import helpers
+from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls import SetupContext, build_control_entities, build_index
 from tests.device_info import field
 from custom_components.loxone.controls.spec import (

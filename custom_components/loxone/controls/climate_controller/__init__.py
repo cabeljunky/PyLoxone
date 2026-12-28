@@ -62,8 +62,8 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.restore_state import RestoreEntity
 
-from ...const import DOMAIN
-from ...helpers import LOXONE_EPOCH
+from ...core.const import DOMAIN
+from ...core.helpers import LOXONE_EPOCH
 from ..base import ControlEntity, SetupContext
 from ..spec import (
     BinarySpec,

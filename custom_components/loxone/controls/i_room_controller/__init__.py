@@ -5,7 +5,7 @@ from __future__ import annotations
 
 from homeassistant.const import Platform
 
-from ...const import CONF_HVAC_AUTO_MODE
+from ...core.const import CONF_HVAC_AUTO_MODE
 from ..base import ControlDef, SetupContext
 
 

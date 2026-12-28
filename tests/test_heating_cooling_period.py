@@ -4,7 +4,7 @@ import datetime as dt
 import json
 from unittest.mock import AsyncMock, patch
 
-from custom_components.loxone import heating_period
+from custom_components.loxone.miniserver import heating_period
 
 PERIODS = {"calendargetheatperiod": "10-15/04-15", "calendargetcoolperiod": "06-01/08-31"}
 

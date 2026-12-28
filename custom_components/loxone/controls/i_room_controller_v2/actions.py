@@ -17,7 +17,7 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 from homeassistant.util import dt as dt_util
 
-from ...const import SENDDOMAIN
+from ...core.const import SENDDOMAIN
 
 LOXONE_EPOCH = datetime(2009, 1, 1)  # naive, UTC based
 # ``override/3/...``: the manual override timer ("fixed setpoint" of an automatic mode).

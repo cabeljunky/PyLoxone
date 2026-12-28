@@ -2,7 +2,7 @@
 
 import pytest
 
-from custom_components.loxone import helpers
+from custom_components.loxone.core import helpers
 from custom_components.loxone.controls.base import ControlEntity
 from tests.device_info import field
 

@@ -1,12 +1,12 @@
-"""The one-time unique ID rename for the "-" separator (unique_id_migration.py)."""
+"""The one-time unique ID rename for the "-" separator (core/unique_id_migration.py)."""
 
 from homeassistant.helpers import area_registry as ar
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.entity_registry import RegistryEntryDisabler
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.unique_id_migration import (
+from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone.core.unique_id_migration import (
     migrate_config_entry, move_audio_zone_volumes, move_ventilation_sensors, rename_yaml_sensor)
 
 UUID = "1a1cb29a-032c-c9c7-ffff403fb0c34b9e"

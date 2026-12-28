@@ -19,7 +19,7 @@ import websockets.exceptions
 from websockets.frames import Close
 
 from custom_components.loxone import USER_BLOCK_ATTEMPTS_KEY
-from custom_components.loxone.coordinator import (USER_BLOCK_RETRY_DELAY,
+from custom_components.loxone.core.coordinator import (USER_BLOCK_RETRY_DELAY,
                                                   USER_BLOCKED_CLOSE_CODE,
                                                   is_user_blocked,
                                                   user_block_retry_delay)

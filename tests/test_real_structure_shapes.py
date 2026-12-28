@@ -28,7 +28,7 @@ from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from homeassistant.helpers.entity_platform import async_get_platforms
 
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core.const import DOMAIN
 from tests.test_controls_baseline import _collect
 
 HERE = Path(__file__).parent

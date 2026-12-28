@@ -15,8 +15,8 @@ from homeassistant.exceptions import HomeAssistantError
 from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
                                      LoxoneTimeOutError)
 
-from . import operating_mode_schedule as oms
-from .const import DOMAIN
+from . import operating_modes as oms
+from ..core.const import DOMAIN
 
 ATTR_CONFIG_ENTRY_ID = "config_entry_id"
 ATTR_ENTRY_UUID = "entry_uuid"
@@ -30,7 +30,7 @@ ERRORS = (LoxoneCommandError, LoxoneConnectionError, LoxoneTimeOutError, ValueEr
 
 def _coordinator(hass: HomeAssistant, call):
     """The Miniserver of ``config_entry_id``, or the only loaded one."""
-    from .coordinator import LoxoneCoordinator
+    from ..core.coordinator import LoxoneCoordinator
 
     loaded = {
         entry_id: co

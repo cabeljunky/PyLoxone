@@ -15,7 +15,7 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
 from homeassistant.const import Platform
-from ..const import DOMAIN
+from ..core.const import DOMAIN
 from ..controls import SetupContext, build_control_entities
 from ..miniserver import get_miniserver_from_hass
 

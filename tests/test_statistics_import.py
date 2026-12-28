@@ -11,7 +11,7 @@ from unittest.mock import patch
 import pytest
 from homeassistant.exceptions import ServiceValidationError
 
-from custom_components.loxone import statistics_import as si
+from custom_components.loxone.miniserver import statistics as si
 
 FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3_harness.json"
 UUID = "5a000000-0000-0000-ffff000000000001"

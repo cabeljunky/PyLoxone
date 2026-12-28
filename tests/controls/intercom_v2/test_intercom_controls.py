@@ -22,7 +22,7 @@ from homeassistant.helpers.dispatcher import async_dispatcher_send
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.loxone import connection_state_signal
-from custom_components.loxone.const import DOMAIN
+from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls.intercom_v2 import entities as controls
 
 STATE_NAMES = ("bell", "muted", "deviceState", "version", "address", "answers", "jLocked", "videoSettingsIntern",

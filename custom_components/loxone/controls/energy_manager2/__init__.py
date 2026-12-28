@@ -37,7 +37,7 @@ from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
 from homeassistant.const import PERCENTAGE, EntityCategory, UnitOfPower
 from homeassistant.helpers import config_validation as cv
 
-from ...const import EVENT
+from ...core.const import EVENT
 from ..base import ControlEntity, SetupContext
 from ..spec import (ButtonSpec, NumberSpec, SensorSpec, SpecSensor, build_spec_entities, json_value,
                    spec_controls)

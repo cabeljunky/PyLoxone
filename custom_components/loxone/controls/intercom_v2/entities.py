@@ -27,8 +27,8 @@ from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.helpers.entity import Entity, EntityCategory
 
 from ... import connection_state_signal, intercom_state_signal
-from ...const import DOMAIN
-from ...helpers import parse_control_lock
+from ...core.const import DOMAIN
+from ...core.helpers import parse_control_lock
 from .device import intercom_devices
 
 _LOGGER = logging.getLogger(__name__)

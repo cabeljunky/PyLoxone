@@ -6,8 +6,8 @@ from homeassistant.components.alarm_control_panel import AlarmControlPanelEntity
 from homeassistant.components.alarm_control_panel.const import AlarmControlPanelEntityFeature, CodeFormat
 
 from ... import LoxoneEntity
-from ...const import SECUREDSENDDOMAIN, SENDDOMAIN
-from ...helpers import get_or_create_device
+from ...core.const import SECUREDSENDDOMAIN, SENDDOMAIN
+from ...core.helpers import get_or_create_device
 
 
 def _state_uuid(states: dict, name: str) -> str | None:

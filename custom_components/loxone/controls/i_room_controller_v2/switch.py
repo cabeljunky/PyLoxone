@@ -9,8 +9,8 @@ from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import EntityCategory
 
 from ... import LoxoneEntity
-from ...const import SENDDOMAIN
-from ...helpers import get_or_create_device
+from ...core.const import SENDDOMAIN
+from ...core.helpers import get_or_create_device
 
 
 class LoxoneRoomControllerOverride(LoxoneEntity, SwitchEntity):

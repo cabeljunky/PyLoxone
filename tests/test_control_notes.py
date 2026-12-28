@@ -11,8 +11,8 @@ from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
                                      LoxoneTimeOutError)
 
 from custom_components.loxone import _async_handle_get_control_notes
-from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.coordinator import LoxoneCoordinator
+from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone.core.coordinator import LoxoneCoordinator
 
 STRUCTURE = {
     "controls": {

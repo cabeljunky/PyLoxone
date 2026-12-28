@@ -23,13 +23,20 @@ TRANSLATIONS = INTEGRATION / "translations"
 NOT_PLATFORMS = {
     "__init__",
     "config_flow",
-    "const",
-    "coordinator",
     "diagnostics",
-    "helpers",
-    "miniserver",
+    "repairs",
     "system_health",
 }
+# The integration modules Home Assistant loads by name, and what it reads from them.
+INTEGRATION_MODULES = {
+    "config_flow": ("LoxoneFlowHandler",),
+    "diagnostics": ("async_get_config_entry_diagnostics",),
+    "repairs": ("async_create_fix_flow",),
+    "system_health": ("async_register",),
+}
+# The only files in the integration's root: what Home Assistant looks for there.
+ROOT_DATA = {"manifest.json", "services.yaml", "icons.json"}
+ROOT_DIRS = {"controls", "core", "miniserver", "platforms", "translations"}
 
 
 def _platform_modules() -> set[str]:
@@ -64,7 +71,7 @@ def _missing_keys(reference: dict, other: dict, path: str = "") -> list[str]:
 
 
 def test_platform_modules_match_loxone_platforms():
-    from custom_components.loxone.const import LOXONE_PLATFORMS
+    from custom_components.loxone.core.const import LOXONE_PLATFORMS
 
     listed = {platform.value for platform in LOXONE_PLATFORMS}
     assert _platform_modules() == listed
@@ -173,3 +180,26 @@ def test_root_platform_file_re_exports_its_platform_module(module, enable_custom
         assert getattr(root, name, None) is getattr(platform, name, None), f"{module}.py: {name}"
     tree = ast.parse((INTEGRATION / f"{module}.py").read_text())
     assert all(isinstance(node, (ast.Expr, ast.ImportFrom)) for node in tree.body), f"{module}.py is no stub"
+
+
+@pytest.mark.parametrize("module", sorted(INTEGRATION_MODULES))
+def test_root_integration_module_re_exports_its_module(module, enable_custom_integrations, hass):
+    import importlib
+
+    root = importlib.import_module(f"custom_components.loxone.{module}")
+    real = importlib.import_module(f"custom_components.loxone.platforms.{module}")
+    for name in INTEGRATION_MODULES[module]:
+        assert getattr(root, name) is getattr(real, name), f"{module}.py: {name}"
+    tree = ast.parse((INTEGRATION / f"{module}.py").read_text())
+    assert all(isinstance(node, (ast.Expr, ast.ImportFrom)) for node in tree.body), f"{module}.py is no stub"
+
+
+def test_the_root_holds_only_what_home_assistant_looks_for():
+    """__init__.py, the stubs of the platforms and integration modules, the data files
+    and the packages; the code lives in the packages."""
+    stubs = {f"{name}.py" for name in _platform_modules() | set(INTEGRATION_MODULES)}
+    files = {p.name for p in INTEGRATION.iterdir() if p.is_file()}
+    dirs = {p.name for p in INTEGRATION.iterdir() if p.is_dir() and p.name != "__pycache__"}
+    assert files == {"__init__.py"} | stubs | ROOT_DATA
+    assert dirs == ROOT_DIRS
+

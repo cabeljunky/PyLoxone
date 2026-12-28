@@ -6,7 +6,7 @@ from typing import Any, Dict, Optional
 from homeassistant.core import callback
 from homeassistant.helpers import device_registry as dr
 
-from .helpers import get_miniserver_type
+from ..core.helpers import get_miniserver_type
 
 _LOGGER = logging.getLogger(__name__)
 # ``dr.format_mac`` output: six lower-case hex pairs separated by colons.

@@ -16,7 +16,7 @@ from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
 from homeassistant.const import (CONCENTRATION_PARTS_PER_MILLION, PERCENTAGE,
                                  EntityCategory, Platform)
 
-from ...helpers import get_or_create_device
+from ...core.helpers import get_or_create_device
 from ..base import ControlDef, SetupContext
 from ..spec import (ButtonSpec, NumberSpec, SensorSpec, SpecButton, SpecNumber,
                    SpecSensor, build_spec_entities, integer, json_value, mapped,

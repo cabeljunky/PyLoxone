@@ -14,7 +14,6 @@ from unittest.mock import patch
 
 import aiohttp
 import pytest
-import voluptuous as vol
 from pyloxone_api.connection import LoxoneConnection
 from pyloxone_api.exceptions import (
     LoxoneConnectionClosedOk,
@@ -25,8 +24,8 @@ from pyloxone_api.exceptions import (
     LoxoneUnauthorisedError,
 )
 
-from custom_components.loxone import config_flow
-from custom_components.loxone.config_flow import LoxoneFlowHandler
+from custom_components.loxone.platforms import config_flow
+from custom_components.loxone.platforms.config_flow import LoxoneFlowHandler
 
 TOKEN = {
     "token": "NEW",
@@ -444,7 +443,7 @@ def test_remote_connect_refusal_has_a_translated_reason(code, key):
     result = _confirm({"username": "new", "password": "pw"})
     assert result["step_id"] == "reauth_confirm"
     assert result["errors"] == {"base": key}
-    translations = Path(config_flow.__file__).parent / "translations"
+    translations = Path(config_flow.__file__).parents[1] / "translations"
     for language in ("en", "de"):
         texts = json.loads((translations / f"{language}.json").read_text("utf-8"))
         assert texts["config"]["error"][key]

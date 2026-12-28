@@ -40,7 +40,7 @@ from homeassistant.const import EntityCategory, Platform, UnitOfPower
 
 from homeassistant.helpers.event import async_track_time_interval
 
-from ...const import DOMAIN
+from ...core.const import DOMAIN
 from ..base import ControlEntity, SetupContext
 from ..spec import SensorSpec, SpecSensor, build_spec_entities, integer, number, spec_controls
 

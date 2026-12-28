@@ -4,8 +4,8 @@ no conversion letter) give the unit and device class like "%.3f kW"."""
 import pytest
 from homeassistant.components.sensor import SensorDeviceClass
 
-from custom_components.loxone.const import normalize_lox_format
-from custom_components.loxone.helpers import clean_unit
+from custom_components.loxone.core.const import normalize_lox_format
+from custom_components.loxone.core.helpers import clean_unit
 from custom_components.loxone.platforms.sensor import LoxoneSensor
 
 

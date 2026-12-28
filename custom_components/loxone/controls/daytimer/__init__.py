@@ -61,7 +61,7 @@ from homeassistant.core import callback
 from homeassistant.helpers.event import async_track_time_interval
 from homeassistant.util import dt as dt_util
 
-from ... import operating_mode_schedule as oms
+from ...miniserver import operating_modes as oms
 from ..base import ControlEntity, SetupContext
 
 from ..spec import BinarySpec, ButtonSpec, SensorSpec, spec_controls, unit_from_format

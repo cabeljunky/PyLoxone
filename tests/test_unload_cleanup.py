@@ -19,8 +19,8 @@ from types import SimpleNamespace
 from unittest.mock import AsyncMock
 
 from custom_components.loxone import async_unload_entry
-from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.coordinator import LoxoneCoordinator
+from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone.core.coordinator import LoxoneCoordinator
 
 
 def _make_hass(coordinator, entry_id="test-entry"):

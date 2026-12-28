@@ -9,14 +9,14 @@ from __future__ import annotations
 
 from homeassistant.const import Platform
 
-from ...const import (
+from ...core.const import (
     CONF_HVAC_AUTO_MODE,
     CONF_IRC_OVERRIDE_HOURS,
     CONF_IRC_SETPOINT_MODE,
     DEFAULT_IRC_OVERRIDE_HOURS,
     DEFAULT_IRC_SETPOINT_MODE,
 )
-from ...helpers import get_or_create_device
+from ...core.helpers import get_or_create_device
 from ..base import ControlDef, SetupContext
 
 

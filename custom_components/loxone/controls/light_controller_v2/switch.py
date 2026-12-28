@@ -7,7 +7,7 @@ from typing import Any
 
 from homeassistant.const import EntityCategory
 
-from ...const import SENDDOMAIN
+from ...core.const import SENDDOMAIN
 from ..switch.switch import LoxoneSwitch
 
 

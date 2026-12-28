@@ -30,7 +30,7 @@ from homeassistant.helpers.dispatcher import (async_dispatcher_connect,
 from homeassistant.helpers.entity import Entity
 from homeassistant.setup import async_setup_component
 
-from .const import (ATTR_AREA_CREATE, ATTR_CODE, ATTR_DEVICE,
+from .core.const import (ATTR_AREA_CREATE, ATTR_CODE, ATTR_DEVICE,
                     ATTR_UUID, ATTR_VALUE, CONF_IRC_OVERRIDE_HOURS,
                     CONF_IRC_SETPOINT_MODE, CONF_SCHEDULE_CALENDARS,
                     CONF_LIGHTCONTROLLER_SUBCONTROLS_GEN, CONF_SCENE_GEN,
@@ -41,14 +41,14 @@ from .const import (ATTR_AREA_CREATE, ATTR_CODE, ATTR_DEVICE,
                     DOMAIN, EVENT, LOXONE_PLATFORMS,
                     SECUREDSENDDOMAIN, SENDDOMAIN, SERVICE_REFRESH_TOKEN, cfmt,
                     normalize_lox_format)
-from .coordinator import (LoxoneCoordinator, clear_stored_token,
+from .core.coordinator import (LoxoneCoordinator, clear_stored_token,
                           is_user_blocked, is_user_disabled,
                           user_block_retry_delay)
-from .router import MessageRouter
-from .issues import (create_public_key_issue, create_remote_connect_issue,
+from .core.router import MessageRouter
+from .core.issues import (create_public_key_issue, create_remote_connect_issue,
                      delete_all_issues, delete_public_key_issue,
                      delete_remote_connect_issue, update_https_issues)
-from .helpers import is_placeholder_value_table
+from .core.helpers import is_placeholder_value_table
 from .miniserver import get_miniserver_from_hass
 from pyloxone_api.exceptions import (LoxoneAuthEscalatedError,
                                       LoxoneCommandError,
@@ -481,10 +481,10 @@ async def async_setup(hass, config):
             supports_response=SupportsResponse.ONLY,
         )
 
-    from .schedule_actions import async_register_schedule_actions
+    from .miniserver.operating_mode_actions import async_register_schedule_actions
 
     async_register_schedule_actions(hass)
-    from .statistics_import import async_register_statistics_actions
+    from .miniserver.statistics import async_register_statistics_actions
 
     async_register_statistics_actions(hass)
 
@@ -754,7 +754,7 @@ async def async_setup_entry(hass, config_entry):
     # One-time rename of unique IDs that moved to the "-" separator. Runs
     # before the platforms add their entities so the registry keeps them.
     from .controls.intercom_v2.device import intercom_devices
-    from .unique_id_migration import migrate_config_entry, move_audio_zone_volumes, move_ventilation_sensors
+    from .core.unique_id_migration import migrate_config_entry, move_audio_zone_volumes, move_ventilation_sensors
 
     migrate_config_entry(hass, config_entry, [d.key for d in intercom_devices(coordinator, config_entry)])
     move_ventilation_sensors(hass, config_entry, coordinator.miniserver.lox_config.json)

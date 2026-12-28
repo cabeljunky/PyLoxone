@@ -28,7 +28,7 @@ from homeassistant.components.sensor import SensorEntity
 from homeassistant.const import EntityCategory, Platform
 from homeassistant.exceptions import ServiceValidationError
 
-from ...helpers import add_room_and_cat_to_value_values, get_or_create_device
+from ...core.helpers import add_room_and_cat_to_value_values, get_or_create_device
 from ..base import ControlDef, ControlEntity, SetupContext
 from ..spec import ButtonSpec, spec_controls
 

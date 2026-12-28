@@ -9,8 +9,8 @@ from homeassistant.components.fan import FanEntity, FanEntityFeature
 from homeassistant.const import STATE_UNKNOWN
 
 from ... import LoxoneEntity
-from ...const import SENDDOMAIN
-from ...helpers import get_or_create_device
+from ...core.const import SENDDOMAIN
+from ...core.helpers import get_or_create_device
 
 _LOGGER = logging.getLogger(__name__)
 

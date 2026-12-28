@@ -17,8 +17,8 @@ from homeassistant.exceptions import HomeAssistantError
 from custom_components.loxone import (LoxoneEntity, _coordinator_for_uuid,
                                       _resolve_command_target,
                                       async_unload_entry)
-from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.coordinator import (LoxoneCoordinator,
+from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone.core.coordinator import (LoxoneCoordinator,
                                                   _collect_control_uuids)
 
 
@@ -266,7 +266,7 @@ def _loaded_coordinator(entry_id: str, title: str, project: str):
 
 
 def test_diagnostics_returns_the_requested_entry():
-    from custom_components.loxone.diagnostics import \
+    from custom_components.loxone.platforms.diagnostics import \
         async_get_config_entry_diagnostics
 
     co_a = _loaded_coordinator("a", "A", "House A")
@@ -285,7 +285,7 @@ def test_diagnostics_returns_the_requested_entry():
 
 
 def test_system_health_lists_every_miniserver():
-    from custom_components.loxone.system_health import system_health_info
+    from custom_components.loxone.platforms.system_health import system_health_info
 
     one = SimpleNamespace(data={DOMAIN: {"a": _loaded_coordinator("a", "A", "House A")}})
     assert asyncio.run(system_health_info(one))["Project Name"] == "House A"

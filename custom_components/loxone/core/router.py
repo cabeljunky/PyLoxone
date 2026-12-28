@@ -35,7 +35,7 @@ def build_subscription_index(structure_file: dict) -> dict[str, frozenset[str]]:
     """
     # Imported here: ``controls.base`` imports ``LoxoneEntity`` from the package,
     # and the package imports the coordinator, which imports this module.
-    from .controls.base import collect_uuids  # noqa: PLC0415
+    from ..controls.base import collect_uuids  # noqa: PLC0415
 
     index: dict[str, set[str]] = {}
 
