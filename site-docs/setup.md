@@ -41,6 +41,10 @@ The integration shows a repair issue when:
 - **A new address**: when DHCP gives a configured Miniserver another address, the entry follows it and reloads, if the entry has a plain IP address as host (also as `https://192.0.2.10/`). A host name or a Remote Connect address stays as you entered it.
 - **Reconfigure**: **Settings → Devices & services → PyLoxone → ⋮ → Reconfigure** changes the address, port, certificate check, user and password of the entry. The integration logs in with them first, and refuses an address that leads to another Miniserver (another serial number). The password is not stored; the new token is.
 
+## Changes in Loxone Config
+
+After you save a changed configuration to the Miniserver, it restarts and the integration connects again. When the configuration differs, the integration reloads itself: new controls appear in Home Assistant, renamed ones get their new name and the devices of deleted controls are removed. Nothing has to be reloaded by hand. While the Miniserver restarts its entities are unavailable; the log shows one line when the connection is lost and one when it is back.
+
 ## LightControllerV2 Sub-Controls
 
 Each `LightControllerV2` in Loxone groups individual lighting outputs (dimmers, color pickers, switches) as sub-controls. These are registered in the Home Assistant entity registry but **disabled by default** to keep the UI clean.

@@ -90,7 +90,7 @@ from .core.issues import (
     update_https_issues,
 )
 from .miniserver import get_miniserver_from_hass
-from .core.devices import async_remove_stale_devices, device_is_current
+from .core.devices import async_remove_stale_devices, configuration_changed, device_is_current
 
 REQUIREMENTS = ["websockets", "pycryptodome", "numpy"]
 
@@ -1176,7 +1176,14 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
         restore them. UA refresh is triggered explicitly, otherwise
         the change would only be written with the next value update.
         """
+        was_available = coordinator.connection_available
         coordinator.connection_available = state == "connected"
+        # Rule log-when-unavailable: once when the connection is lost, once
+        # when it is back; the reconnect attempts in between are not logged.
+        if was_available and not coordinator.connection_available:
+            _LOGGER.info("The Miniserver %s is unavailable", config_entry.title)
+        elif was_available is False and coordinator.connection_available:
+            _LOGGER.info("The Miniserver %s is available again", config_entry.title)
         if state == "connected":
             # Authenticated, so the user is not blocked (any more).
             _user_block_attempts(hass).pop(config_entry.entry_id, None)
@@ -1186,8 +1193,14 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
         _LOGGER.debug("Loxone connection state: %s", state)
         # A reconnect re-reads the structure file, e.g. after the Miniserver
         # rebooted into a new firmware: let the device follow.
+        previous = coordinator.miniserver.lox_config.json if coordinator.miniserver else None
         if state == "connected" and coordinator.refresh_miniserver():
             _update_miniserver_device()
+            # Saved in Loxone Config: a reload adds the new controls and
+            # removes the devices of the deleted ones (rule dynamic-devices).
+            if configuration_changed(previous, coordinator.miniserver.lox_config.json):
+                _LOGGER.info("The Loxone configuration of %s changed; reloading", config_entry.title)
+                _schedule_reload()
         if state == "connected":
             update_https_issues(hass, config_entry, coordinator.api)
         # Every loaded LoxoneEntity of this entry rewrites its state (see

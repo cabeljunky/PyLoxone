@@ -25,6 +25,27 @@ _LOGGER = logging.getLogger(__name__)
 _PARTS = re.compile(r"[/_]")
 
 
+def configuration_changed(old: dict[str, Any] | None, new: dict[str, Any] | None) -> bool:
+    """Whether a new structure file has other controls than the old one (rule dynamic-devices).
+
+    ``lastModified`` changes whenever the Loxone configuration is saved; a
+    file without it is compared by its controls (type and name).
+    """
+    if not old or not new or old is new:
+        return False
+    if old.get("lastModified") and new.get("lastModified"):
+        return old["lastModified"] != new["lastModified"]
+
+    def controls(structure: dict[str, Any]) -> dict[str, tuple]:
+        return {
+            uuid: (control.get("type"), control.get("name"), sorted(control.get("subControls") or {}))
+            for uuid, control in (structure.get("controls") or {}).items()
+            if isinstance(control, dict)
+        }
+
+    return controls(old) != controls(new)
+
+
 def structure_strings(structure: dict[str, Any]) -> set[str]:
     """Every key and string value of the structure file."""
     found: set[str] = set()

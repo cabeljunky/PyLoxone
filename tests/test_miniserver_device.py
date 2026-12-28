@@ -7,6 +7,7 @@ Regression tests for a device card that showed the host/IP address as the
 
 from __future__ import annotations
 
+import logging
 from types import SimpleNamespace
 
 import pytest
@@ -184,6 +185,32 @@ async def test_reconnect_brings_the_new_firmware_version(
     assert _miniserver_device(hass, mock_entry).sw_version == "17.4.2.5"
 
 
+async def test_a_lost_connection_is_logged_once_and_its_return_once(
+    hass, mock_connection, mock_entry, setup_loxone_entry, monkeypatch, caplog
+):
+    """Rule log-when-unavailable: no line per reconnect attempt."""
+    captured = {}
+
+    async def _run(self, on_state=None, callback=None, **kwargs):
+        captured["on_state"] = on_state
+        on_state("connected")
+        await self._fake_closed.wait()
+
+    monkeypatch.setattr(LoxoneConnection, "run", _run)
+    await setup_loxone_entry(mock_entry)
+    caplog.set_level(logging.INFO, logger="custom_components.loxone")
+    caplog.clear()
+
+    for state in ("disconnected", "disconnected", "disconnected", "connected", "connected"):
+        captured["on_state"](state)
+
+    lines = [r.getMessage() for r in caplog.records if r.levelno == logging.INFO and "Miniserver" in r.getMessage()]
+    assert lines == [
+        f"The Miniserver {mock_entry.title} is unavailable",
+        f"The Miniserver {mock_entry.title} is available again",
+    ]
+
+
 @pytest.mark.parametrize(
     ("serial", "expected"),
     [
@@ -202,3 +229,37 @@ def test_mac_address_from_serial(serial, expected):
 
 def test_mac_address_without_ms_info():
     assert MiniServer(None, {}, SimpleNamespace()).mac_address is None
+
+
+async def test_a_new_loxone_configuration_reloads_the_entry(
+    hass, mock_connection, mock_entry, setup_loxone_entry, monkeypatch
+):
+    """Rule dynamic-devices: a control added in Loxone Config appears without a manual reload."""
+    captured = {}
+
+    async def _run(self, on_state=None, callback=None, **kwargs):
+        captured["on_state"] = on_state
+        on_state("connected")
+        await self._fake_closed.wait()
+
+    monkeypatch.setattr(LoxoneConnection, "run", _run)
+    await setup_loxone_entry(mock_entry)
+
+    def reloads():
+        return [t for t in mock_entry._background_tasks if t.get_name().startswith("loxone reload")]
+
+    api = mock_entry.runtime_data.api
+    # Only the firmware changed: no reload.
+    api.structure_file = {**api.structure_file, "softwareVersion": [17, 4, 2, 5]}
+    captured["on_state"]("disconnected")
+    captured["on_state"]("connected")
+    assert reloads() == []
+
+    controls = {**api.structure_file["controls"], "0f000000-0000-4000-8000-000000000001": {
+        "type": "Switch", "name": "New lamp", "uuidAction": "0f000000-0000-4000-8000-000000000001", "states": {}}}
+    api.structure_file = {**api.structure_file, "controls": controls}
+    captured["on_state"]("disconnected")
+    captured["on_state"]("connected")
+    assert len(reloads()) == 1
+    for task in reloads():
+        task.cancel()

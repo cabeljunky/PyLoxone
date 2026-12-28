@@ -7,13 +7,14 @@ one that is still there (it would come back at the next start).
 
 from __future__ import annotations
 
+import pytest
 from homeassistant.helpers import device_registry as dr
 
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from custom_components.loxone import async_remove_config_entry_device
 from custom_components.loxone.core.const import DOMAIN
-from custom_components.loxone.core.devices import is_current
+from custom_components.loxone.core.devices import configuration_changed, is_current
 
 # A control of tests/fixtures/LoxAPP3.json (the Entrance Alarm).
 CURRENT = "63746c3a-019c-96d6-ffff-0416c61726d30001c1"
@@ -70,3 +71,21 @@ async def test_an_entry_without_unique_id_gets_the_serial(hass, mock_connection,
     await setup_loxone_entry(entry)
     # The fixture's serial TEST-SERIAL-0001 without separators.
     assert entry.unique_id == "TESTSERIAL0001"
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "changed"),
+    [
+        ({"lastModified": "2026-01-01 10:00:00"}, {"lastModified": "2026-01-01 10:00:00"}, False),
+        ({"lastModified": "2026-01-01 10:00:00"}, {"lastModified": "2026-02-01 08:00:00"}, True),
+        ({"controls": {"a": {"type": "Switch", "name": "Lamp"}}},
+         {"controls": {"a": {"type": "Switch", "name": "Lamp"}}}, False),
+        ({"controls": {"a": {"type": "Switch", "name": "Lamp"}}},
+         {"controls": {"a": {"type": "Switch", "name": "Lamp"}, "b": {"type": "Dimmer", "name": "Spot"}}}, True),
+        ({"controls": {"a": {"type": "Switch", "name": "Lamp"}}},
+         {"controls": {"a": {"type": "Switch", "name": "Ceiling lamp"}}}, True),
+        (None, {"controls": {}}, False),
+    ],
+)
+def test_configuration_changed(old, new, changed):
+    assert configuration_changed(old, new) is changed
