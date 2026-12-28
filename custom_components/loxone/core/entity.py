@@ -23,6 +23,7 @@ from .const import (
     normalize_lox_format,
 )
 from .entry import entry_coordinator
+from .helpers import device_info_fields, with_parent_device
 from .router import MessageRouter
 
 _LOGGER = logging.getLogger(__name__)
@@ -96,7 +97,7 @@ class TranslatedName:
         name = self._attr_name
         if not self._relative_name:
             return name
-        return name_on_device(name, (self.device_info or {}).get("name"))
+        return name_on_device(name, device_info_fields(self.device_info).get("name"))
 
     @property
     def translation_key(self) -> str | None:
@@ -277,6 +278,16 @@ class LoxoneEntity(TranslatedName, Entity):
         if search:
             return search.group(0).strip()
         return None
+
+    @property
+    def device_info(self):
+        """The device; below its parent device (``via_device_id``) once added."""
+        info = self._attr_device_info
+        platform = getattr(self, "platform", None)
+        entry = getattr(platform, "config_entry", None) if platform is not None else None
+        if info is None or entry is None:
+            return info
+        return with_parent_device(self.hass, entry.entry_id, info)
 
     @cached_property
     def unique_id(self) -> str:

@@ -188,6 +188,9 @@ against that Home Assistant: a known device class, a unit that fits it, a
 possible state class, options for an enum sensor. Anything Home Assistant
 reports as deprecated ("Detected code that ...") fails the run too. The
 summary is printed at the end and written to `.ha-latest-report.json`.
+A deprecation is only caught in code that such a test runs: for a change of
+Home Assistant's own types (such as `DeviceInfo`, a dataclass since 2026.12)
+add a test without the harness, as `tests/test_device_info_compat.py` does.
 Bump `HA_LATEST_VERSION` in `.devcontainer/Dockerfile` with each release.
 
 ## Notes on the repository state

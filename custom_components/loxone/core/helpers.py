@@ -5,13 +5,20 @@ For more details about this component, please refer to the documentation at
 https://home-assistant.io/components/loxone/
 """
 
+import dataclasses
 import datetime
 import json
 import re
 from typing import Any
 
 from .const import DOMAIN, cfmt, normalize_lox_format
+from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.device_registry import DeviceInfo
+
+try:  # Home Assistant 2026.12 and later: the marker of an unset device info field
+    from homeassistant.helpers.typing import Undefined as _UNSET
+except ImportError:
+    _UNSET = object()
 from homeassistant.const import UnitOfTemperature
 from homeassistant.util import dt as dt_util
 from homeassistant.util.unit_conversion import TemperatureConverter
@@ -100,11 +107,56 @@ def get_or_create_device(device_uuid, device_name, device_type, device_room, via
             "model": device_type,
             "suggested_area": device_room,
         }
+        # The parent becomes ``via_device_id`` (its registry id) when the
+        # entity is added, see ``with_parent_device``: Home Assistant 2026.12
+        # deprecates ``via_device`` (the parent's identifier).
+        parent_devices.pop(device_uuid, None)
         if via_device:
-            device_registry[device_uuid]["via_device"] = (DOMAIN, via_device)
+            parent_devices[device_uuid] = via_device
     # DeviceInfo, not the stored dict: Home Assistant compares device info as a
     # dataclass, and passing a mapping is deprecated.
     return DeviceInfo(**device_registry[device_uuid])
+
+
+# Device uuid -> uuid of the device it sits below (a sub-control's own device).
+parent_devices: dict[str, str] = {}
+
+
+def device_info_fields(info: Any) -> dict[str, Any]:
+    """The fields that are set in a device info.
+
+    A dict before Home Assistant 2026.12, a dataclass from then on, where
+    reading it like a dict is deprecated.
+    """
+    if info is None:
+        return {}
+    if isinstance(info, dict):
+        return dict(info)
+    if dataclasses.is_dataclass(info):
+        return {
+            field.name: getattr(info, field.name)
+            for field in dataclasses.fields(info)
+            if getattr(info, field.name) is not _UNSET
+        }
+    return dict(info)
+
+
+def with_parent_device(hass, config_entry_id: str | None, info: Any) -> Any:
+    """``info`` with ``via_device_id``: the registry id of the device it sits below.
+
+    Only for a device made by ``get_or_create_device`` with a parent, once
+    the parent's device is registered (the entities make sure of that
+    before their own device is created). Otherwise ``info`` as it is.
+    """
+    fields = device_info_fields(info)
+    uuid = next((value for domain, value in fields.get("identifiers") or () if domain == DOMAIN), None)
+    parent = parent_devices.get(uuid) if uuid is not None else None
+    if parent is None or fields.get("via_device_id") or hass is None or not config_entry_id:
+        return info
+    device = dr.async_get(hass).async_get_device_by_identifier((DOMAIN, parent), config_entry_id)
+    if device is None:
+        return info
+    return DeviceInfo(**fields, via_device_id=device.id)
 
 
 

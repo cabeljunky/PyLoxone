@@ -206,6 +206,10 @@ class LoxoneCoordinator(DataUpdateCoordinator):
         # it is flipped by the ``run()`` supervisor's on_state
         # callback in ``__init__.py``.
         self.connection_available: bool = True
+        # True from the "connected" state (websocket open and logged in) on
+        # and until the connection is down: then commands can be answered.
+        # ``api.is_connected`` is already True while the login still runs.
+        self.session_ready: bool = False
         # #466: last values of the Intercom Gen 2 states, for entities
         # added after the Miniserver's initial state push (an entity
         # enabled later, a reply button discovered from a state).

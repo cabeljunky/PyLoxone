@@ -7,7 +7,7 @@ from homeassistant.const import EntityCategory
 from homeassistant.helpers.entity import DeviceInfo
 
 from ...core.const import EVENT
-from ...core.helpers import temperature_unit_from_format
+from ...core.helpers import device_info_fields, temperature_unit_from_format
 from ...core.entity import name_on_device
 
 # IRoomControllerV2 overrideReason (structure file spec: overrideEntries.reason).
@@ -54,7 +54,7 @@ class LoxoneRoomControllerTemperatureSensor(SensorEntity):
     ):
         self._format = format_str
         self._ms_temp_unit = ms_temp_unit
-        self._attr_name = name_on_device(name, (device_info or {}).get("name"))
+        self._attr_name = name_on_device(name, device_info_fields(device_info).get("name"))
         self._uuid = uuid
         self._attr_unique_id = uuid
         self._attr_device_info = device_info
@@ -87,7 +87,7 @@ class LoxoneRoomControllerOverrideSensor(SensorEntity):
     _attr_entity_category = EntityCategory.DIAGNOSTIC
 
     def __init__(self, name: str, uuid: str, device_info: DeviceInfo, parent_uuid: str):
-        self._attr_name = name_on_device(name, (device_info or {}).get("name"))
+        self._attr_name = name_on_device(name, device_info_fields(device_info).get("name"))
         self._uuid = uuid
         self._attr_unique_id = uuid
         self._attr_device_info = device_info

@@ -95,7 +95,11 @@ def loxone_time(value: Any) -> datetime.datetime | None:
     seconds = number(value)
     if seconds is None or seconds <= 0:
         return None
-    return LOXONE_EPOCH + datetime.timedelta(seconds=seconds)
+    try:
+        return LOXONE_EPOCH + datetime.timedelta(seconds=seconds)
+    except (OverflowError, ValueError):
+        # Beyond the year 9999: a placeholder, not a time.
+        return None
 
 
 def unix_time(value: Any) -> datetime.datetime | None:

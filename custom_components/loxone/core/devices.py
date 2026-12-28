@@ -93,6 +93,9 @@ def async_remove_stale_devices(
 
     Returns the names of the removed devices. Their entities go with them.
     """
+    if not isinstance(structure, dict) or not structure.get("controls"):
+        # No structure file (yet): nothing can be told apart, so nothing goes.
+        return []
     registry = dr.async_get(hass)
     known = structure_strings(structure)
     removed = []

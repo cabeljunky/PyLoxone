@@ -69,11 +69,21 @@ class PeriodCoordinator(DataUpdateCoordinator[dict[str, str | None]]):
         loxone = getattr(self.config_entry, "runtime_data", None)
         return getattr(loxone, "api", None)
 
+    @property
+    def session_ready(self) -> bool:
+        """Connected and logged in, so the Miniserver can answer."""
+        return bool(getattr(getattr(self.config_entry, "runtime_data", None), "session_ready", False))
+
     async def _async_update_data(self) -> dict[str, str | None]:
         api = self.api
         if api is None:
             self.update_interval = RETRY_INTERVAL
             raise UpdateFailed("The Miniserver is not loaded")
+        if not self.session_ready:
+            # Not logged in (yet), e.g. Home Assistant's update when the
+            # entity is added: keep what was read; "connected" reads again.
+            self.update_interval = RETRY_INTERVAL
+            return self.data
         data: dict[str, str | None] = {}
         for key, command, _, _ in PERIODS:
             try:
@@ -116,7 +126,8 @@ class LoxonePeriodSensor(TranslatedName, CoordinatorEntity[PeriodCoordinator], B
                 self._async_connection_state_changed,
             )
         )
-        if self._key == PERIODS[0][0]:  # one refresh for both sensors
+        # One refresh for both sensors; before the websocket is up it waits for it.
+        if self._key == PERIODS[0][0] and self.coordinator.session_ready:
             self.coordinator.config_entry.async_create_background_task(
                 self.hass, self.coordinator.async_refresh(), name="loxone heating and cooling period"
             )
@@ -125,8 +136,8 @@ class LoxonePeriodSensor(TranslatedName, CoordinatorEntity[PeriodCoordinator], B
     def _async_connection_state_changed(self) -> None:
         if (
             self._key == PERIODS[0][0]
-            and getattr(self.coordinator.api, "is_connected", False)
-            and not self.coordinator.last_update_success
+            and self.coordinator.session_ready
+            and (not self.coordinator.last_update_success or self.coordinator.data is None)
         ):
             self.coordinator.config_entry.async_create_background_task(
                 self.hass, self.coordinator.async_request_refresh(), name="loxone heating and cooling period"

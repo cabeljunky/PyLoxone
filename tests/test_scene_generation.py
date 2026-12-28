@@ -10,9 +10,10 @@ from pytest_homeassistant_custom_component.common import MockConfigEntry, async_
 LIGHT = "light.parlour_living_light_controller"
 
 
-async def _generate(hass, mock_entry: MockConfigEntry, setup_loxone_entry, moods=None):
+async def _generate(hass, mock_entry: MockConfigEntry, setup_loxone_entry, moods=None, **options):
     entry = MockConfigEntry(domain=mock_entry.domain, version=mock_entry.version, data={},
-                            options={**mock_entry.options, "generate_scenes": True}, unique_id=mock_entry.unique_id)
+                            options={**mock_entry.options, "generate_scenes": True, **options},
+                            unique_id=mock_entry.unique_id)
     await setup_loxone_entry(entry)
     controller = hass.data["light"].get_entity(LIGHT)
     if moods is not None:
@@ -35,6 +36,18 @@ async def test_every_mood_becomes_a_scene(hass, mock_connection, mock_entry, set
                                    blocking=True)
     await hass.async_block_till_done()
     assert events == [{"uuid": controller.uuidAction, "value": "changeTo/1"}]
+
+
+async def test_colour_pickers_of_the_controller_make_no_scenes(hass, mock_connection, mock_entry, setup_loxone_entry,
+                                                              caplog):
+    """Its colour pickers carry the type "LightControllerV2" too, but have no moods."""
+    await _generate(hass, mock_entry, setup_loxone_entry, [{"id": 1, "name": "Bright"}],
+                    generate_lightcontroller_subcontrols=True)
+    pickers = [entity for entity in hass.data["light"].entities
+               if getattr(entity, "type", None) == "LightControllerV2" and entity.effect_list is None]
+    assert pickers  # the case of the error
+    assert {s.attributes["friendly_name"] for s in hass.states.async_all("scene")} == {"Living Light Controller-Bright"}
+    assert "Error doing job" not in caplog.text and "NoneType" not in caplog.text
 
 
 async def test_no_moods_no_scenes(hass, mock_connection, mock_entry, setup_loxone_entry):

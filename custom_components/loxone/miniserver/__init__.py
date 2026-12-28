@@ -6,6 +6,8 @@ from typing import Any, Dict, Optional
 from homeassistant.core import callback
 from homeassistant.helpers import device_registry as dr
 
+from homeassistant.helpers.device_registry import DeviceInfo
+
 from ..core.helpers import get_miniserver_type
 
 _LOGGER = logging.getLogger(__name__)
@@ -109,7 +111,7 @@ class MiniServer:
         return new_device[device_type]
 
     @property
-    def device_info(self) -> dict[str, Any]:
+    def device_info(self) -> DeviceInfo:
         """Device details for entities that belong to the Miniserver device."""
         info: dict[str, Any] = {
             "identifiers": {(DOMAIN, self.serial or self.miniserver_id)},
@@ -126,7 +128,7 @@ class MiniServer:
             info["connections"] = {(dr.CONNECTION_NETWORK_MAC, mac)}
         if self.configuration_url:
             info["configuration_url"] = self.configuration_url
-        return info
+        return DeviceInfo(**info)
 
     @callback
     def async_update_device_registry(self) -> None:

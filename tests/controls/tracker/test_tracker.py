@@ -4,7 +4,7 @@ from homeassistant.const import Platform
 
 from custom_components.loxone.core.const import DOMAIN
 from tests.spec_helpers import build, make_control, push
-from tests.device_info import field
+from tests.device_info import field, parent_of
 
 UUID = "aa000000-0000-0000-ffff000000000003"
 PARENT = "aa000000-0000-0000-ffff000000000004"
@@ -43,7 +43,7 @@ async def test_tracker_below_a_parent_gets_its_own_device():
     (sensor,) = build(Platform.SENSOR, parent)
     assert sensor.unique_id == f"{PARENT}/sensors"
     assert field(sensor.device_info, "model") == "Tracker"
-    assert field(sensor.device_info, "via_device") == (DOMAIN, PARENT)
+    assert parent_of(sensor.device_info) == (DOMAIN, PARENT)
     assert field(sensor.device_info, "suggested_area") == "Living room"
     assert sensor.extra_state_attributes["parent_type"] == "Alarm"
 

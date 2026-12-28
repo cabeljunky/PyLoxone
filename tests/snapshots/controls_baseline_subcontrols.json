@@ -7392,7 +7392,7 @@
       "translation_key": "time_server",
       "unit_of_measurement": null
     },
-    "state": "unavailable",
+    "state": "unknown",
     "unique_id": "TEST-SERIAL-0001-ntp"
   },
   {
@@ -7430,7 +7430,7 @@
       "translation_key": "time_zone_offset",
       "unit_of_measurement": null
     },
-    "state": "unavailable",
+    "state": "unknown",
     "unique_id": "TEST-SERIAL-0001-timezone-offset"
   },
   {
@@ -7468,7 +7468,7 @@
       "translation_key": "update_channel",
       "unit_of_measurement": null
     },
-    "state": "unavailable",
+    "state": "unknown",
     "unique_id": "TEST-SERIAL-0001-update-level"
   },
   {

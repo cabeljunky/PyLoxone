@@ -9,7 +9,7 @@ from homeassistant.helpers import device_registry as dr
 
 from custom_components.loxone.core import helpers
 from custom_components.loxone.core.const import DOMAIN
-from tests.device_info import field
+from tests.device_info import field, parent_of
 from tests.spec_helpers import build, make_control, push
 
 MANAGER = "wb000000-0000-0000-ffff000000000001"
@@ -43,16 +43,16 @@ def test_wallbox_device_is_below_its_manager():
     helpers.device_registry.clear()
     sensors = build(Platform.SENSOR, _wallbox(), _manager())
     wallbox = next(e for e in sensors if e.control["uuidAction"] == BOX)
-    assert field(wallbox.device_info, "via_device") == (DOMAIN, MANAGER)
+    assert parent_of(wallbox.device_info) == (DOMAIN, MANAGER)
     assert field(wallbox.device_info, "model") == "Wallbox2"
     manager = next(e for e in sensors if e.control["uuidAction"] == MANAGER)
-    assert field(manager.device_info, "via_device") is None
+    assert parent_of(manager.device_info) is None
 
 
 def test_wallbox_without_manager_has_no_parent_device():
     helpers.device_registry.clear()
     switch = build(Platform.SWITCH, _wallbox(manager=None))[0]
-    assert field(switch.device_info, "via_device") is None
+    assert parent_of(switch.device_info) is None
 
 
 def test_manager_lists_its_wallboxes():

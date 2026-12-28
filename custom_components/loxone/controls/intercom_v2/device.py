@@ -51,13 +51,13 @@ class IntercomDevice:
 
     def device_info(self, hass, firmware=None):
         """Group every Intercom entity on one device below its Miniserver."""
-        info = DeviceInfo(
-            identifiers={(DOMAIN, self.key)},
-            manufacturer="Loxone",
-            model="IntercomV2",  # the structure file type
-            name=self.name,
-            suggested_area=self.room or None,
-        )
+        info: dict = {
+            "identifiers": {(DOMAIN, self.key)},
+            "manufacturer": "Loxone",
+            "model": "IntercomV2",  # the structure file type
+            "name": self.name,
+            "suggested_area": self.room or None,
+        }
         if firmware:
             info["sw_version"] = firmware
         if serial := self.details.get("serialNo") or self.details.get("serialNr"):
@@ -71,7 +71,9 @@ class IntercomDevice:
         )
         if parent_device is not None:
             info["via_device_id"] = parent_device.id
-        return info
+        # Built as a dict first: from Home Assistant 2026.12 DeviceInfo is a
+        # dataclass, and setting its fields like dict keys is deprecated.
+        return DeviceInfo(**info)
 
 
 def intercom_devices(coordinator, entry):

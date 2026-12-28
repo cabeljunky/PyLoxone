@@ -110,6 +110,11 @@ class OperatingModeScheduleCoordinator(DataUpdateCoordinator[list[dict]]):
         return getattr(loxone, "api", None)
 
     @property
+    def session_ready(self) -> bool:
+        """Connected and logged in, so the Miniserver can answer."""
+        return bool(getattr(getattr(self.config_entry, "runtime_data", None), "session_ready", False))
+
+    @property
     def operating_modes(self) -> dict[int, str]:
         return oms.operating_mode_names(getattr(self.api, "structure_file", None))
 
@@ -118,6 +123,11 @@ class OperatingModeScheduleCoordinator(DataUpdateCoordinator[list[dict]]):
         if api is None:
             self.update_interval = RETRY_INTERVAL
             raise UpdateFailed("The Miniserver is not loaded")
+        if not self.session_ready:
+            # Not logged in (yet), e.g. Home Assistant's update when the
+            # entity is added: keep what was read; "connected" reads again.
+            self.update_interval = RETRY_INTERVAL
+            return self.data
         try:
             entries = await oms.async_get_entries(api)
         except (LoxoneConnectionError, LoxoneTimeOutError) as err:
@@ -162,14 +172,18 @@ class LoxoneOperatingModeCalendar(TranslatedName, CoordinatorEntity[OperatingMod
                 self._async_connection_state_changed,
             )
         )
-        self.coordinator.config_entry.async_create_background_task(
-            self.hass, self.coordinator.async_refresh(), name="loxone operating mode schedule"
-        )
+        # Before the websocket is up the first refresh waits for it.
+        if self.coordinator.session_ready:
+            self.coordinator.config_entry.async_create_background_task(
+                self.hass, self.coordinator.async_refresh(), name="loxone operating mode schedule"
+            )
 
     @callback
     def _async_connection_state_changed(self) -> None:
         # Connected again: read the entries now instead of after the interval.
-        if getattr(self.coordinator.api, "is_connected", False) and not self.coordinator.last_update_success:
+        if self.coordinator.session_ready and (
+            not self.coordinator.last_update_success or self.coordinator.data is None
+        ):
             self.coordinator.config_entry.async_create_background_task(
                 self.hass, self.coordinator.async_request_refresh(), name="loxone operating mode schedule"
             )

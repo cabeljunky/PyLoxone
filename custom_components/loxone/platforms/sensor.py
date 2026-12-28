@@ -628,6 +628,10 @@ class LoxoneNotificationsSensor(LoxoneEntity, SensorEntity):
             _LOGGER.info(f"notification {e.data[self.uuidAction]}")
             self.async_schedule_update_ha_state()
 
+# The translation key of the repair issues made from Message Center entries.
+MESSAGE_CENTER_ISSUE = "loxone_device_status"
+
+
 class LoxoneMessageCenterSensor(LoxoneEntity, SensorEntity):
     # Its handler also reads the keys ``control`` and ``value``, which are
     # no UUIDs of the structure file.
@@ -709,9 +713,20 @@ class LoxoneMessageCenterSensor(LoxoneEntity, SensorEntity):
         self._attr_native_value = max_severity
         self.schedule_update_ha_state()
 
-        cleared = set(id for domain, id in ir.async_get(self.hass).issues if domain == "loxone" and id not in issue_ids)
+        # Only the Message Center entries of this Miniserver: the other repair
+        # issues of the integration (HTTPS, public key, ...) and the entries of
+        # another Miniserver are not this sensor's to remove.
+        own_entry = self.platform.config_entry.entry_id if self.platform and self.platform.config_entry else None
+        cleared = {
+            issue_id
+            for (domain, issue_id), issue in ir.async_get(self.hass).issues.items()
+            if domain == DOMAIN
+            and issue_id not in issue_ids
+            and issue.translation_key == MESSAGE_CENTER_ISSUE
+            and (issue.data or {}).get("config_entry_id", own_entry) == own_entry
+        }
         for id in cleared:
-            _LOGGER.warning(f"issue registry has id {id} which is no longer an issue and was never deleted removing")
+            _LOGGER.debug("Message Center entry %s is gone; removing its repair issue", id)
             ir.async_delete_issue(
                 self.hass,
                 DOMAIN,
@@ -757,7 +772,8 @@ class LoxoneMessageCenterSensor(LoxoneEntity, SensorEntity):
         }
         data = {
             "entry": entry,
-            "devices": []
+            "devices": [],
+            "config_entry_id": self.platform.config_entry.entry_id if self.platform.config_entry else None,
         }
         for affected in affected_uuids:
             device = get_device(affected, {})
@@ -777,7 +793,7 @@ class LoxoneMessageCenterSensor(LoxoneEntity, SensorEntity):
             is_fixable=False,
             is_persistent=True,
             severity=issue_severity,
-            translation_key="loxone_device_status",
+            translation_key=MESSAGE_CENTER_ISSUE,
             translation_placeholders=translation_placeholders,
             learn_more_url=help_link,
             data=data,

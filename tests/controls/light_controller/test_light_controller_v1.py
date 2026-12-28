@@ -6,7 +6,7 @@ from homeassistant.const import Platform
 from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls.light_controller import parse_scenes
 from tests.spec_helpers import build, make_control, push
-from tests.device_info import field
+from tests.device_info import field, parent_of
 
 UUID = "ll000000-0000-0000-ffff000000000001"
 PICKER = f"{UUID}/picker"
@@ -42,7 +42,7 @@ async def test_color_picker_is_a_light_on_its_own_device():
     lights = build(Platform.LIGHT, _controller())
     picker = next(light for light in lights if light.unique_id == PICKER)
     assert field(picker.device_info, "model") == "ColorPicker"
-    assert field(picker.device_info, "via_device") == (DOMAIN, UUID)
+    assert parent_of(picker.device_info) == (DOMAIN, UUID)
     assert picker.full_name == "Hall light Stripe"
     await push([picker], color="hsv(120,50,40)")
     assert picker.hs_color == (120, 50)

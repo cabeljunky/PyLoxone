@@ -27,6 +27,12 @@ async def test_message_center_entries_become_repairs(hass, mock_connection, mock
     issues = ir.async_get(hass)
     ir.async_create_issue(hass, "loxone", "gone", is_fixable=False, severity=ir.IssueSeverity.WARNING,
                           translation_key="loxone_device_status")
+    # Other repairs of the integration are not the Message Center's to remove.
+    ir.async_create_issue(hass, "loxone", f"https_available_{mock_entry.entry_id}", is_fixable=False,
+                          severity=ir.IssueSeverity.WARNING, translation_key="https_available")
+    # Nor the entries of another Miniserver.
+    ir.async_create_issue(hass, "loxone", "other-ms", is_fixable=False, severity=ir.IssueSeverity.WARNING,
+                          translation_key="loxone_device_status", data={"config_entry_id": "another-entry"})
 
     # The Miniserver says its entries changed: the sensor asks for them.
     await sensor.event_handler(SimpleNamespace(data={CHANGED: 46_000_000.0}))
@@ -49,6 +55,9 @@ async def test_message_center_entries_become_repairs(hass, mock_connection, mock
     assert "more-info-entity-id=sensor.parlour_temperature_parlour" in issue.translation_placeholders["description"]
     assert issue.translation_placeholders["entity_id"] == "sensor.parlour_temperature_parlour"
     assert issues.async_get_issue("loxone", "gone") is None
+    assert issues.async_get_issue("loxone", f"https_available_{mock_entry.entry_id}") is not None
+    assert issues.async_get_issue("loxone", "other-ms") is not None
+    assert issue.data["config_entry_id"] == mock_entry.entry_id
     assert issues.async_get_issue("loxone", "e-old") is None
 
     # An older "changed" than the last update asks for nothing.

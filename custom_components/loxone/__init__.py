@@ -1180,6 +1180,7 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
         """
         was_available = coordinator.connection_available
         coordinator.connection_available = state == "connected"
+        coordinator.session_ready = state == "connected"
         # Rule log-when-unavailable: once when the connection is lost, once
         # when it is back; the reconnect attempts in between are not logged.
         if was_available and not coordinator.connection_available:

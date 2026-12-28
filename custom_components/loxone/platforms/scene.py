@@ -13,6 +13,7 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
 from ..core.const import (CONF_SCENE_GEN, CONF_SCENE_GEN_DELAY, DEFAULT_DELAY_SCENE)
+from ..controls.light_controller_v2.light import LoxoneLightControllerV2
 from ..controls.light_controller_v2.scene import Loxonelightscene
 
 # Values are pushed over the Miniserver's websocket and commands share that
@@ -60,8 +61,9 @@ async def async_setup_entry(
             # Whether it is ours is decided by the entity's entry below, not
             # by a state attribute (the light controller has no ``platform``).
             entity = hass.data["light"].get_entity(entity_id)
-            # The control type; a light's device_class is always None.
-            if not entity or getattr(entity, "type", None) != "LightControllerV2":
+            # The light controller itself: its colour pickers carry the type
+            # "LightControllerV2" too, but have no moods.
+            if not isinstance(entity, LoxoneLightControllerV2):
                 continue
 
             # With several Miniservers every entry runs this generation:
@@ -71,7 +73,7 @@ async def async_setup_entry(
             if not _belongs_to_entry(entity, config_entry):
                 continue
 
-            for effect in entity.effect_list:
+            for effect in entity.effect_list or []:
                 mood_id = entity.get_id_by_moodname(effect)
                 uuid = entity.uuidAction
                 scenes.append(

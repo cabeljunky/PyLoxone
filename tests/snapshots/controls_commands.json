@@ -4246,16 +4246,25 @@
     "state": "unknown"
   },
   {
+    "attributes": {
+      "friendly_name": "PyLoxone Test Miniserver Time server"
+    },
     "entity_id": "sensor.pyloxone_test_miniserver_time_server",
-    "skipped": "unavailable after feeding"
+    "state": "unknown"
   },
   {
+    "attributes": {
+      "friendly_name": "PyLoxone Test Miniserver Time zone offset"
+    },
     "entity_id": "sensor.pyloxone_test_miniserver_time_zone_offset",
-    "skipped": "unavailable after feeding"
+    "state": "unknown"
   },
   {
+    "attributes": {
+      "friendly_name": "PyLoxone Test Miniserver Update channel"
+    },
     "entity_id": "sensor.pyloxone_test_miniserver_update_channel",
-    "skipped": "unavailable after feeding"
+    "state": "unknown"
   },
   {
     "attributes": {

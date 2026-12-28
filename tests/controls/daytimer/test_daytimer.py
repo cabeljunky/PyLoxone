@@ -45,12 +45,12 @@ def test_room_controller_daytimer_is_a_disabled_sub_device():
     assert main.unique_id == f"{IRC}/daytimer"
     assert main.entity_registry_enabled_default is True  # the current value is shown
     assert field(main.device_info, "model") == "IRCV2Daytimer"
-    assert field(main.device_info, "via_device") == (DOMAIN, IRC)
+    assert parent_of(main.device_info) == (DOMAIN, IRC)
     assert main.full_name == "Office Heating and Cooling"
 
 
 import pytest  # noqa: E402
-from tests.device_info import field
+from tests.device_info import field, parent_of
 
 
 @pytest.mark.parametrize(("daytimer_type", "parent_type"), [
@@ -66,7 +66,7 @@ def test_daytimer_sub_controls_get_their_own_type_below_the_parent(daytimer_type
     sensors = build(Platform.SENSOR, parent).by_key()
     main = sensors[""]
     assert field(main.device_info, "model") == daytimer_type
-    assert field(main.device_info, "via_device") == (DOMAIN, parent_uuid)
+    assert parent_of(main.device_info) == (DOMAIN, parent_uuid)
     assert main.entity_registry_enabled_default is True  # the current value is shown
 
 

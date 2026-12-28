@@ -11,7 +11,6 @@ from homeassistant.const import Platform
 
 from custom_components.loxone import controls
 from custom_components.loxone.core import helpers
-from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls import SetupContext, build_control_entities, build_index
 from tests.device_info import field
 from custom_components.loxone.controls.spec import (
@@ -189,7 +188,10 @@ async def test_sub_control_gets_its_own_device_below_the_parent(registry):
     assert field(device, "model") == "TestChild"
     assert field(device, "name") == "Block Log"
     assert sub.full_name == "Block Log"
-    assert field(device, "via_device") == (DOMAIN, PARENT)
+    # The parent goes in as ``via_device_id`` once its device is registered
+    # (``with_parent_device``); ``via_device`` is deprecated in 2026.12.
+    assert field(device, "via_device") is None
+    assert helpers.parent_devices[CHILD] == PARENT
     assert field(device, "suggested_area") == "Garden"
     assert sub.extra_state_attributes["parent_type"] == "SomeParent"
     assert sub.extra_state_attributes["parent_uuid"] == PARENT
@@ -210,6 +212,9 @@ def test_value_helpers():
     assert flag("1") is True and flag(0) is False and flag("off") is False and flag(None) is None
     assert loxone_time(0) is None
     assert loxone_time(86400) == datetime.datetime(2009, 1, 2, tzinfo=datetime.UTC)
+    # A placeholder beyond the year 9999 is no time (it raised OverflowError).
+    assert loxone_time(1e12) is None
+    assert loxone_time(float("inf")) is None
     assert json_value('{"a": 1}') == {"a": 1}
     assert json_value("not json") is None
     assert mapped({1: "one"})(1.0) == "one"

@@ -14,6 +14,8 @@ recorder:
       - loxone_event
 ```
 
+Without it the recorder also logs `Event data for loxone_event exceed maximum size of 32768 bytes` after every connect: the first event holds the values of all states. The recorder leaves that event out; entities and automations still get it.
+
 ## Setup parameters
 
 Asked when you add the integration (**Settings → Devices & Services → Add Integration → PyLoxone**):

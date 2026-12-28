@@ -13,8 +13,14 @@ the title, the description, the link and the action's name as attributes.
 from __future__ import annotations
 
 from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
-from homeassistant.const import (CONCENTRATION_PARTS_PER_MILLION, PERCENTAGE,
-                                 EntityCategory, Platform)
+from homeassistant.const import PERCENTAGE, EntityCategory, Platform
+
+try:  # newer Home Assistant; CONCENTRATION_PARTS_PER_MILLION is removed in 2027.8
+    from homeassistant.const import UnitOfRatio
+
+    PARTS_PER_MILLION = UnitOfRatio.PARTS_PER_MILLION
+except ImportError:
+    from homeassistant.const import CONCENTRATION_PARTS_PER_MILLION as PARTS_PER_MILLION
 
 from ...core.helpers import get_or_create_device
 from ..base import ControlDef, SetupContext
@@ -214,7 +220,7 @@ def _spec_sensors(ctx: SetupContext) -> list[SensorSpec]:
         SensorSpec(key="humidity_max", state="humidityMax", name="Maximum humidity", unit=PERCENTAGE,
                    device_class=SensorDeviceClass.HUMIDITY, **settings),
         SensorSpec(key="air_quality_max", state="airQualityMax", name="Maximum air quality",
-                   unit=CONCENTRATION_PARTS_PER_MILLION, device_class=SensorDeviceClass.CO2, **settings),
+                   unit=PARTS_PER_MILLION, device_class=SensorDeviceClass.CO2, **settings),
         SensorSpec(key="frost_temperature", state="frostTemp", name="Frost protection temperature",
                    device_class=SensorDeviceClass.TEMPERATURE, unit=unit, **settings),
         SensorSpec(key="stopped_by", state="stoppedBy", name="Stopped by", value=text, **settings),
