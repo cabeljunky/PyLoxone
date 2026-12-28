@@ -42,7 +42,7 @@ JPEG_START, JPEG_END = b"\xff\xd8", b"\xff\xd9"
 
 
 def _intercom(control: dict, ctx: SetupContext) -> list:
-    from ...switch import LoxoneIntercomSubControl
+    from .switch import LoxoneIntercomSubControl
 
     entities = []
     if "subControls" in control:

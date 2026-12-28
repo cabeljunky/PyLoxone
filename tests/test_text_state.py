@@ -16,7 +16,7 @@ import pytest
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-from custom_components.loxone.sensor import text_state_icon_and_color
+from custom_components.loxone.controls.text_state.sensor import text_state_icon_and_color
 
 FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3.json"
 

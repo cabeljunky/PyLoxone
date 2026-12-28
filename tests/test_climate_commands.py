@@ -675,7 +675,7 @@ def test_room_controller_limits_follow_the_unit(cls_name, limits_c, limits_f):
 )
 def test_irc_v2_comfort_temperature_sensor_unit(format_str, ha_unit, expected):
     """Was hardcoded to °C, so a 70 °F comfort temperature read as 70 °C."""
-    from custom_components.loxone.sensor import LoxoneRoomControllerTemperatureSensor
+    from custom_components.loxone.controls.i_room_controller_v2.sensor import LoxoneRoomControllerTemperatureSensor
 
     sensor = LoxoneRoomControllerTemperatureSensor(
         name="Room Comfort Temperature",
@@ -712,7 +712,7 @@ def test_miniserver_temp_unit_is_used_for_bare_degree(cls_name, format_str, ms_t
 
 
 def test_irc_v2_comfort_temperature_sensor_uses_miniserver_unit():
-    from custom_components.loxone.sensor import LoxoneRoomControllerTemperatureSensor
+    from custom_components.loxone.controls.i_room_controller_v2.sensor import LoxoneRoomControllerTemperatureSensor
 
     sensor = LoxoneRoomControllerTemperatureSensor(
         name="Room Comfort Temperature",

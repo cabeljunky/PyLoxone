@@ -4,7 +4,7 @@ import json
 from unittest.mock import AsyncMock, MagicMock, patch
 
 from custom_components.loxone.const import CLIMATE_EVENT
-from custom_components.loxone.sensor import LoxoneClimateController
+from custom_components.loxone.controls.climate_controller.sensor import LoxoneClimateController
 
 CONTROLS_UUID = "controls-state-uuid"
 

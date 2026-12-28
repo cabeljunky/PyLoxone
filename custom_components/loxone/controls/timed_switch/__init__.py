@@ -9,7 +9,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _timed_switch(control: dict, ctx: SetupContext) -> list:
-    from ...switch import LoxoneTimedSwitch
+    from .switch import LoxoneTimedSwitch
 
     return [LoxoneTimedSwitch(control)]
 

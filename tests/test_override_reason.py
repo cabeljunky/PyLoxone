@@ -7,7 +7,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from custom_components.loxone.sensor import LoxoneRoomControllerOverrideSensor
+from custom_components.loxone.controls.i_room_controller_v2.sensor import LoxoneRoomControllerOverrideSensor
 
 
 def _reason(code: int) -> str:

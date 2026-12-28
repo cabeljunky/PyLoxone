@@ -38,7 +38,7 @@ def _irc_v2(control: dict, ctx: SetupContext) -> list:
     ]
 
 def _irc_v2_sensors(control: dict, ctx: SetupContext) -> list:
-    from ...sensor import LoxoneRoomControllerOverrideSensor, LoxoneRoomControllerTemperatureSensor
+    from .sensor import LoxoneRoomControllerOverrideSensor, LoxoneRoomControllerTemperatureSensor
 
     irc = control
     states = irc.get("states", {})
@@ -77,7 +77,7 @@ def _irc_v2_sensors(control: dict, ctx: SetupContext) -> list:
     return entities
 
 def _irc_v2_override(control: dict, ctx: SetupContext) -> list:
-    from ...switch import LoxoneRoomControllerOverride
+    from .switch import LoxoneRoomControllerOverride
 
     if "overrideEntries" not in control.get("states", {}):
         return []

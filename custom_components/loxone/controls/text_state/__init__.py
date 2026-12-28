@@ -9,7 +9,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _text_state(control: dict, ctx: SetupContext) -> list:
-    from ...sensor import LoxoneTextStateSensor
+    from .sensor import LoxoneTextStateSensor
 
     return [LoxoneTextStateSensor(**control)]
 

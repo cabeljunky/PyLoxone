@@ -345,7 +345,7 @@ def _state_sensors(control: dict, ctx: SetupContext) -> list:
 
 
 def _light_presence(control: dict, ctx: SetupContext) -> list:
-    from ...switch import LoxoneLightPresenceSwitch
+    from .switch import LoxoneLightPresenceSwitch
 
     if not control.get("presence", None):
         return []

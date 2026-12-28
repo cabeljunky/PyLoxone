@@ -12,7 +12,7 @@ import asyncio
 from types import SimpleNamespace
 
 from custom_components.loxone import sensor as sensor_module
-from custom_components.loxone.sensor import LoxoneMeterSensor
+from custom_components.loxone.controls.meter.sensor import LoxoneMeterSensor
 
 
 def _meter_config() -> dict:
@@ -161,7 +161,7 @@ def test_storage_level_is_a_measurement_not_a_total():
 def test_storage_meter_gets_its_state_of_charge():
     from homeassistant.components.sensor import SensorDeviceClass
 
-    from custom_components.loxone.sensor import LoxoneMeterChargeSensor
+    from custom_components.loxone.controls.meter.sensor import LoxoneMeterChargeSensor
 
     entities = _setup_meter_entities(_storage_config())
     (charge,) = [e for e in entities if isinstance(e, LoxoneMeterChargeSensor)]
@@ -179,7 +179,7 @@ def test_storage_meter_gets_its_state_of_charge():
 def test_water_tank_gets_a_fill_level_and_no_battery():
     from homeassistant.components.sensor import SensorDeviceClass
 
-    from custom_components.loxone.sensor import LoxoneMeterChargeSensor
+    from custom_components.loxone.controls.meter.sensor import LoxoneMeterChargeSensor
 
     entities = _setup_meter_entities(_storage_config("%.0fL", 3000))
     level = _subsensors_by_suffix(entities)["Level"]
@@ -190,7 +190,7 @@ def test_water_tank_gets_a_fill_level_and_no_battery():
 
 
 def test_storage_without_storage_max_gets_no_percentage():
-    from custom_components.loxone.sensor import LoxoneMeterChargeSensor
+    from custom_components.loxone.controls.meter.sensor import LoxoneMeterChargeSensor
 
     entities = _setup_meter_entities(_storage_config(storage_max=None))
     assert not [e for e in entities if isinstance(e, LoxoneMeterChargeSensor)]

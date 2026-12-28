@@ -10,7 +10,7 @@ from ..spec import BinarySpec, spec_controls
 
 
 def _switch(control: dict, ctx: SetupContext) -> list:
-    from ...switch import LoxoneSwitch
+    from .switch import LoxoneSwitch
 
     return [LoxoneSwitch(control)]
 

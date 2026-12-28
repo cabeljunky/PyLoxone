@@ -16,7 +16,7 @@ import pytest
 from homeassistant.const import EntityCategory, Platform
 
 from custom_components.loxone.controls.spec import LOXONE_EPOCH
-from custom_components.loxone.switch import LoxoneSwitch
+from custom_components.loxone.controls.switch.switch import LoxoneSwitch
 from tests.spec_helpers import build, make_control, push
 
 FIXTURES = Path(__file__).parent / "fixtures"

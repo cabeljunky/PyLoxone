@@ -32,7 +32,7 @@ PERIOD_STATES = frozenset(state for state, _, _ in PERIOD_TOTALS)
 
 
 def _meter(control: dict, ctx: SetupContext) -> list:
-    from ...sensor import LoxoneMeterChargeSensor, LoxoneMeterSensor
+    from .sensor import LoxoneMeterChargeSensor, LoxoneMeterSensor
 
     _LOGGER.debug("Found Meter: %s", control)
     sensor = control

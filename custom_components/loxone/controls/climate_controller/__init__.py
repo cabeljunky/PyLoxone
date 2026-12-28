@@ -198,7 +198,7 @@ def _temperature_entities(control: dict, ctx: SetupContext, platform: Platform) 
 
 
 def _climate_controller_sensor(control: dict, ctx: SetupContext) -> list:
-    from ...sensor import LoxoneClimateController
+    from .sensor import LoxoneClimateController
 
     return [LoxoneClimateController(**{**control, "type": "climate_controller", "hass": ctx.hass}),
             *_temperature_entities(control, ctx, Platform.SENSOR)]

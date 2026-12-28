@@ -16,7 +16,7 @@ from homeassistant.const import EntityCategory
 
 from custom_components.loxone import helpers
 from custom_components.loxone.const import DOMAIN, SENDDOMAIN
-from custom_components.loxone.switch import LoxoneLightPresenceSwitch
+from custom_components.loxone.controls.light_controller_v2.switch import LoxoneLightPresenceSwitch
 
 CONTROL = {
     "name": "Light",
