@@ -196,7 +196,7 @@ async def test_remote_timeout_attribute():
 
 
 def test_room_controller_v1_attributes():
-    from custom_components.loxone.climate import LoxoneRoomController
+    from custom_components.loxone.controls.i_room_controller.climate import LoxoneRoomController
 
     rc = LoxoneRoomController.__new__(LoxoneRoomController)
     rc._attr_extra_state_attributes = {}
@@ -355,7 +355,8 @@ async def test_ac_control_settings():
 
 
 def test_ac_control_actions():
-    from custom_components.loxone.climate import AC_ACTIONS, LoxoneAcControl
+    from custom_components.loxone.climate import AC_ACTIONS
+    from custom_components.loxone.controls.ac_control.climate import LoxoneAcControl
 
     ac = LoxoneAcControl.__new__(LoxoneAcControl)
     ac.uuidAction = UUID

@@ -211,7 +211,7 @@ def _numbers(control: dict, ctx: SetupContext) -> list:
 
 
 def _ac_control(control: dict, ctx: SetupContext) -> list:
-    from ...climate import LoxoneAcControl
+    from .climate import LoxoneAcControl
 
     return [LoxoneAcControl(**{**control, "hass": ctx.hass, "ms_temp_unit": ctx.miniserver.temp_unit})]
 

@@ -11,8 +11,8 @@ import voluptuous as vol
 from homeassistant.exceptions import ServiceValidationError
 from test_climate_commands import _room_controller_v2
 
-from custom_components.loxone.climate import ActiveMode, OperatingMode
-from custom_components.loxone.irc_actions import (ACTIONS, async_handle_action)
+from custom_components.loxone.controls.i_room_controller_v2.climate import ActiveMode, OperatingMode
+from custom_components.loxone.controls.i_room_controller_v2.actions import (ACTIONS, async_handle_action)
 
 # 2026-11-25 14:00 UTC; the Miniserver counts seconds since 2009-01-01 UTC.
 UNTIL = datetime(2026, 11, 25, 15, 0, 0, tzinfo=timezone.utc)

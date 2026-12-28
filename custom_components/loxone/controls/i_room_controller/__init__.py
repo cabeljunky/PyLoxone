@@ -10,7 +10,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _irc_v1(control: dict, ctx: SetupContext) -> list:
-    from ...climate import LoxoneRoomController
+    from .climate import LoxoneRoomController
 
     return [LoxoneRoomController(**{**control, "hass": ctx.hass, "ms_temp_unit": ctx.miniserver.temp_unit, CONF_HVAC_AUTO_MODE: 0})]
 

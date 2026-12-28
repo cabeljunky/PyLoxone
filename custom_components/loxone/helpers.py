@@ -13,6 +13,7 @@ from .const import DOMAIN, cfmt, normalize_lox_format
 from homeassistant.helpers.device_registry import DeviceInfo
 from homeassistant.const import UnitOfTemperature
 from homeassistant.util import dt as dt_util
+from homeassistant.util.unit_conversion import TemperatureConverter
 
 # msInfo.tempUnit in the structure file: 0 = °C, 1 = °F
 MS_TEMP_UNITS = {0: UnitOfTemperature.CELSIUS, 1: UnitOfTemperature.FAHRENHEIT}
@@ -337,3 +338,8 @@ def parse_sensor_keyword_rules(text: str | None) -> list[tuple[str, str]]:
             raise ValueError(entry)
         rules.append((keyword, device_class))
     return rules
+
+
+def _celsius_to(value: float, unit: str) -> float:
+    """Convert a limit defined in °C to the entity's unit."""
+    return TemperatureConverter.convert(value, UnitOfTemperature.CELSIUS, unit)

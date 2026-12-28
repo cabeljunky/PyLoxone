@@ -21,7 +21,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _irc_v2(control: dict, ctx: SetupContext) -> list:
-    from ...climate import LoxoneRoomControllerV2
+    from .climate import LoxoneRoomControllerV2
 
     options = ctx.config_entry.options
     return [

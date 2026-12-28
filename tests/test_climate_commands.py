@@ -9,14 +9,21 @@ import pytest
 
 from homeassistant.exceptions import ServiceValidationError
 
-from custom_components.loxone.climate import (AUTO_OPERATING_MODES, ActiveMode,
-                                              ActiveState, HVACMode,
-                                              LoxoneRoomController,
-                                              LoxoneRoomControllerV2,
-                                              OperatingMode)
+from homeassistant.components.climate import HVACMode
+from custom_components.loxone.controls.i_room_controller_v2.climate import AUTO_OPERATING_MODES, ActiveMode, ActiveState, LoxoneRoomControllerV2, OperatingMode
+from custom_components.loxone.controls.i_room_controller.climate import LoxoneRoomController
 from custom_components.loxone.const import (IRC_SETPOINT_COMFORT_OFFSET,
                                             IRC_SETPOINT_MANUAL_OVERRIDE,
                                             PRESET_SCHEDULE)
+
+
+def _climate_class(name):
+    from custom_components.loxone.controls.ac_control.climate import LoxoneAcControl
+    from custom_components.loxone.controls.i_room_controller.climate import LoxoneRoomController
+    from custom_components.loxone.controls.i_room_controller_v2.climate import LoxoneRoomControllerV2
+
+    return {"LoxoneRoomController": LoxoneRoomController, "LoxoneRoomControllerV2": LoxoneRoomControllerV2,
+            "LoxoneAcControl": LoxoneAcControl}[name]
 
 
 def _room_controller_v2(sent: list, operating_mode, active_mode, **state_values):
@@ -217,7 +224,8 @@ def test_economy_range_from_comfort_and_offsets():
     [("%.1f°F", "°F"), ("%.1f°C", "°C"), ("%.1f", "°C"), (None, "°C")],
 )
 def test_ac_control_temperature_unit(format_str, expected):
-    from custom_components.loxone.climate import LoxoneAcControl, UnitOfTemperature
+    from homeassistant.const import UnitOfTemperature
+    from custom_components.loxone.controls.ac_control.climate import LoxoneAcControl
 
     ac = LoxoneAcControl.__new__(LoxoneAcControl)
     ac.details = {} if format_str is None else {"format": format_str}
@@ -296,13 +304,13 @@ def _until(hours):
 
 @pytest.fixture
 def fixed_now(monkeypatch):
-    from custom_components.loxone import climate
+    from homeassistant.util import dt as dt_util
 
-    monkeypatch.setattr(climate.dt_util, "utcnow", lambda: NOW)
+    monkeypatch.setattr(dt_util, "utcnow", lambda: NOW)
     # Local time in Europe/Berlin (UTC+1) is one hour ahead of UTC; the
     # override end must still be based on UTC.
     monkeypatch.setattr(
-        climate.dt_util, "now", lambda: NOW.astimezone(timezone(timedelta(hours=1)))
+        dt_util, "now", lambda: NOW.astimezone(timezone(timedelta(hours=1)))
     )
 
 
@@ -509,7 +517,7 @@ OVERRIDE_ENTRIES = (
 
 
 def test_override_end_is_read_from_the_running_timer():
-    from custom_components.loxone.climate import override_end_from_entries
+    from custom_components.loxone.controls.i_room_controller_v2.climate import override_end_from_entries
 
     end = override_end_from_entries(OVERRIDE_ENTRIES)
     assert end == datetime(2026, 11, 30, 19, 22, 55, tzinfo=timezone.utc)
@@ -527,7 +535,7 @@ def test_override_end_is_read_from_the_running_timer():
     ],
 )
 def test_override_end_is_none_without_a_running_timer(raw):
-    from custom_components.loxone.climate import override_end_from_entries
+    from custom_components.loxone.controls.i_room_controller_v2.climate import override_end_from_entries
 
     assert override_end_from_entries(raw) is None
 
@@ -638,9 +646,7 @@ def _hass_with_unit(unit):
 )
 @pytest.mark.parametrize("cls_name", ["LoxoneRoomController", "LoxoneRoomControllerV2", "LoxoneAcControl"])
 def test_bare_degree_format_uses_ha_unit_system(cls_name, format_str, ha_unit, expected):
-    from custom_components.loxone import climate
-
-    entity = getattr(climate, cls_name).__new__(getattr(climate, cls_name))
+    entity = _climate_class(cls_name).__new__(_climate_class(cls_name))
     entity.hass = _hass_with_unit(ha_unit)
     entity.details = {} if format_str is None else {"format": format_str}
     assert entity.native_temperature_unit == expected
@@ -655,10 +661,8 @@ def test_bare_degree_format_uses_ha_unit_system(cls_name, format_str, ha_unit, e
 )
 def test_room_controller_limits_follow_the_unit(cls_name, limits_c, limits_f):
     """The limits are defined in °C; on a °F controller a 70 °F setpoint must be allowed."""
-    from custom_components.loxone import climate
-
     for fmt, (low, high) in (("%.1f°C", limits_c), ("%.1f°F", limits_f)):
-        entity = getattr(climate, cls_name).__new__(getattr(climate, cls_name))
+        entity = _climate_class(cls_name).__new__(_climate_class(cls_name))
         entity.hass = _hass_with_unit("°C")
         entity.details = {"format": fmt}
         assert entity.min_temp == pytest.approx(low)
@@ -700,9 +704,7 @@ def test_irc_v2_comfort_temperature_sensor_unit(format_str, ha_unit, expected):
 )
 @pytest.mark.parametrize("cls_name", ["LoxoneRoomController", "LoxoneRoomControllerV2", "LoxoneAcControl"])
 def test_miniserver_temp_unit_is_used_for_bare_degree(cls_name, format_str, ms_temp_unit, ha_unit, expected):
-    from custom_components.loxone import climate
-
-    entity = getattr(climate, cls_name).__new__(getattr(climate, cls_name))
+    entity = _climate_class(cls_name).__new__(_climate_class(cls_name))
     entity.hass = _hass_with_unit(ha_unit)
     entity.ms_temp_unit = ms_temp_unit
     entity.details = {} if format_str is None else {"format": format_str}
