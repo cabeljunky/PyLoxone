@@ -4,10 +4,25 @@ from __future__ import annotations
 
 from typing import Any
 
+from homeassistant.components.diagnostics import async_redact_data
 from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import CONF_HOST, CONF_PASSWORD, CONF_USERNAME
 from homeassistant.core import HomeAssistant
 
 from ..core.entry import entry_coordinator
+
+
+# Keys of the structure file that identify the Miniserver, its place or a
+# person; their values are replaced at any depth. ``caller`` (phone numbers),
+# ``mailer`` (mail addresses), ``partnerInfo`` (the installer) and
+# ``currentUser`` go as a whole; the controls keep their names and states.
+STRUCTURE_FILE_REDACT = {
+    "serialNr", "serial", "projectName", "localUrl", "remoteUrl", "hostname", "location", "latitude",
+    "longitude", "altitude", "currentUser", "partnerInfo", "caller", "mailer", "phoneNumber", "eMailAddress",
+    "host", "mac", "address", "lastuser", "lastcode",
+}
+# Keys of the config entry: the address and the credentials.
+ENTRY_REDACT = {CONF_HOST, CONF_USERNAME, CONF_PASSWORD, "token", "unsecure_password", "audioserver_host"}
 
 
 async def async_get_config_entry_diagnostics(
@@ -20,7 +35,13 @@ async def async_get_config_entry_diagnostics(
     miniserver = getattr(coordinator, "miniserver", None)
     if miniserver is None:
         return {"error": "Config entry is not loaded"}
-    result: dict[str, Any] = {"LoxAPP3.json": miniserver.lox_config.json}
+    result: dict[str, Any] = {
+        "entry": {
+            "data": async_redact_data(dict(getattr(config_entry, "data", None) or {}), ENTRY_REDACT),
+            "options": async_redact_data(dict(getattr(config_entry, "options", None) or {}), ENTRY_REDACT),
+        },
+        "LoxAPP3.json": async_redact_data(miniserver.lox_config.json, STRUCTURE_FILE_REDACT),
+    }
     # Audio diagnostics (opt-in, see controls/audio_zone_v2/diagnostics.py): only while the
     # collector runs. Its own limits are listed with it.
     diagnostics = getattr(coordinator, "audio_diagnostics", None)

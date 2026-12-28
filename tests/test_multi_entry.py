@@ -250,6 +250,7 @@ def _loaded_coordinator(entry_id: str, title: str, project: str):
         lox_config=SimpleNamespace(
             json={
                 "msInfo": {
+                    "msName": f"Miniserver {title}",
                     "projectName": project,
                     "localUrl": "local",
                     "remoteUrl": "remote",
@@ -274,7 +275,7 @@ def test_diagnostics_returns_the_requested_entry():
     result = asyncio.run(
         async_get_config_entry_diagnostics(hass, SimpleNamespace(entry_id="b"))
     )
-    assert result["LoxAPP3.json"]["msInfo"]["projectName"] == "House B"
+    assert result["LoxAPP3.json"]["msInfo"]["msName"] == "Miniserver B"
 
     missing = asyncio.run(
         async_get_config_entry_diagnostics(hass, SimpleNamespace(entry_id="x"))

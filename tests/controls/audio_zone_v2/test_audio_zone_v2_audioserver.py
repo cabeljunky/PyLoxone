@@ -187,4 +187,4 @@ async def test_diagnostics_keep_the_structure_file(hass):
     entry.add_to_hass(hass)
     entry.runtime_data = coordinator
     result = await async_get_config_entry_diagnostics(hass, _entry())
-    assert result == {"LoxAPP3.json": structure}
+    assert result["LoxAPP3.json"] == structure
