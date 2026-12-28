@@ -194,3 +194,13 @@ def test_storage_without_storage_max_gets_no_percentage():
 
     entities = _setup_meter_entities(_storage_config(storage_max=None))
     assert not [e for e in entities if isinstance(e, LoxoneMeterChargeSensor)]
+
+
+def test_every_meter_sensor_is_on_the_meter_device(caplog):
+    """``device_info=`` from the setup must stick (it logged "Could not set device_info")."""
+    from tests.device_info import field
+
+    entities = [e for e in _setup_meter_entities(_meter_config()) if isinstance(e, LoxoneMeterSensor)]
+    assert entities
+    assert all(field(e.device_info, "identifiers") == {("loxone", "meter-uuid")} for e in entities)
+    assert "Could not set" not in caplog.text

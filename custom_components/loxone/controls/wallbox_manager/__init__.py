@@ -43,6 +43,7 @@ from homeassistant.helpers.event import async_track_time_interval
 from ..base import ControlEntity, SetupContext
 from ..spec import SensorSpec, SpecSensor, build_spec_entities, integer, number, spec_controls
 from ...core.entry import entry_coordinator
+from ...miniserver.operating_modes import ReplyMatcher
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -177,8 +178,13 @@ class NodePoller:
         coordinator = entry_coordinator(entity.hass, getattr(entity.platform.config_entry, "entry_id", None))
         api = getattr(coordinator, "api", None)
         command = node_value_command(self.manager_uuid, self.node_uuids)
-        matcher = re.compile(r'\s*\{\s*"LL"\s*:.*?"control"\s*:\s*"j?dev/sps/io/' + re.escape(self.manager_uuid)
-                             + r'/getNodeValue', re.S)
+        # Sent encrypted, the reply echoes the encrypted command (see ReplyMatcher).
+        matcher = ReplyMatcher(
+            api,
+            re.compile(r'\s*\{\s*"LL"\s*:.*?"control"\s*:\s*"j?dev/sps/io/' + re.escape(self.manager_uuid)
+                       + r'/getNodeValue', re.S),
+            re.compile(r"(?:^|/)j?dev/sps/io/" + re.escape(self.manager_uuid) + r"/getNodeValue(?:/|$)"),
+        )
         try:
             if api is None or not getattr(api, "is_connected", True):
                 raise ConnectionError("not connected")

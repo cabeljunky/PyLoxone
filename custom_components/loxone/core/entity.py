@@ -289,6 +289,11 @@ class LoxoneEntity(TranslatedName, Entity):
             return info
         return with_parent_device(self.hass, entry.entry_id, info)
 
+    @device_info.setter
+    def device_info(self, info) -> None:
+        # Controls pass ``device_info=`` to ``__init__`` (the meters).
+        self._attr_device_info = info
+
     @cached_property
     def unique_id(self) -> str:
         """Return a unique ID."""

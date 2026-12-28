@@ -26,7 +26,7 @@ import json
 import re
 from enum import IntEnum
 from typing import Any
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 from pyloxone_api.exceptions import LoxoneCommandError
 
@@ -111,6 +111,53 @@ def parse_reply(body: str | bytes, name: str) -> Any:
     return value
 
 
+# The reply to an encrypted command (``jdev/sys/enc/<cipher>``, which is how
+# pyloxone-api sends these) names the encrypted command in ``control``.
+_ENCRYPTED_CONTROL = re.compile(r'\s*\{\s*"LL"\s*:.*?"control"\s*:\s*"j?dev(?:\\?/)sys(?:\\?/)enc(?:\\?/)([^"]+)"', re.S)
+
+
+class ReplyMatcher:
+    """The ``LL`` reply to a command, sent in plain text or encrypted.
+
+    ``plain`` matches the body of a reply that echoes the command; for an
+    echo of the encrypted command the cipher is decrypted with the
+    session key (``salt/<salt>/<command>``) and ``command`` is searched in it.
+    Only ``match`` is used, like the ``re.Pattern`` it stands in for.
+    """
+
+    def __init__(self, api: Any, plain: re.Pattern, command: re.Pattern) -> None:
+        self._api = api
+        self._plain = plain
+        self._command = command
+
+    def match(self, body: str) -> Any:
+        found = self._plain.match(body)
+        if found:
+            return found
+        encrypted = _ENCRYPTED_CONTROL.match(body)
+        decrypt = getattr(self._api, "_decrypt", None)
+        if encrypted is None or decrypt is None:
+            return None
+        try:
+            text = decrypt(unquote(encrypted.group(1).replace("\\/", "/")))
+        except Exception:  # noqa: BLE001 - not ours, or another session's cipher
+            return None
+        if isinstance(text, (bytes, bytearray)):
+            text = text.decode("utf-8", "replace")
+        return self._command.search(text)
+
+
+def reply_matcher(api: Any, command: str) -> ReplyMatcher:
+    """The matcher of the reply to ``command`` (``jdev/<group>/<name>...``)."""
+    parts = command.split("/")
+    group, name = parts[1], parts[2]
+    return ReplyMatcher(
+        api,
+        _reply_matcher(command),
+        re.compile(r"(?:^|/)j?dev/" + re.escape(group) + "/" + re.escape(name) + r"(?:/|$)"),
+    )
+
+
 async def async_request(api: Any, command: str, timeout: float = REQUEST_TIMEOUT) -> Any:
     """Send ``command`` and return the ``value`` of the reply.
 
@@ -119,7 +166,7 @@ async def async_request(api: Any, command: str, timeout: float = REQUEST_TIMEOUT
     example 401/403 for a user without admin rights) or ``ValueError``.
     """
     name = command.split("/")[2]
-    body = await api._request_bare_reply(command, _reply_matcher(command), timeout)  # noqa: SLF001
+    body = await api._request_bare_reply(command, reply_matcher(api, command), timeout)  # noqa: SLF001
     return parse_reply(body, name)
 
 
