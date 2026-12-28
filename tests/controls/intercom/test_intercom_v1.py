@@ -15,7 +15,7 @@ from custom_components.loxone import entry_platforms
 from custom_components.loxone.controls.intercom import bell_events, bell_time, first_jpeg, stream_url
 from tests.spec_helpers import build, make_control, push
 
-FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3_harness.json"
+FIXTURE = Path(__file__).parents[2] / "fixtures" / "LoxAPP3_harness.json"
 UUID = "1c000000-0000-0000-ffff000000000001"
 JPEG = b"\xff\xd8jpegdata\xff\xd9"
 

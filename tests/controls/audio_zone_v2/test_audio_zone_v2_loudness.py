@@ -13,7 +13,7 @@ from homeassistant.exceptions import HomeAssistantError
 from custom_components.loxone.controls.audio_zone_v2.audioserver import AudioCommandError, AudioServerCommands, loudness_value, setup_audioservers
 from custom_components.loxone.const import CONF_AUDIOSERVER_PLAYBACK, DOMAIN
 from custom_components.loxone.controls.audio_zone_v2.settings import LoudnessSwitch, loudness_switches
-from tests.test_audio_zone_v2_audioserver import CONTROL, ENTRY_ID, TWO, _coordinator, _entry
+from tests.controls.audio_zone_v2.test_audio_zone_v2_audioserver import CONTROL, ENTRY_ID, TWO, _coordinator, _entry
 
 
 def _commands(reply=None):

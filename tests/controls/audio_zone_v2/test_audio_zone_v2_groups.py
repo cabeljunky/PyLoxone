@@ -13,7 +13,7 @@ from homeassistant.helpers import entity_registry as er
 from tests.spec_helpers import build, make_control, push
 
 UUID = "a2000000-0000-0000-ffff000000000010"
-FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3_harness.json"
+FIXTURE = Path(__file__).parents[2] / "fixtures" / "LoxAPP3_harness.json"
 KITCHEN = "a2000000-0000-0000-ffff000000000011"
 TERRACE = "a2000000-0000-0000-ffff000000000012"
 

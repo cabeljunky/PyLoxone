@@ -3,7 +3,7 @@
 # Run the test suite against the newest Home Assistant, in the dev container.
 #
 #   ./scripts/test-ha-latest                 # all tests that do not need the HA test harness
-#   ./scripts/test-ha-latest tests/test_tracker.py
+#   ./scripts/test-ha-latest tests/controls/tracker/test_tracker.py
 #   HA_VERSION=2027.1.0 ./scripts/test-ha-latest   # another version (builds a venv in ~/.cache)
 #
 # pytest-homeassistant-custom-component (requirements-dev.txt) pins an older

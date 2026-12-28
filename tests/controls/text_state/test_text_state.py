@@ -18,7 +18,7 @@ from homeassistant.helpers import entity_registry as er
 
 from custom_components.loxone.controls.text_state.sensor import text_state_icon_and_color
 
-FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3.json"
+FIXTURE = Path(__file__).parents[2] / "fixtures" / "LoxAPP3.json"
 
 STATUS_ACTION = "63746c3a-0200-96d7-ffff-f746578747374000200"
 STATUS_TEXT = "36333734-0201-9336-ffff-d303230302d3000201"

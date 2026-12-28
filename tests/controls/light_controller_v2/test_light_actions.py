@@ -16,7 +16,7 @@ from test_light_commands import _controller
 
 from custom_components.loxone.controls.light_controller_v2.actions import ACTIONS, async_handle_action
 
-COMPONENT = Path(__file__).parent.parent / "custom_components" / "loxone"
+COMPONENT = Path(__file__).parents[3] / "custom_components" / "loxone"
 UUID = "lc-uuid"
 
 MOODS = [

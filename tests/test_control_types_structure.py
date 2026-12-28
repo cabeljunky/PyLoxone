@@ -87,7 +87,7 @@ async def test_type_is_built_from_the_structure_and_follows_its_states(hass, con
 
 def test_every_registered_type_has_a_test():
     """A registered control type must be named in at least one test."""
-    sources = "\n".join(p.read_text() for p in TESTS.glob("test_*.py"))
+    sources = "\n".join(p.read_text() for p in TESTS.rglob("test_*.py"))
     untested = sorted(
         control_type
         for _, control_type in INDEX

@@ -11,7 +11,7 @@ from homeassistant.helpers import entity_registry as er
 from custom_components.loxone.controls.energy_manager2 import EnergyLoadSelect, load_mode
 from tests.spec_helpers import make_control, push
 
-FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3_harness.json"
+FIXTURE = Path(__file__).parents[2] / "fixtures" / "LoxAPP3_harness.json"
 UUID = "e2000000-0000-0000-ffff000000000001"
 LOADS = [
     {"id": 0, "name": "Boiler", "uuid": "load-boiler", "prio": 1, "pwr": 2.0, "active": True,

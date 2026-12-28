@@ -40,7 +40,7 @@ from custom_components.loxone.controls.window_monitor.entities import (
     window_state,
 )
 
-FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3.json"
+FIXTURE = Path(__file__).parents[2] / "fixtures" / "LoxAPP3.json"
 
 
 @pytest.fixture

@@ -9,7 +9,7 @@ import pytest
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3.json"
+FIXTURE = Path(__file__).parents[2] / "fixtures" / "LoxAPP3.json"
 CENTRAL_JALOUSIE = "c0000000-0000-0000-ffff000000000001"
 CENTRAL_PRESENCE = "c0000000-0000-0000-ffff000000000002"
 CENTRAL_LIGHT = "c0000000-0000-0000-ffff000000000003"

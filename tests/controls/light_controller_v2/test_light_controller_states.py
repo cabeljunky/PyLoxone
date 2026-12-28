@@ -13,7 +13,7 @@ from homeassistant.helpers import entity_registry as er
 from custom_components.loxone.controls.light_controller_v2 import master_uuids
 from tests.spec_helpers import build, make_control, push
 
-FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3_harness.json"
+FIXTURE = Path(__file__).parents[2] / "fixtures" / "LoxAPP3_harness.json"
 UUID = "1c200000-0000-0000-ffff000000000001"
 MOODS = json.dumps([{"id": 1, "name": "Bright"}, {"id": 2, "name": "Cosy"}, {"id": 778, "name": "Off"}])
 STATES = ["moodList", "activeMoods", "favoriteMoods", "additionalMoods", "daylightConfig"]
