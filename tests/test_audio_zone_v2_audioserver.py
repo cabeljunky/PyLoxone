@@ -10,7 +10,7 @@ import pytest
 from homeassistant.components.media_player import MediaPlayerEntityFeature as F
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers.schema_config_entry_flow import SchemaFlowError
-from custom_components.loxone.audio import (
+from custom_components.loxone.controls.audio_zone_v2.audioserver import (
     AudioMetadataCoordinator,
     AudioServerCommands,
     audioserver_addresses,
@@ -19,7 +19,7 @@ from custom_components.loxone.audio import (
 )
 from custom_components.loxone.config_flow import validate_loxone_setup
 from custom_components.loxone.const import CONF_AUDIOSERVER, CONF_AUDIOSERVER_HOST, CONF_AUDIOSERVER_PLAYBACK, DOMAIN
-from custom_components.loxone.media_player import LoxoneAudioZoneV2, audio_zone_entity
+from custom_components.loxone.controls.audio_zone_v2.media_player import LoxoneAudioZoneV2, audio_zone_entity
 
 ENTRY_ID = "entry-1"
 CONTROL = {

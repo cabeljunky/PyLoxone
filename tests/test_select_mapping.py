@@ -7,11 +7,7 @@ import pytest
 from homeassistant.exceptions import HomeAssistantError
 
 from custom_components.loxone.helpers import parse_control_lock
-from custom_components.loxone.select import (
-    ALL_OFF_VALUE,
-    LoxoneSelect,
-    build_option_maps,
-)
+from custom_components.loxone.controls.radio.select import ALL_OFF_VALUE, LoxoneSelect, build_option_maps
 
 
 # Sample "Ventilatie" Radio block taken from a real LoxAPP3.json structure file.

@@ -31,7 +31,7 @@ from ..spec import (BinarySpec, ButtonSpec, NumberSpec, SensorSpec, SwitchSpec, 
 
 def _audio_zone(control: dict, ctx: SetupContext) -> list:
     # With an Audioserver host in the options: the zone with its features.
-    from ...media_player import audio_zone_entity
+    from .media_player import audio_zone_entity
 
     return [audio_zone_entity(ctx.hass, ctx.config_entry, {**control, "hass": ctx.hass})]
 
@@ -70,7 +70,7 @@ def speaker_config(mask: Any) -> list[str] | None:
     return [name for bit, name in SPEAKER_CONFIG.items() if value & (1 << bit)]
 
 def _zone_details(control: dict, ctx: SetupContext) -> list:
-    from ...media_player import disabled_features, group_object_uuids
+    from .media_player import disabled_features, group_object_uuids
 
     details = control.get("details") or {}
     entities = []
@@ -86,7 +86,7 @@ def _zone_details(control: dict, ctx: SetupContext) -> list:
                                          {"features": disabled, "raw": details["disableFeature"]},
                                          "mdi:cancel"))
     uuids = group_object_uuids(details)
-    from ...media_player import player_group
+    from .media_player import player_group
 
     if details.get("groupName") or player_group(details) or uuids:
         controls = (ctx.loxconfig or {}).get("controls") or {}

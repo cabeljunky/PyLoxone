@@ -764,7 +764,7 @@ async def async_setup_entry(hass, config_entry):
     # local evidence of Audioserver commands and feedback for this entry.
     # The external pyloxone-api connection has no send hook, so commands
     # are seen through the service calls, not on the socket.
-    from .audio_diagnostics import EntryAudioDiagnostics
+    from .controls.audio_zone_v2.diagnostics import EntryAudioDiagnostics
 
     coordinator.audio_diagnostics = EntryAudioDiagnostics(
         hass, config_entry, coordinator.miniserver.lox_config.json)
@@ -773,7 +773,7 @@ async def async_setup_entry(hass, config_entry):
     # The Audioservers of the structure file (PyLoxone-Audio), before the
     # platforms: the media players, the Loudness switches and the maximum
     # volume numbers all use them. Nothing is contacted yet.
-    from .audio import setup_audioservers
+    from .controls.audio_zone_v2.audioserver import setup_audioservers
 
     setup_audioservers(coordinator, config_entry, coordinator.miniserver.lox_config.json)
 

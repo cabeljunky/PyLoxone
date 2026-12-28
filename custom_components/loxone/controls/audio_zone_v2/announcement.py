@@ -19,7 +19,7 @@ from pyloxone_audio.native import AudioCommandError as AudioCommandError
 
 if TYPE_CHECKING:
     from homeassistant.core import HomeAssistant
-    from .audio import AudioMetadataCoordinator
+    from .audioserver import AudioMetadataCoordinator
     from pyloxone_audio.native import AudioServerCommands
 
 MAX_AUDIO_BYTES = 8 * 1024 * 1024

@@ -92,16 +92,16 @@ def offline_audioserver(enable_custom_integrations):
     started = []
     with (
         patch(
-            "custom_components.loxone.audio.AudioMetadataCoordinator.async_start",
+            "custom_components.loxone.controls.audio_zone_v2.audioserver.AudioMetadataCoordinator.async_start",
             new=lambda self, hass, entry: started.append(self),
         ),
         patch(
-            "custom_components.loxone.media_player.LoxoneAudioZoneV2._async_refresh_audio_sources_safely",
+            "custom_components.loxone.controls.audio_zone_v2.media_player.LoxoneAudioZoneV2._async_refresh_audio_sources_safely",
             new=AsyncMock(return_value=None),
         ),
         # Loudness is read from the Audioserver: not here (the switch stays unavailable).
         patch(
-            "custom_components.loxone.audio.AudioServerCommands.async_loudness",
+            "custom_components.loxone.controls.audio_zone_v2.audioserver.AudioServerCommands.async_loudness",
             new=AsyncMock(return_value=None),
         ),
     ):

@@ -16,7 +16,7 @@ from .router import MessageRouter
 from pyloxone_api.connection import LoxoneConnection, LoxoneException
 
 if TYPE_CHECKING:
-    from .audio import AudioMetadataCoordinator
+    from .controls.audio_zone_v2.audioserver import AudioMetadataCoordinator
 
 _LOGGER = logging.getLogger(__name__)
 

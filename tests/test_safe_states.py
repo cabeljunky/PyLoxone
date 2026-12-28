@@ -18,7 +18,7 @@ from collections import OrderedDict
 from custom_components.loxone.button import LoxoneButton
 from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
 from custom_components.loxone.controls.window.cover import LoxoneWindow
-from custom_components.loxone.select import LoxoneSelect
+from custom_components.loxone.controls.radio.select import LoxoneSelect
 from custom_components.loxone.sensor import LoxoneTextSensor
 from custom_components.loxone.controls.switch.switch import LoxoneSwitch
 from custom_components.loxone.lights.lightcontroller import LoxoneLightControllerV2

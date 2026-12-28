@@ -16,7 +16,7 @@ from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import EntityCategory
 from homeassistant.exceptions import HomeAssistantError
 
-from ...audio import AudioCommandError, zone_audio
+from .audioserver import AudioCommandError, zone_audio
 from ..base import ControlEntity, SetupContext
 
 _LOGGER = logging.getLogger(__name__)

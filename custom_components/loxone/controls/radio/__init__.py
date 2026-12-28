@@ -27,13 +27,13 @@ ALL_OFF = ButtonSpec(key="all-off", command="reset", name="All off", icon="mdi:p
 
 
 def _radio(control: dict, ctx: SetupContext) -> list:
-    from ...select import radio_entities
+    from .select import radio_entities
 
     return radio_entities(control)
 
 
 def _options(control: dict):
-    from ...select import build_option_maps
+    from .select import build_option_maps
 
     return build_option_maps(control.get("details") or {})
 

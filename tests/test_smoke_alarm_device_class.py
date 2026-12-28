@@ -5,7 +5,7 @@ import pytest
 from homeassistant.components.binary_sensor import BinarySensorDeviceClass
 from homeassistant.const import Platform
 
-from custom_components.loxone.binary_sensor import smoke_alarm_device_class
+from custom_components.loxone.controls.smoke_alarm.states import smoke_alarm_device_class
 from custom_components.loxone.controls import SetupContext, build_control_entities
 
 

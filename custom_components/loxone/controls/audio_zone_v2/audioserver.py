@@ -23,7 +23,7 @@ from pyloxone_audio.metadata import AudioMetadataCoordinator as NativeMetadataCo
 from pyloxone_audio.native import AudioCommandError, audio_player_id
 from pyloxone_audio.native import AudioServerCommands as NativeAudioServerCommands
 
-from .const import (
+from ...const import (
     AUDIOSERVER_PORT,
     CONF_AUDIOSERVER,
     CONF_AUDIOSERVER_HOST,

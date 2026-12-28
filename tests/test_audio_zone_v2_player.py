@@ -7,7 +7,7 @@ from homeassistant.components.media_player import MediaPlayerEntityFeature as F
 from homeassistant.components.media_player import MediaPlayerState
 from homeassistant.exceptions import ServiceValidationError
 
-from custom_components.loxone.media_player import LoxoneAudioZoneV2, audio_zone_play_media_command
+from custom_components.loxone.controls.audio_zone_v2.media_player import LoxoneAudioZoneV2, audio_zone_play_media_command
 
 UUID = "a2000000-0000-0000-ffff000000000002"
 STATES = {name: f"s-{name}" for name in ("playState", "power", "volume", "volumeStep")}
