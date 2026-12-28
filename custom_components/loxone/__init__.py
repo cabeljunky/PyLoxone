@@ -21,7 +21,7 @@ from homeassistant.const import (
     EVENT_HOMEASSISTANT_STARTED,
     EVENT_HOMEASSISTANT_STOP,
 )
-from homeassistant.core import HomeAssistant, SupportsResponse
+from homeassistant.core import CoreState, HomeAssistant, SupportsResponse
 from homeassistant.exceptions import ConfigEntryAuthFailed, ConfigEntryError, ConfigEntryNotReady, HomeAssistantError
 from homeassistant.helpers import area_registry as ar
 from homeassistant.helpers import config_validation as cv
@@ -1007,140 +1007,140 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
             coordinator.router.dispatch(message)
         hass.bus.async_fire(EVENT, message)
 
-    async def loxone_discovered(event):
-        _LOGGER.info("Creating groups")
+    async def loxone_discovered(_event=None):
+        """The groups of a Gen 1 Miniserver (miniserverType 0 or 1), once its entities are set up."""
         miniserver = get_miniserver_from_hass(hass, config_entry)
-        if miniserver.miniserver_type < 2 and "component" in event.data:
-            if event.data["component"] == DOMAIN:
-                try:
-                    _LOGGER.info("loxone discovered")
-                    await asyncio.sleep(0.1)
-                    # await sync_areas_with_loxone()
-                    entity_ids = hass.states.async_all()
-                    sensors_analog = []
-                    sensors_digital = []
-                    switches = []
-                    covers = []
-                    lights = []
-                    dimmers = []
-                    climates = []
-                    fans = []
-                    accontrols = []
-                    numbers = []
-                    texts = []
-                    buttons = []
+        if not isinstance(miniserver.miniserver_type, int) or miniserver.miniserver_type >= 2:
+            return
+        _LOGGER.info("Creating groups")
+        try:
+            await asyncio.sleep(0.1)
+            # await sync_areas_with_loxone()
+            entity_ids = hass.states.async_all()
+            sensors_analog = []
+            sensors_digital = []
+            switches = []
+            covers = []
+            lights = []
+            dimmers = []
+            climates = []
+            fans = []
+            accontrols = []
+            numbers = []
+            texts = []
+            buttons = []
 
-                    for s in entity_ids:
-                        s_dict = s.as_dict()
-                        attr = s_dict["attributes"]
-                        if "platform" in attr and attr["platform"] == DOMAIN:
-                            device_type = attr.get("device_type", "")
-                            if device_type in ANALOG_SENSOR_DEVICE_TYPES:
-                                sensors_analog.append(s_dict["entity_id"])
-                            elif device_type in DIGITAL_SENSOR_DEVICE_TYPES:
-                                sensors_digital.append(s_dict["entity_id"])
-                            elif device_type in ["Jalousie", "Gate", "Window"]:
-                                covers.append(s_dict["entity_id"])
-                            elif device_type in ["Switch", "TimedSwitch"]:
-                                switches.append(s_dict["entity_id"])
-                            elif device_type == "Pushbutton":
-                                buttons.append(s_dict["entity_id"])
-                            elif device_type in ["LightControllerV2"]:
-                                lights.append(s_dict["entity_id"])
-                            elif device_type == "Dimmer":
-                                dimmers.append(s_dict["entity_id"])
-                            elif device_type == "IRoomControllerV2":
-                                climates.append(s_dict["entity_id"])
-                            elif device_type == "Ventilation":
-                                fans.append(s_dict["entity_id"])
-                            elif device_type == "AcControl":
-                                accontrols.append(s_dict["entity_id"])
-                            elif device_type == "Slider":
-                                numbers.append(s_dict["entity_id"])
-                            elif device_type == "TextInput":
-                                texts.append(s_dict["entity_id"])
+            for s in entity_ids:
+                s_dict = s.as_dict()
+                attr = s_dict["attributes"]
+                if "platform" in attr and attr["platform"] == DOMAIN:
+                    device_type = attr.get("device_type", "")
+                    if device_type in ANALOG_SENSOR_DEVICE_TYPES:
+                        sensors_analog.append(s_dict["entity_id"])
+                    elif device_type in DIGITAL_SENSOR_DEVICE_TYPES:
+                        sensors_digital.append(s_dict["entity_id"])
+                    elif device_type in ["Jalousie", "Gate", "Window"]:
+                        covers.append(s_dict["entity_id"])
+                    elif device_type in ["Switch", "TimedSwitch"]:
+                        switches.append(s_dict["entity_id"])
+                    elif device_type == "Pushbutton":
+                        buttons.append(s_dict["entity_id"])
+                    elif device_type in ["LightControllerV2"]:
+                        lights.append(s_dict["entity_id"])
+                    elif device_type == "Dimmer":
+                        dimmers.append(s_dict["entity_id"])
+                    elif device_type == "IRoomControllerV2":
+                        climates.append(s_dict["entity_id"])
+                    elif device_type == "Ventilation":
+                        fans.append(s_dict["entity_id"])
+                    elif device_type == "AcControl":
+                        accontrols.append(s_dict["entity_id"])
+                    elif device_type == "Slider":
+                        numbers.append(s_dict["entity_id"])
+                    elif device_type == "TextInput":
+                        texts.append(s_dict["entity_id"])
 
-                    sensors_analog.sort()
-                    sensors_digital.sort()
-                    covers.sort()
-                    switches.sort()
-                    buttons.sort()
-                    lights.sort()
-                    climates.sort()
-                    dimmers.sort()
-                    fans.sort()
-                    accontrols.sort()
-                    numbers.sort()
-                    texts.sort()
-                    await async_setup_component(hass, "group", {})
-                    await create_group_for_loxone_entities(
-                        hass, sensors_analog, "Loxone Analog Sensors", "loxone_analog"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass,
-                        sensors_digital,
-                        "Loxone Digital Sensors",
-                        "loxone_digital",
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, switches, "Loxone Switches", "loxone_switches"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, buttons, "Loxone Buttons", "loxone_buttons"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, covers, "Loxone Covers", "loxone_covers"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, lights, "Loxone LightControllers", "loxone_lights"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, dimmers, "Loxone Dimmer", "loxone_dimmers"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, climates, "Loxone Room Controllers", "loxone_climates"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass,
-                        fans,
-                        "Loxone Ventilation Controllers",
-                        "loxone_ventilations",
-                    )
-                    await create_group_for_loxone_entities(
-                        hass,
-                        accontrols,
-                        "Loxone AC Controllers",
-                        "loxone_accontrollers",
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, numbers, "Loxone Numbers", "loxone_numbers"
-                    )
-                    await create_group_for_loxone_entities(
-                        hass, texts, "Loxone Texts", "loxone_texts"
-                    )
-                    await hass.async_block_till_done()
-                    await create_group_for_loxone_entities(
-                        hass,
-                        [
-                            "group.loxone_analog",
-                            "group.loxone_digital",
-                            "group.loxone_switches",
-                            "group.loxone_buttons",
-                            "group.loxone_covers",
-                            "group.loxone_lights",
-                            "group.loxone_ventilations",
-                            "group.loxone_numbers",
-                            "group.loxone_texts",
-                        ],
-                        "Loxone Group",
-                        "loxone_group",
-                    )
-                except Exception as err:
-                    _LOGGER.error(
-                        "Can't create group '%s'. Try to make at least one group manually. ("
-                        "https://www.home-assistant.io/integrations/group/)",
-                        err,
-                    )
+            sensors_analog.sort()
+            sensors_digital.sort()
+            covers.sort()
+            switches.sort()
+            buttons.sort()
+            lights.sort()
+            climates.sort()
+            dimmers.sort()
+            fans.sort()
+            accontrols.sort()
+            numbers.sort()
+            texts.sort()
+            await async_setup_component(hass, "group", {})
+            await create_group_for_loxone_entities(
+                hass, sensors_analog, "Loxone Analog Sensors", "loxone_analog"
+            )
+            await create_group_for_loxone_entities(
+                hass,
+                sensors_digital,
+                "Loxone Digital Sensors",
+                "loxone_digital",
+            )
+            await create_group_for_loxone_entities(
+                hass, switches, "Loxone Switches", "loxone_switches"
+            )
+            await create_group_for_loxone_entities(
+                hass, buttons, "Loxone Buttons", "loxone_buttons"
+            )
+            await create_group_for_loxone_entities(
+                hass, covers, "Loxone Covers", "loxone_covers"
+            )
+            await create_group_for_loxone_entities(
+                hass, lights, "Loxone LightControllers", "loxone_lights"
+            )
+            await create_group_for_loxone_entities(
+                hass, dimmers, "Loxone Dimmer", "loxone_dimmers"
+            )
+            await create_group_for_loxone_entities(
+                hass, climates, "Loxone Room Controllers", "loxone_climates"
+            )
+            await create_group_for_loxone_entities(
+                hass,
+                fans,
+                "Loxone Ventilation Controllers",
+                "loxone_ventilations",
+            )
+            await create_group_for_loxone_entities(
+                hass,
+                accontrols,
+                "Loxone AC Controllers",
+                "loxone_accontrollers",
+            )
+            await create_group_for_loxone_entities(
+                hass, numbers, "Loxone Numbers", "loxone_numbers"
+            )
+            await create_group_for_loxone_entities(
+                hass, texts, "Loxone Texts", "loxone_texts"
+            )
+            await hass.async_block_till_done()
+            await create_group_for_loxone_entities(
+                hass,
+                [
+                    "group.loxone_analog",
+                    "group.loxone_digital",
+                    "group.loxone_switches",
+                    "group.loxone_buttons",
+                    "group.loxone_covers",
+                    "group.loxone_lights",
+                    "group.loxone_ventilations",
+                    "group.loxone_numbers",
+                    "group.loxone_texts",
+                ],
+                "Loxone Group",
+                "loxone_group",
+            )
+        except Exception as err:
+            _LOGGER.error(
+                "Can't create group '%s'. Try to make at least one group manually. ("
+                "https://www.home-assistant.io/integrations/group/)",
+                err,
+            )
 
     async def start_event():
         # ``run()`` owns the listen loop with bounded
@@ -1292,9 +1292,14 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
     _async_listen_once_until_unload(
         hass, config_entry, EVENT_HOMEASSISTANT_STOP, stop_event
     )
-    _async_listen_once_until_unload(
-        hass, config_entry, EVENT_HOMEASSISTANT_STARTED, loxone_discovered
-    )
+    if hass.state is CoreState.running:
+        # A new entry or a reload: Home Assistant has started already, and
+        # the platforms above have added their entities.
+        config_entry.async_create_background_task(hass, loxone_discovered(), name="loxone groups")
+    else:
+        _async_listen_once_until_unload(
+            hass, config_entry, EVENT_HOMEASSISTANT_STARTED, loxone_discovered
+        )
 
     # Store listeners for cleanup
     coordinator.listeners = [

@@ -228,24 +228,55 @@ async def test_a_failed_send_is_logged(hass, mock_connection, mock_entry, setup_
 
 # --- groups (Gen 1) ----------------------------------------------------------------
 
-async def test_groups_of_a_gen1_miniserver(hass, mock_connection, mock_entry, setup_loxone_entry, loxapp3,
-                                          monkeypatch):
-    monkeypatch.setitem(loxapp3, "msInfo", {**loxapp3["msInfo"], "miniserverType": 0})
-    await setup_loxone_entry(mock_entry)
-    hass.bus.async_fire(EVENT_HOMEASSISTANT_STARTED, {"component": "loxone"})
-    await hass.async_block_till_done()
+def _loxone_of_type(hass, *types):
+    return sorted(state.entity_id for state in hass.states.async_all()
+                  if state.attributes.get("platform") == "loxone" and state.attributes.get("device_type") in types)
 
+
+async def _groups_settled(hass):
+    await hass.async_block_till_done()
     await asyncio.sleep(0.2)
     await hass.async_block_till_done()
-    def of_type(*types):
-        return sorted(state.entity_id for state in hass.states.async_all()
-                      if state.attributes.get("platform") == "loxone" and state.attributes.get("device_type") in types)
 
-    assert hass.states.get("group.loxone_lights").attributes["entity_id"] == tuple(of_type("LightControllerV2"))
+
+async def test_groups_of_a_gen1_miniserver(hass, mock_connection, mock_entry, setup_loxone_entry, loxapp3,
+                                          monkeypatch):
+    """Set up while Home Assistant runs (a new entry or a reload): the groups follow at once."""
+    monkeypatch.setitem(loxapp3, "msInfo", {**loxapp3["msInfo"], "miniserverType": 0})
+    await setup_loxone_entry(mock_entry)
+    await _groups_settled(hass)
+
+    assert hass.states.get("group.loxone_lights").attributes["entity_id"] == tuple(
+        _loxone_of_type(hass, "LightControllerV2"))
     # The dimmer group has the dimmers, not the light controllers.
     dimmers = hass.states.get("group.loxone_dimmers")
-    assert dimmers.attributes.get("entity_id", ()) == tuple(of_type("Dimmer"))
+    assert dimmers.attributes.get("entity_id", ()) == tuple(_loxone_of_type(hass, "Dimmer"))
     assert hass.states.get("group.loxone_group") is not None
+
+
+async def test_groups_wait_until_home_assistant_has_started(hass, mock_connection, mock_entry, setup_loxone_entry,
+                                                            loxapp3, monkeypatch):
+    """Set up during startup: the groups are made once Home Assistant has started (the event has no data)."""
+    from homeassistant.core import CoreState
+
+    monkeypatch.setitem(loxapp3, "msInfo", {**loxapp3["msInfo"], "miniserverType": 1})
+    hass.set_state(CoreState.starting)
+    await setup_loxone_entry(mock_entry)
+    await _groups_settled(hass)
+    assert hass.states.get("group.loxone_group") is None
+    hass.set_state(CoreState.running)
+    hass.bus.async_fire(EVENT_HOMEASSISTANT_STARTED)
+    await _groups_settled(hass)
+    assert hass.states.get("group.loxone_group") is not None
+
+
+@pytest.mark.parametrize("miniserver_type", [2, None])
+async def test_no_groups_for_a_gen2_miniserver(hass, mock_connection, mock_entry, setup_loxone_entry, loxapp3,
+                                               monkeypatch, miniserver_type):
+    monkeypatch.setitem(loxapp3, "msInfo", {**loxapp3["msInfo"], "miniserverType": miniserver_type})
+    await setup_loxone_entry(mock_entry)
+    await _groups_settled(hass)
+    assert hass.states.get("group.loxone_group") is None
 
 
 async def test_without_token_and_password_the_credentials_are_asked(hass, mock_connection, setup_loxone_entry):

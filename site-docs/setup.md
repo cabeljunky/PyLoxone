@@ -144,6 +144,10 @@ With the integration option **"Generate scenes"** turned on, the integration cre
 
 The option is set per Miniserver: each integration entry creates scenes only for the light controllers of its own Miniserver. Controllers with the same name on different Miniservers get separate scenes with the same name, so rename them if you expose them to a voice assistant.
 
+## Groups (Gen 1 Miniserver)
+
+For a Gen 1 Miniserver the integration makes [groups](https://www.home-assistant.io/integrations/group/) of its entities, sorted by kind: `group.loxone_analog`, `group.loxone_digital`, `group.loxone_switches`, `group.loxone_buttons`, `group.loxone_covers`, `group.loxone_lights` (light controllers), `group.loxone_dimmers`, `group.loxone_climates`, `group.loxone_ventilations`, `group.loxone_accontrollers`, `group.loxone_numbers` and `group.loxone_texts`, and `group.loxone_group` with the main groups. They are made once Home Assistant has started, or right after the setup or a reload when it runs already. A Gen 2 Miniserver gets no groups.
+
 ## Miniserver firmware update
 
 The Miniserver's device has a **Firmware** update entity. It is **disabled by default**, because it contacts Loxone's update server. To turn it on:
