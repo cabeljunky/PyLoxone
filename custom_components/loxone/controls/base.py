@@ -183,7 +183,7 @@ class ControlEntity(LoxoneEntity):
         registry = dr.async_get(hass)
         # Made already (by the parent's own entities, or another sub-control):
         # leave it, so a platform set up later does not overwrite its model.
-        if registry.async_get_device(identifiers={(DOMAIN, parent["uuidAction"])}) is not None:
+        if registry.async_get_device_by_identifier((DOMAIN, parent["uuidAction"]), config_entry.entry_id) is not None:
             return
         registry.async_get_or_create(
             config_entry_id=config_entry.entry_id,

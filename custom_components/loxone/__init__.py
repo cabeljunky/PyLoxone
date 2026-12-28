@@ -90,6 +90,7 @@ from .core.issues import (
     update_https_issues,
 )
 from .miniserver import get_miniserver_from_hass
+from .core.devices import async_remove_stale_devices, device_is_current
 
 REQUIREMENTS = ["websockets", "pycryptodome", "numpy"]
 
@@ -793,6 +794,10 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
     link_audio_groups(hass, config_entry, coordinator.miniserver.lox_config.json)
     link_central_members(hass, config_entry, coordinator.miniserver.lox_config.json)
 
+    # Devices whose control is gone from the Loxone configuration (rule stale-devices).
+    async_remove_stale_devices(hass, config_entry, coordinator.miniserver.lox_config.json,
+                               _miniserver_serials(coordinator))
+
     async def _reload_after_delay(delay: float) -> None:
         await coordinator.api.close()
         await asyncio.sleep(delay)
@@ -1257,11 +1262,27 @@ async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry
     return True
 
 
+def _miniserver_serials(coordinator) -> set[str]:
+    """The identifiers the Miniserver device is known by."""
+    miniserver = getattr(coordinator, "miniserver", None)
+    return {str(value) for value in (getattr(miniserver, "serial", None), getattr(miniserver, "miniserver_id", None))
+            if value}
+
+
 async def async_remove_config_entry_device(
     hass: HomeAssistant, config_entry: ConfigEntry, device_entry: DeviceEntry
 ) -> bool:
-    """Remove a config entry from a device."""
-    return True
+    """Allow deleting a device only when it is no longer in the Loxone configuration.
+
+    A device that is still there would be created again at the next start.
+    While the entry is not loaded the structure file is unknown; the device
+    may then be deleted.
+    """
+    coordinator = entry_coordinator(hass, config_entry.entry_id)
+    miniserver = getattr(coordinator, "miniserver", None)
+    if miniserver is None:
+        return True
+    return not device_is_current(device_entry, miniserver.lox_config.json, _miniserver_serials(coordinator))
 
 
 # ``device_type`` attributes of the sensors that go into the "Loxone Analog
