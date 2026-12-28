@@ -242,26 +242,6 @@ class LoxoneCustomBinarySensor(LoxoneEntity, BinarySensorEntity):
         else:
             self.uuidAction = ""
 
-    def _update_smoke_attributes(self, data) -> None:
-        """``alarm_level`` (none / pre_alarm / main_alarm) and ``alarm_causes``
-        of a SmokeAlarm. The sensor is on from the pre-alarm on, as before;
-        the level tells the two apart."""
-        changed = False
-        level_uuid = self.states.get("level")
-        if level_uuid and level_uuid in data:
-            try:
-                level = SMOKE_ALARM_LEVELS.get(int(float(data[level_uuid])))
-            except (TypeError, ValueError):
-                level = None
-            self._attr_extra_state_attributes["alarm_level"] = level
-            changed = True
-        cause_uuid = self.states.get("alarmCause")
-        if cause_uuid and cause_uuid in data:
-            self._attr_extra_state_attributes["alarm_causes"] = smoke_alarm_causes(data[cause_uuid])
-            changed = True
-        if changed and self._state_uuid not in data:
-            self.async_schedule_update_ha_state()
-
     @property
     def is_on(self) -> bool | None:
         """Return true if sensor is on."""
