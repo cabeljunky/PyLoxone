@@ -112,3 +112,64 @@ async def test_control_without_statistics(hass, mock_connection, mock_entry, set
     with pytest.raises(ServiceValidationError, match="no accumulated statistics"):
         await hass.services.async_call("loxone", "import_statistics", {"uuid": other}, blocking=True,
                                        return_response=True)
+
+
+async def _call(hass, data):
+    return await hass.services.async_call("loxone", "import_statistics", data, blocking=True, return_response=True)
+
+
+async def test_the_control_has_to_be_found(hass, mock_connection, mock_entry, setup_loxone_entry):
+    from homeassistant.exceptions import HomeAssistantError
+    from homeassistant.helpers import entity_registry as er
+
+    await setup_loxone_entry(mock_entry)
+    with pytest.raises(HomeAssistantError, match="recorder"):
+        await _call(hass, {"uuid": UUID})
+    hass.config.components.add("recorder")
+    er.async_get(hass).async_get_or_create("sensor", "other", "x", suggested_object_id="foreign")
+    with pytest.raises(ServiceValidationError, match="not a Loxone entity"):
+        await _call(hass, {"entity_id": "sensor.foreign"})
+    with pytest.raises(ServiceValidationError, match="Give entity_id or uuid"):
+        await _call(hass, {})
+    with pytest.raises(ServiceValidationError, match="No Loxone control"):
+        await _call(hass, {"uuid": "0f000000-0000-0000-ffff000000000099"})
+    with pytest.raises(ServiceValidationError, match="No Loxone control"):
+        await _call(hass, {"uuid": UUID, "config_entry_id": "other"})
+
+
+async def test_import_by_entity_and_empty_or_failing_answers(hass, mock_connection, mock_entry, setup_loxone_entry):
+    from homeassistant.exceptions import HomeAssistantError
+    from homeassistant.helpers import entity_registry as er
+
+    await setup_loxone_entry(mock_entry)
+    hass.config.components.add("recorder")
+    mock_entry.runtime_data.api.scheme = "https"
+    entity_id = next(e.entity_id for e in er.async_get(hass).entities.values() if e.unique_id.startswith(UUID))
+    since = int(dt.datetime(2026, 12, 1, tzinfo=UTC).timestamp())
+
+    async def get(self, command):
+        if "getStatisticInfo" in command:
+            return json.dumps({"LL": {"control": command, "value": [{"id": 2, "activeSince": since},
+                                                                     {"id": 3, "activeSince": 0}],
+                                      "Code": "200"}}).encode()
+        # An LL error instead of binary data: no rows.
+        return json.dumps({"LL": {"control": command, "value": "", "Code": "200"}}).encode()
+
+    with patch.object(si.StatisticsClient, "get", get):
+        assert await _call(hass, {"entity_id": entity_id}) == {"imported": {}}
+
+    class FailingClient:
+        def get(self, path):
+            raise OSError("refused")
+
+    client = si.StatisticsClient.__new__(si.StatisticsClient)
+    client._client = FailingClient()
+    with pytest.raises(HomeAssistantError, match="getStatisticInfo failed"):
+        await client.get(f"jdev/sps/getStatisticInfo/{UUID}")
+
+
+def test_unit_classes():
+    assert si._unit_class("kWh") == "energy"
+    assert si._unit_class("m³") == "volume"
+    assert si._unit_class("kW") == "power"
+    assert si._unit_class("lx") is None

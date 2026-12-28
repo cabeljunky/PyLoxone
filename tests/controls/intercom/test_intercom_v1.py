@@ -89,3 +89,91 @@ async def test_camera(hass, monkeypatch, mock_connection, mock_entry, setup_loxo
     assert (entity._auth.login, entity._auth.password) == ("cam", "secret")
     # The password is not in the state.
     assert "secret" not in str(hass.states.get(camera).attributes)
+
+
+async def _camera_entity(hass, monkeypatch, mock_entry, setup_loxone_entry, reply):
+    from pyloxone_api.connection import LoxoneConnection
+
+    monkeypatch.setattr(LoxoneConnection, "_request_bare_reply", AsyncMock(side_effect=reply), raising=True)
+    monkeypatch.setattr(LoxoneConnection, "is_connected", property(lambda self: True), raising=False)
+    await setup_loxone_entry(mock_entry)
+    await hass.async_block_till_done()
+    camera = er.async_get(hass).async_get_entity_id("camera", "loxone", f"{UUID}-camera")
+    return hass.data["entity_components"]["camera"].get_entity(camera)
+
+
+def _details_reply(details):
+    async def reply(command, matcher, timeout):
+        return json.dumps({"LL": {"control": f"dev/sps/io/{UUID}/securedDetails", "value": json.dumps(details),
+                                  "Code": "200"}})
+
+    return reply
+
+
+@pytest.mark.parametrize("details", [{"videoInfo": {}}, {"other": 1}])
+async def test_camera_without_a_stream_is_unavailable(hass, monkeypatch, mock_connection, mock_entry,
+                                                     setup_loxone_entry, details):
+    entity = await _camera_entity(hass, monkeypatch, mock_entry, setup_loxone_entry, _details_reply(details))
+    assert entity._url is None
+    assert not entity.available
+    assert await entity.async_camera_image() is None
+
+
+async def test_camera_details_that_fail_are_asked_again_on_reconnect(hass, monkeypatch, mock_connection, mock_entry,
+                                                                     setup_loxone_entry):
+    calls = []
+    failing = [True]
+
+    async def reply(command, matcher, timeout):
+        calls.append(command)
+        if failing[0]:
+            raise TimeoutError
+        return await _details_reply({"videoInfo": {"streamUrl": "http://cloudDNS/mjpg/video.mjpg"}})(
+            command, matcher, timeout)
+
+    entity = await _camera_entity(hass, monkeypatch, mock_entry, setup_loxone_entry, reply)
+    assert entity._url is None
+    failing[0] = False
+    entity._connection_changed()
+    await hass.async_block_till_done()
+    assert entity._url is not None
+    assert entity._auth is None
+    asked = len(calls)
+    entity._connection_changed()  # with a stream known: nothing asked
+    await hass.async_block_till_done()
+    assert len(calls) == asked
+
+
+async def test_camera_image_from_an_mjpeg_stream_and_failures(hass, monkeypatch, mock_connection, mock_entry,
+                                                              setup_loxone_entry, aioclient_mock):
+    import aiohttp
+
+    entity = await _camera_entity(hass, monkeypatch, mock_entry, setup_loxone_entry,
+                                  _details_reply({"videoInfo": {"streamUrl": "http://cloudDNS/mjpg/video.mjpg"}}))
+    url = entity._url
+    aioclient_mock.get(url, content=b"--frame\r\n" + JPEG + b"\r\n",
+                       headers={"Content-Type": "multipart/x-mixed-replace; boundary=frame"})
+    assert await entity.async_camera_image() == JPEG
+    assert entity._mjpeg is True
+
+    aioclient_mock.clear_requests()
+    aioclient_mock.get(url, status=401)
+    assert await entity.async_camera_image() is None
+
+    aioclient_mock.clear_requests()
+    aioclient_mock.get(url, exc=aiohttp.ClientError("refused"))
+    assert await entity.async_camera_image() is None
+
+    aioclient_mock.clear_requests()
+    monkeypatch.setattr("custom_components.loxone.controls.intercom.camera.MAX_FRAME", 4)
+    aioclient_mock.get(url, content=b"no frame here at all",
+                       headers={"Content-Type": "multipart/x-mixed-replace; boundary=frame"})
+    assert await entity.async_camera_image() is None
+
+
+async def test_camera_details_need_a_connection(hass, monkeypatch, mock_connection, mock_entry, setup_loxone_entry):
+    entity = await _camera_entity(hass, monkeypatch, mock_entry, setup_loxone_entry, _details_reply({}))
+    monkeypatch.setattr(entity, "_api", lambda: None)
+    entity._url = None
+    await entity._async_load_details()
+    assert entity._url is None
