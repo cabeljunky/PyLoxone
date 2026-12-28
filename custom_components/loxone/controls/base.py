@@ -15,7 +15,8 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
-from homeassistant.const import Platform
+from homeassistant.components.sensor import SensorEntity
+from homeassistant.const import EntityCategory, Platform
 
 from .. import LoxoneEntity
 from ..const import DOMAIN, SENDDOMAIN
@@ -243,3 +244,21 @@ class MultiStateEntity(ControlEntity):
                 changed = True
         if changed:
             self.async_write_ha_state()
+
+
+class ZoneDetailSensor(ControlEntity, SensorEntity):
+    """A setting of the zone from the structure file (``details``); it has no state.
+
+    It changes when Loxone Config changes it and the structure is read again.
+    """
+
+    _attr_entity_category = EntityCategory.DIAGNOSTIC
+
+    def __init__(self, control: dict, key: str, name: str, value: Any, attributes: dict, icon: str) -> None:
+        super().__init__(control, key=key, suffix=name, icon=icon)
+        self._attr_native_value = value
+        self._detail_attributes = attributes
+
+    def _extra_attributes(self) -> dict[str, Any]:
+        return {**super()._extra_attributes(), **self._detail_attributes}
+

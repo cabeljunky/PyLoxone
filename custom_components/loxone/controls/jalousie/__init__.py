@@ -57,7 +57,7 @@ from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import Platform
 from homeassistant.exceptions import HomeAssistantError
 
-from ..base import ControlEntity, SetupContext
+from ..base import ControlDef, ControlEntity, SetupContext
 from ..spec import BinarySpec, ButtonSpec, online, SensorSpec, SwitchSpec, integer, mapped, number, spec_controls, text
 
 _LOGGER = logging.getLogger(__name__)
@@ -270,6 +270,12 @@ def _end_position_switches(control: dict, ctx: SetupContext) -> list:
 
 _CONFIG_MODE = {"category": EntityCategory.DIAGNOSTIC, "enabled": False}
 
+def _cover(control: dict, ctx: SetupContext) -> list:
+    from ...cover import LoxoneJalousie
+
+    return [LoxoneJalousie(control, hass=ctx.hass)]
+
+
 CONTROLS = spec_controls(
     ("Jalousie",),
     extra={Platform.SWITCH: _end_position_switches},
@@ -311,3 +317,5 @@ CONTROLS = spec_controls(
                    **_CONFIG_MODE),
     ),
 )
+
+CONTROLS += (ControlDef(types=("Jalousie",), platform=Platform.COVER, factory=_cover),)

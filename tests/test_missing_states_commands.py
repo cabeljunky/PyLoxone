@@ -14,7 +14,7 @@ import voluptuous as vol
 from homeassistant.const import Platform
 from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
 
-from custom_components.loxone.controls import alarm_media, jalousie
+from custom_components.loxone.controls import audio_zone_v2, jalousie
 from custom_components.loxone.controls.spec import LOXONE_EPOCH
 from tests.spec_helpers import build, make_control, push
 
@@ -155,12 +155,12 @@ async def test_climate_controller_us_stage_outdoor_and_service_mode():
     [(0, "00:00"), (8 * 3600 + 30 * 60, "08:30"), ("22:15", "22:15"), (-5, None), (None, None)],
 )
 def test_presence_simulation_time(raw, expected):
-    assert alarm_media.presence_time(raw) == expected
+    assert audio_zone_v2.presence_time(raw) == expected
 
 
 def test_presence_simulation_time_as_loxone_time():
     moment = dt.datetime(2026, 12, 24, 18, 0, tzinfo=UTC)
-    result = alarm_media.presence_time(_seconds_2009(moment))
+    result = audio_zone_v2.presence_time(_seconds_2009(moment))
     assert dt.datetime.fromisoformat(result) == moment
 
 

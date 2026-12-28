@@ -43,7 +43,7 @@ from homeassistant.components.sensor import SensorDeviceClass, SensorEntity
 from homeassistant.const import EntityCategory, Platform, UnitOfTime
 from homeassistant.exceptions import ServiceValidationError
 
-from ..base import MultiStateEntity, SetupContext
+from ..base import ControlDef, MultiStateEntity, SetupContext
 from ..spec import ButtonSpec, SensorSpec, integer, json_value, number, spec_controls, temperature_unit, unix_time
 
 TYPES = ("AcControl", "ACControl")
@@ -210,6 +210,12 @@ def _numbers(control: dict, ctx: SetupContext) -> list:
     ]
 
 
+def _ac_control(control: dict, ctx: SetupContext) -> list:
+    from ...climate import LoxoneAcControl
+
+    return [LoxoneAcControl(**{**control, "hass": ctx.hass, "ms_temp_unit": ctx.miniserver.temp_unit})]
+
+
 CONTROLS = spec_controls(
     TYPES,
     extra={Platform.SENSOR: _sensors, Platform.SELECT: _selects, Platform.NUMBER: _numbers},
@@ -233,4 +239,9 @@ CONTROLS = spec_controls(
         ButtonSpec(key="stop-override", command="setoverride/0", name="Stop override", state="Override",
                    icon="mdi:timer-off-outline"),
     ),
+)
+
+CONTROLS += (
+    # The documentation writes ACControl; Miniservers may send AcControl.
+    ControlDef(types=("AcControl", "ACControl"), platform=Platform.CLIMATE, factory=_ac_control),
 )

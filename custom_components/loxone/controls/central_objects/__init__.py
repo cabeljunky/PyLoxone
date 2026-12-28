@@ -28,7 +28,8 @@ from homeassistant.components.button import ButtonEntity
 from homeassistant.const import Platform
 
 from ..base import ControlDef, SetupContext
-from ..central import member_ids
+from .light_controller import CONTROLS as LIGHT_CONTROLLER
+from .light_controller import member_ids
 from ..spec import ButtonSpec, SpecButton
 
 COMMANDS: dict[str, tuple[tuple[str, str, str], ...]] = {
@@ -93,4 +94,4 @@ def _buttons(control: dict, ctx: SetupContext) -> list[ButtonEntity]:
     ]
 
 
-CONTROLS = (ControlDef(types=tuple(COMMANDS), platform=Platform.BUTTON, factory=_buttons),)
+CONTROLS = (ControlDef(types=tuple(COMMANDS), platform=Platform.BUTTON, factory=_buttons),) + LIGHT_CONTROLLER

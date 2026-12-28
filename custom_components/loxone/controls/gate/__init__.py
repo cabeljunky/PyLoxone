@@ -1,4 +1,4 @@
-"""Blinds, gates and windows (Jalousie, Gate, Window).
+"""Gate: a cover (class in cover.py).
 
 Single-platform loop moved from cover.py. The entity classes stay there.
 
@@ -14,19 +14,18 @@ from __future__ import annotations
 
 from homeassistant.const import Platform
 
-from .base import ControlDef, SetupContext
-from .spec import BinarySpec, ButtonSpec, spec_controls
+from ..base import ControlDef, SetupContext
+from ..spec import BinarySpec, ButtonSpec, spec_controls
 
 
 def _cover(control: dict, ctx: SetupContext) -> list:
-    from ..cover import LoxoneGate, LoxoneJalousie, LoxoneWindow
+    from ...cover import LoxoneGate
 
-    cls = {"Gate": LoxoneGate, "Window": LoxoneWindow}.get(control["type"], LoxoneJalousie)
-    return [cls(control, hass=ctx.hass)]
+    return [LoxoneGate(control, hass=ctx.hass)]
 
 
 CONTROLS = (
-    ControlDef(types=("Jalousie", "Gate", "Window"), platform=Platform.COVER, factory=_cover),
+    ControlDef(types=("Gate",), platform=Platform.COVER, factory=_cover),
 ) + spec_controls(
     ("Gate",),
     binary_sensors=(

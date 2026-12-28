@@ -8,7 +8,7 @@ from homeassistant.const import Platform
 
 from custom_components.loxone.const import SENDDOMAIN
 from custom_components.loxone.controls import SetupContext, build_control_entities
-from custom_components.loxone.controls.central import member_ids
+from custom_components.loxone.controls.central_objects.light_controller import member_ids
 
 CENTRAL = {
     "type": "CentralLightController",

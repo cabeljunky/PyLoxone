@@ -92,7 +92,7 @@ def _attributes(value: Any, control: dict) -> dict:
 def _max_entries(control: dict, ctx: SetupContext) -> list:
     """``details.maxEntries`` as a diagnostic sensor (no state: it changes
     with the structure)."""
-    from ..alarm_media import ZoneDetailSensor
+    from ..base import ZoneDetailSensor
 
     value = integer((control.get("details") or {}).get("maxEntries"))
     if value is None:

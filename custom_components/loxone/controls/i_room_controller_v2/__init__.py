@@ -1,28 +1,27 @@
-"""Room and air-conditioning controllers: IRoomController (V1), IRoomControllerV2
-(with its sensor and override switch), AcControl. The climate controllers are in
-climate_controller.py.
+"""IRoomControllerV2 (Intelligent Room Controller v2): the climate entity, the sensors
+Override Reason and Comfort Temperature (Cool), and the override switch.
 
-The entity classes stay in their platform modules; the factories import them
-lazily.
+The entity classes are in climate.py, sensor.py and switch.py; the factories
+import them lazily.
 """
 
 from __future__ import annotations
 
 from homeassistant.const import Platform
 
-from ..const import (
+from ...const import (
     CONF_HVAC_AUTO_MODE,
     CONF_IRC_OVERRIDE_HOURS,
     CONF_IRC_SETPOINT_MODE,
     DEFAULT_IRC_OVERRIDE_HOURS,
     DEFAULT_IRC_SETPOINT_MODE,
 )
-from ..helpers import get_or_create_device
-from .base import ControlDef, SetupContext
+from ...helpers import get_or_create_device
+from ..base import ControlDef, SetupContext
 
 
 def _irc_v2(control: dict, ctx: SetupContext) -> list:
-    from ..climate import LoxoneRoomControllerV2
+    from ...climate import LoxoneRoomControllerV2
 
     options = ctx.config_entry.options
     return [
@@ -38,9 +37,8 @@ def _irc_v2(control: dict, ctx: SetupContext) -> list:
         )
     ]
 
-
 def _irc_v2_sensors(control: dict, ctx: SetupContext) -> list:
-    from ..sensor import LoxoneRoomControllerOverrideSensor, LoxoneRoomControllerTemperatureSensor
+    from ...sensor import LoxoneRoomControllerOverrideSensor, LoxoneRoomControllerTemperatureSensor
 
     irc = control
     states = irc.get("states", {})
@@ -78,32 +76,16 @@ def _irc_v2_sensors(control: dict, ctx: SetupContext) -> list:
         ))
     return entities
 
-
 def _irc_v2_override(control: dict, ctx: SetupContext) -> list:
-    from ..switch import LoxoneRoomControllerOverride
+    from ...switch import LoxoneRoomControllerOverride
 
     if "overrideEntries" not in control.get("states", {}):
         return []
     return [LoxoneRoomControllerOverride(**{**control, "type": "RoomControllerOverride"})]
 
 
-def _irc_v1(control: dict, ctx: SetupContext) -> list:
-    from ..climate import LoxoneRoomController
-
-    return [LoxoneRoomController(**{**control, "hass": ctx.hass, "ms_temp_unit": ctx.miniserver.temp_unit, CONF_HVAC_AUTO_MODE: 0})]
-
-
-def _ac_control(control: dict, ctx: SetupContext) -> list:
-    from ..climate import LoxoneAcControl
-
-    return [LoxoneAcControl(**{**control, "hass": ctx.hass, "ms_temp_unit": ctx.miniserver.temp_unit})]
-
-
 CONTROLS = (
     ControlDef(types=("IRoomControllerV2",), platform=Platform.CLIMATE, factory=_irc_v2),
     ControlDef(types=("IRoomControllerV2",), platform=Platform.SENSOR, factory=_irc_v2_sensors),
     ControlDef(types=("IRoomControllerV2",), platform=Platform.SWITCH, factory=_irc_v2_override),
-    ControlDef(types=("IRoomController",), platform=Platform.CLIMATE, factory=_irc_v1),
-    # The documentation writes ACControl; Miniservers may send AcControl.
-    ControlDef(types=("AcControl", "ACControl"), platform=Platform.CLIMATE, factory=_ac_control),
 )
