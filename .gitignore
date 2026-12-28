@@ -13,6 +13,8 @@ hass.py
 !/.github/workflows/*.yaml
 !/.github/ISSUE_TEMPLATE/*.yaml
 !/.pre-commit-config.yaml
+# Files Home Assistant reads from the integration (services.yaml, quality_scale.yaml)
+!/custom_components/loxone/*.yaml
 
 *.yml
 !/.github/workflows/*.yml
