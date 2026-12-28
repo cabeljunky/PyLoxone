@@ -367,3 +367,28 @@ def test_master_color_is_not_counted_as_a_circuit():
     )
 
     assert controller._master_value_uuid == "lc-uuid/AI1"
+
+
+# --- moods by name ------------------------------------------------------------
+
+MOODS = [{"id": 1, "name": "Bright"}, {"id": 2, "name": "Evening"}, {"id": 3}]
+
+
+def test_a_mood_by_name_or_an_unknown_one():
+    controller, sent = _controller(MOODS)
+    asyncio.run(controller.async_turn_on(effect="Evening"))
+    asyncio.run(controller.async_turn_on(effect="Party"))
+    assert sent == ["changeTo/2", "plus"]
+    assert controller.get_moodname_by_id(9) == 9
+
+
+def test_several_moods_are_mixed_and_unknown_names_left_out():
+    controller, sent = _controller(MOODS)
+    asyncio.run(controller.async_turn_on(effect="Bright, Party, Evening"))
+    assert sent == ["changeTo/1", "addMood/2"]
+
+
+def test_several_unknown_moods_send_nothing():
+    controller, sent = _controller(MOODS)
+    asyncio.run(controller.async_turn_on(effect="Party, Disco"))
+    assert sent == []

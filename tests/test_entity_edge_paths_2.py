@@ -71,3 +71,76 @@ async def test_the_yaml_platform_stubs_do_nothing(platform):
 
     module = importlib.import_module(f"custom_components.loxone.platforms.{platform}")
     assert await module.async_setup_platform(None, {}, None) is True
+
+
+def _room_controller(**states):
+    from custom_components.loxone.controls.i_room_controller.climate import LoxoneRoomController
+    from custom_components.loxone.core.const import CONF_HVAC_AUTO_MODE
+
+    sent = []
+    hass = SimpleNamespace(data={}, bus=SimpleNamespace(fire=lambda domain, data: sent.append(data["value"])))
+    controller = LoxoneRoomController(name="Room", room="Kitchen", uuidAction="rc", cat="", type="IRoomController",
+                                      details={}, hass=hass, states=states, **{CONF_HVAC_AUTO_MODE: 0})
+    return controller, sent
+
+
+@pytest.mark.parametrize(("values", "action"), [({"vh": 50}, "heating"), ({"vc": 20}, "cooling"),
+                                                ({"p": 1}, "preheating"), ({}, "idle")])
+def test_room_controller_action(values, action):
+    controller, _ = _room_controller(valveHeat="vh", valveCool="vc", isPreparing="p", temperatures=["t1", "t2"])
+    controller._stateAttribValues = values
+    assert controller.hvac_action == action
+    assert {"t1", "t2"} <= controller._all_uuids
+
+
+def test_room_controller_ignores_a_missing_temperature_and_an_unknown_mode():
+    controller, sent = _room_controller(temperatures=["t1"])
+    controller._stateAttribValues = {"t1": 21}
+    assert controller.get_state_value("temperatures") == [21]
+    controller.set_temperature()
+    controller.set_hvac_mode("dry")
+    assert sent == []
+
+
+async def test_ventilation_modes_and_turning_off():
+    from tests.test_fan_alarm_media import _fan
+
+    fan = _fan(details={"format": "", "modes": [{"id": 1, "name": "Party"}]})
+    sent = _quiet(fan)
+    fan.set_preset_mode("Unknown")
+    assert sent == []
+    fan.set_preset_mode("Party")
+    assert sent[-1].startswith("setTimer/")
+
+    plain = _fan()
+    sent = _quiet(plain)
+    plain._stateAttribValues = {plain._stateAttribUuids["speed"]: 40}
+    plain.set_preset_mode = lambda mode: sent.append(f"preset {mode}")
+    plain.set_percentage = lambda percentage: sent.append(f"speed {percentage}")
+    await plain.async_turn_on(percentage=40, preset_mode="Auto")
+    await plain.async_turn_off()
+    assert sent == ["preset Auto", "speed 40", "preset Auto", "speed 0"]
+
+
+async def test_energy_load_and_irrigation_zone_refuse_unknown_options():
+    from custom_components.loxone.controls.energy_manager2 import EnergyLoadSelect
+    from custom_components.loxone.controls.irrigation import ZoneSelect
+
+    load = EnergyLoadSelect(_control("EnergyManager2", {"loads": "l"}), {"uuid": "load-1", "name": "Boiler"})
+    sent = _quiet(load)
+    await load.event_handler(SimpleNamespace(data={"other": 1}))
+    with pytest.raises(ServiceValidationError):
+        await load.async_select_option("Turbo")
+    zone = ZoneSelect(_control("Irrigation", {"zones": "z", "currentZone": "c"}))
+    _quiet(zone, sent)
+    with pytest.raises(ValueError):
+        await zone.async_select_option("Lawn")
+    assert sent == []
+
+
+def test_no_heating_period_without_a_serial_and_no_coordinator_without_hass():
+    from custom_components.loxone.core.entry import entry_coordinator
+    from custom_components.loxone.miniserver.heating_period import heating_period_entities
+
+    assert heating_period_entities(None, None, SimpleNamespace(serial=None, miniserver_id=None)) == []
+    assert entry_coordinator(None, "entry") is None

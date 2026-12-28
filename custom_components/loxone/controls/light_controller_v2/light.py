@@ -276,10 +276,13 @@ class LoxoneLightControllerV2(LightControllerActionsMixin, LoxoneEntity, LightEn
                 )
         else:
             effect_ids = []
-            for _ in effects:
-                mood_id = self.get_id_by_moodname(_.strip())
-                if mood_id != _:
+            for name in (effect.strip() for effect in effects):
+                mood_id = self.get_id_by_moodname(name)
+                if mood_id != name:
                     effect_ids.append(mood_id)
+            if not effect_ids:
+                _LOGGER.warning("None of the moods %s is known to %s", kwargs["effect"], self.name)
+                return
 
             self.hass.bus.async_fire(
                 SENDDOMAIN,
