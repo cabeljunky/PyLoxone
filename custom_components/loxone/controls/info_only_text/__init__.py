@@ -9,7 +9,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _info_only_text(control: dict, ctx: SetupContext) -> list:
-    from ...sensor import LoxoneTextSensor
+    from ...platforms.sensor import LoxoneTextSensor
 
     return [LoxoneTextSensor(**control)]
 

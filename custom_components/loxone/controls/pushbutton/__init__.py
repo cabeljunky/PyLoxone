@@ -11,7 +11,7 @@ from ..spec import BinarySpec, spec_controls
 
 
 def _button(control: dict, ctx: SetupContext) -> list:
-    from ...button import LoxoneButton
+    from ...platforms.button import LoxoneButton
 
     return [LoxoneButton(control)]
 

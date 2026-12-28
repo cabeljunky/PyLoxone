@@ -16,6 +16,6 @@ PLATFORMS = sorted({platform.value for platform, _ in INDEX})
 
 @pytest.mark.parametrize("platform", PLATFORMS)
 def test_platform_module_calls_build_control_entities(platform):
-    text = (PACKAGE / f"{platform}.py").read_text(encoding="utf-8")
+    text = (PACKAGE / "platforms" / f"{platform}.py").read_text(encoding="utf-8")
     assert "build_control_entities(" in text, f"{platform}.py does not call build_control_entities"
     assert f"Platform.{platform.upper()}" in text, f"{platform}.py does not pass Platform.{platform.upper()}"

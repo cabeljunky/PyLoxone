@@ -6,7 +6,8 @@ PyLoxone is a Home Assistant custom integration. The code lives in `custom_compo
 
 | Path | Content |
 |---|---|
-| `custom_components/loxone/` | The integration: one file per Home Assistant platform (`light.py`, `cover.py`, `climate.py`, …) with its setup and actions, `config_flow.py`, `miniserver.py`, `coordinator.py`, and the parts of the structure file that are no control (operating modes, Miniserver settings, heating period, statistics) |
+| `custom_components/loxone/` | The integration: `__init__.py` (entry setup), `config_flow.py`, `miniserver.py`, `coordinator.py`, the parts of the structure file that are no control (operating modes, Miniserver settings, heating period, statistics), and one stub per Home Assistant platform (`light.py`, `cover.py`, …), where Home Assistant looks for it, that re-exports `platforms/` |
+| `custom_components/loxone/platforms/` | The Home Assistant platforms, one module per platform: the setup from the control registry, the platform's actions and the entity classes several control types share |
 | `custom_components/loxone/controls/<type>/` | One package per control type of the structure file, named after it (`jalousie/`, `i_room_controller_v2/`, `audio_zone_v2/`, …): its registry entry (`__init__.py`), its entity classes (named after their platform: `cover.py`, `climate.py`, …) and its helpers. See [Adding a control type](adding-a-control-type.md) |
 | `tests/` | Offline test suite; runs the integration inside the Home Assistant test harness against the structure files in `tests/fixtures/`, no Miniserver needed. The tests of one control type are in `tests/controls/<type>/`, named like its package; tests of the integration and of several types are in `tests/` |
 | `blueprints/` | Home Assistant blueprints shipped with the integration |

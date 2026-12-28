@@ -9,7 +9,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _number(control: dict, ctx: SetupContext) -> list:
-    from ...number import LoxoneNumber
+    from ...platforms.number import LoxoneNumber
 
     return [LoxoneNumber(control)]
 

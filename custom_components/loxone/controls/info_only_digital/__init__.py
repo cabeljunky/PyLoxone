@@ -9,7 +9,7 @@ from ..base import ControlDef, SetupContext
 
 
 def _info_only_digital(control: dict, ctx: SetupContext) -> list:
-    from ...binary_sensor import LoxoneDigitalSensor
+    from ...platforms.binary_sensor import LoxoneDigitalSensor
 
     return [LoxoneDigitalSensor({**control, "type": "digital", "model": control.get("type")})]
 

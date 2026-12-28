@@ -103,7 +103,7 @@ def _presence_buttons(control: dict, ctx: SetupContext) -> list:
 
 
 def _presence(control: dict, ctx: SetupContext) -> list:
-    from ...binary_sensor import LoxoneDigitalSensor
+    from ...platforms.binary_sensor import LoxoneDigitalSensor
 
     # Motion (Detected / Clear): the device class presence would show Home / Away.
     sensor = LoxoneDigitalSensor(

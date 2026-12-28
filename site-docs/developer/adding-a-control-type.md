@@ -10,7 +10,7 @@ A package holds everything of its type:
 | `<platform>.py` | The entity classes, named after the Home Assistant platform (`cover.py`, `climate.py`, `sensor.py`, …) |
 | other modules | Helpers of the type (`actions.py`, `entities.py` for classes of several platforms, …) |
 
-The platform modules (`custom_components/loxone/<platform>.py`) only set up the platform and register its actions; generic entity classes that several types use stay there (`LoxoneSensor`, `LoxoneDigitalSensor`, `LoxoneNumber`, …). The tests of the type go to `tests/controls/<type>/`.
+The platform modules (`custom_components/loxone/platforms/<platform>.py`) only set up the platform and register its actions; generic entity classes that several types use stay there (`LoxoneSensor`, `LoxoneDigitalSensor`, `LoxoneNumber`, …). The tests of the type go to `tests/controls/<type>/`. Home Assistant itself loads a platform from `custom_components/loxone/<platform>.py`; those files are stubs that only re-export the setup of `platforms/<platform>.py` (`tests/test_contracts.py` checks it). A new platform needs both.
 
 Every control type of the Loxone structure that the integration supports is registered here. The steps below describe how a new type is added.
 
@@ -39,7 +39,7 @@ The overlap guard (`tests/test_controls_overlap.py`) and the package scan only s
         return [MyControlSensor(control)]
     ```
 
-    - Import the entity classes inside the factory, from the package (`from .sensor import ...`) or from a platform module (`from ...sensor import LoxoneSensor`). The platform modules and the integration package import `controls` at their top, so a module-level import of an entity module is circular. `tests/test_relative_imports.py` checks that every import resolves, also the lazy ones.
+    - Import the entity classes inside the factory, from the package (`from .sensor import ...`) or from a platform module (`from ...platforms.sensor import LoxoneSensor`). The platform modules and the integration package import `controls` at their top, so a module-level import of an entity module is circular. `tests/test_relative_imports.py` checks that every import resolves, also the lazy ones.
     - `control` is a copy with room and category names resolved. Do not change `ctx.loxconfig`; it is shared by all platforms.
     - `ctx` carries `hass`, `config_entry`, `miniserver`, `loxconfig` and `async_add_entities`.
     - A lookup over the whole structure that every control of the type needs (for example all Intercom devices) goes through `ctx.cached(key, compute)`. It is computed once per platform setup instead of once per control.
@@ -47,7 +47,7 @@ The overlap guard (`tests/test_controls_overlap.py`) and the package scan only s
 
 3. **Register the package.** Add it to the import block and to `MODULES` in `controls/__init__.py`, one line each, sorted.
 
-    If the platform module (for example `climate.py`) does not call `build_control_entities` yet, add the call in its `async_setup_entry`, next to the other entities:
+    If the platform module (for example `platforms/climate.py`) does not call `build_control_entities` yet, add the call in its `async_setup_entry`, next to the other entities:
 
     ```python
     entities.extend(

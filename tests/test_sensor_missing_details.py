@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from custom_components.loxone.sensor import LoxoneSensor
+from custom_components.loxone.platforms.sensor import LoxoneSensor
 
 
 @pytest.mark.parametrize("extra", [{}, {"details": {}}, {"details": None}])

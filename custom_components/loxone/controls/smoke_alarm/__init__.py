@@ -78,7 +78,7 @@ _DIAG = {"category": EntityCategory.DIAGNOSTIC}
 
 
 def _smoke(control: dict, ctx: SetupContext) -> list:
-    from ...binary_sensor import LoxoneDigitalSensor
+    from ...platforms.binary_sensor import LoxoneDigitalSensor
 
     return [LoxoneDigitalSensor({**control, "type": "smoke", "model": control.get("type")})]
 

@@ -1,5 +1,4 @@
 """Tests for Loxone sensor matching and device class detection."""
-import pytest
 
 from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
 from homeassistant.const import (
@@ -14,7 +13,7 @@ from homeassistant.const import (
     UnitOfVolumeFlowRate,
 )
 
-from custom_components.loxone.sensor import (
+from custom_components.loxone.platforms.sensor import (
     SENSOR_TYPES,
     UNAMBIGUOUS_UNITS,
     match_sensor_description,

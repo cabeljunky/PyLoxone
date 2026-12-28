@@ -11,7 +11,7 @@ from __future__ import annotations
 import asyncio
 from types import SimpleNamespace
 
-from custom_components.loxone import sensor as sensor_module
+import custom_components.loxone.platforms.sensor as sensor_module
 from custom_components.loxone.controls.meter.sensor import LoxoneMeterSensor
 
 

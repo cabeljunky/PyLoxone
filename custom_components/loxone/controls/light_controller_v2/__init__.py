@@ -36,7 +36,7 @@ _LOGGER = logging.getLogger(__name__)
 
 
 def _light_controller(control: dict, ctx: SetupContext) -> list:
-    from ...light import ColorPickerTypes, DimmerTypes, LoxoneLights
+    from ...platforms.light import ColorPickerTypes, DimmerTypes, LoxoneLights
     from ..color_picker_v2.light import LumiTech, RGBColorPicker, TunableWhiteLight
     from ..dimmer.light import EIBDimmer, LoxoneDimmer
     from .light import LoxoneLightControllerV2
@@ -152,7 +152,7 @@ MASTER_NAMES = {"masterValue": "Master brightness", "masterColor": "Master color
 
 def _master_lights(controller: dict, masters: dict[str, str], parent_names: dict, ctx: SetupContext) -> list:
     """The master brightness and colour as lights on the controller's device."""
-    from ...light import ColorPickerTypes
+    from ...platforms.light import ColorPickerTypes
     from ..color_picker_v2.light import LumiTech, RGBColorPicker, TunableWhiteLight
     from ..dimmer.light import LoxoneDimmer
 

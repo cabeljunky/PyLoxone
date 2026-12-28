@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from types import SimpleNamespace
 
-from custom_components.loxone.sensor import LoxoneNotificationsSensor
+from custom_components.loxone.platforms.sensor import LoxoneNotificationsSensor
 
 
 def test_notifications_sensor_name_is_spelled_correctly() -> None:

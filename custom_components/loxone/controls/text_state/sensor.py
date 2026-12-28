@@ -9,7 +9,7 @@ from typing import Any
 from ...helpers import get_or_create_device
 
 _LOGGER = logging.getLogger(__name__)
-from ...sensor import LoxoneTextSensor
+from ...platforms.sensor import LoxoneTextSensor
 
 # Home Assistant rejects a state longer than 255 characters.
 TEXT_STATE_MAX_LENGTH = 255

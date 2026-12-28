@@ -6,7 +6,7 @@ from homeassistant.components.sensor import SensorDeviceClass
 
 from custom_components.loxone.const import normalize_lox_format
 from custom_components.loxone.helpers import clean_unit
-from custom_components.loxone.sensor import LoxoneSensor
+from custom_components.loxone.platforms.sensor import LoxoneSensor
 
 
 @pytest.mark.parametrize(("fmt", "expected"), [

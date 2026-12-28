@@ -21,7 +21,7 @@ from pytest_homeassistant_custom_component.common import async_fire_time_changed
 
 from custom_components.loxone import connection_state_signal
 from custom_components.loxone.helpers import get_miniserver_type
-from custom_components.loxone.update import (
+from custom_components.loxone.platforms.update import (
     MINISERVER_UPDATE_TYPES,
     UPDATE_CHECK_URL,
     UPDATE_TYPE_BY_MINISERVER_TYPE,
@@ -364,7 +364,7 @@ class _PiecewiseSession:
 
 async def test_answer_arriving_in_pieces_is_read_completely(firmware):
     session = _PiecewiseSession(make_xml())
-    with patch("custom_components.loxone.update.async_get_clientsession", return_value=session):
+    with patch("custom_components.loxone.platforms.update.async_get_clientsession", return_value=session):
         state = await firmware.start()
 
     assert state.state == "off"
@@ -372,9 +372,9 @@ async def test_answer_arriving_in_pieces_is_read_completely(firmware):
 
 
 async def test_oversized_answer_is_refused(firmware, monkeypatch):
-    monkeypatch.setattr("custom_components.loxone.update.MAX_XML_BYTES", 100)
+    monkeypatch.setattr("custom_components.loxone.platforms.update.MAX_XML_BYTES", 100)
     session = _PiecewiseSession(make_xml())
-    with patch("custom_components.loxone.update.async_get_clientsession", return_value=session):
+    with patch("custom_components.loxone.platforms.update.async_get_clientsession", return_value=session):
         state = await firmware.start()
 
     assert state.state == "unknown"

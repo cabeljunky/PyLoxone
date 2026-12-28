@@ -4,7 +4,7 @@ for that device class, whatever Loxone spelling the format uses."""
 import pytest
 from homeassistant.components.sensor import DEVICE_CLASS_UNITS, SensorDeviceClass
 
-from custom_components.loxone.sensor import LoxoneSensor
+from custom_components.loxone.platforms.sensor import LoxoneSensor
 
 
 @pytest.mark.parametrize("fmt", ["%.0fLx", "%.0f lx", "%.0flux", "%.0f Lux", "%.0fLX"])

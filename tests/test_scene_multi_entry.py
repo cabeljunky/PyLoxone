@@ -2,7 +2,7 @@
 
 from types import SimpleNamespace
 
-from custom_components.loxone.scene import _belongs_to_entry
+from custom_components.loxone.platforms.scene import _belongs_to_entry
 
 
 def _light(entry_id):

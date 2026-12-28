@@ -75,7 +75,7 @@ def offline_firmware_check(enable_custom_integrations):
     it override this fixture and run the real check against a mocked answer.
     """
     with patch(
-        "custom_components.loxone.update.LoxoneFirmwareCoordinator._async_update_data",
+        "custom_components.loxone.platforms.update.LoxoneFirmwareCoordinator._async_update_data",
         new=AsyncMock(return_value=None),
     ):
         yield

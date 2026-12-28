@@ -14,11 +14,11 @@ import pytest
 from homeassistant.components.sensor import SensorDeviceClass, SensorStateClass
 from homeassistant.helpers.schema_config_entry_flow import SchemaFlowError
 
-from custom_components.loxone import sensor as sensor_module
+import custom_components.loxone.platforms.sensor as sensor_module
 from custom_components.loxone.config_flow import validate_loxone_setup
 from custom_components.loxone.const import CONF_SENSOR_KEYWORDS
 from custom_components.loxone.helpers import parse_sensor_keyword_rules
-from custom_components.loxone.sensor import (LoxoneSensor,
+from custom_components.loxone.platforms.sensor import (LoxoneSensor,
                                              build_custom_descriptions,
                                              match_sensor_description)
 

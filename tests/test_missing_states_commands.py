@@ -355,7 +355,7 @@ async def test_ac_control_settings():
 
 
 def test_ac_control_actions():
-    from custom_components.loxone.climate import AC_ACTIONS
+    from custom_components.loxone.platforms.climate import AC_ACTIONS
     from custom_components.loxone.controls.ac_control.climate import LoxoneAcControl
 
     ac = LoxoneAcControl.__new__(LoxoneAcControl)

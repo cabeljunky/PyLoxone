@@ -7,7 +7,7 @@ from homeassistant.const import PERCENTAGE, UnitOfEnergy, UnitOfVolume
 from homeassistant.helpers.entity import DeviceInfo
 
 from ...const import DOMAIN
-from ...sensor import LoxoneSensor
+from ...platforms.sensor import LoxoneSensor
 
 ENERGY_UNITS = frozenset(
     {UnitOfEnergy.WATT_HOUR, UnitOfEnergy.KILO_WATT_HOUR, UnitOfEnergy.MEGA_WATT_HOUR}

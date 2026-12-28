@@ -9,12 +9,12 @@ from ..base import ControlDef, SetupContext
 
 
 def _text_sensor(control: dict, ctx: SetupContext) -> list:
-    from ...sensor import LoxoneTextSensor
+    from ...platforms.sensor import LoxoneTextSensor
 
     return [LoxoneTextSensor(**control)]
 
 def _text(control: dict, ctx: SetupContext) -> list:
-    from ...text import LoxoneText
+    from ...platforms.text import LoxoneText
 
     return [LoxoneText(control)]
 

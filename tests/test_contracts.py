@@ -33,9 +33,9 @@ NOT_PLATFORMS = {
 
 
 def _platform_modules() -> set[str]:
-    """Module names under the integration that define ``async_setup_entry``."""
+    """Module names in ``platforms/`` that define ``async_setup_entry``."""
     found = set()
-    for path in INTEGRATION.glob("*.py"):
+    for path in (INTEGRATION / "platforms").glob("*.py"):
         if path.stem in NOT_PLATFORMS:
             continue
         tree = ast.parse(path.read_text())
@@ -154,3 +154,22 @@ def test_platform_module_imports(module, enable_custom_integrations, hass):
     import importlib
 
     importlib.import_module(f"custom_components.loxone.{module}")
+
+
+# What Home Assistant reads from a platform module.
+HA_PLATFORM_NAMES = ("async_setup_entry", "async_setup_platform", "async_unload_entry", "PARALLEL_UPDATES",
+                     "PLATFORM_SCHEMA", "SCAN_INTERVAL")
+
+
+@pytest.mark.parametrize("module", sorted(_platform_modules()))
+def test_root_platform_file_re_exports_its_platform_module(module, enable_custom_integrations, hass):
+    """Home Assistant loads ``custom_components/loxone/<platform>.py``: it must hand
+    on everything Home Assistant reads from ``platforms/<platform>.py``, and no more."""
+    import importlib
+
+    root = importlib.import_module(f"custom_components.loxone.{module}")
+    platform = importlib.import_module(f"custom_components.loxone.platforms.{module}")
+    for name in HA_PLATFORM_NAMES:
+        assert getattr(root, name, None) is getattr(platform, name, None), f"{module}.py: {name}"
+    tree = ast.parse((INTEGRATION / f"{module}.py").read_text())
+    assert all(isinstance(node, (ast.Expr, ast.ImportFrom)) for node in tree.body), f"{module}.py is no stub"

@@ -105,7 +105,7 @@ def _ventilation(control: dict, ctx: SetupContext) -> list:
 
 
 def _presence(control: dict, ctx: SetupContext) -> list:
-    from ...binary_sensor import LoxoneDigitalSensor
+    from ...platforms.binary_sensor import LoxoneDigitalSensor
 
     fan = control
     _write_device(fan)
@@ -126,7 +126,7 @@ def _presence(control: dict, ctx: SetupContext) -> list:
 
 
 def _sensors(control: dict, ctx: SetupContext) -> list:
-    from ...sensor import LoxoneSensor
+    from ...platforms.sensor import LoxoneSensor
 
     fan = control
     _write_device(fan)

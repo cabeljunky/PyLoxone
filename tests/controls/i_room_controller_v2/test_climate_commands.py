@@ -488,7 +488,7 @@ def test_temporary_temperature_rejects_invalid_values(temperature, duration):
 
 
 async def test_temporary_temperature_service_rejects_other_climates():
-    from custom_components.loxone.climate import _async_set_temporary_temperature
+    from custom_components.loxone.platforms.climate import _async_set_temporary_temperature
 
     other = LoxoneRoomController.__new__(LoxoneRoomController)
     other.entity_id = "climate.legacy"
@@ -498,7 +498,7 @@ async def test_temporary_temperature_service_rejects_other_climates():
 
 
 async def test_temporary_temperature_service_calls_the_entity(fixed_now):
-    from custom_components.loxone.climate import _async_set_temporary_temperature
+    from custom_components.loxone.platforms.climate import _async_set_temporary_temperature
 
     sent: list = []
     rc = _service_rc(sent, OperatingMode.AUTO_HEAT)

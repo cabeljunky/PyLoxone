@@ -6,7 +6,7 @@ import asyncio
 from types import SimpleNamespace
 
 from custom_components.loxone.const import LOXONE_PLATFORMS, Platform
-from custom_components.loxone.text import MAX_TEXT_LENGTH, LoxoneText
+from custom_components.loxone.platforms.text import MAX_TEXT_LENGTH, LoxoneText
 
 
 def _text() -> LoxoneText:

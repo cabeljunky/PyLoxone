@@ -12,14 +12,14 @@ from __future__ import annotations
 import asyncio
 from types import SimpleNamespace
 
-from custom_components.loxone.binary_sensor import LoxoneDigitalSensor
+from custom_components.loxone.platforms.binary_sensor import LoxoneDigitalSensor
 from homeassistant.const import STATE_OFF, STATE_ON
 from collections import OrderedDict
-from custom_components.loxone.button import LoxoneButton
+from custom_components.loxone.platforms.button import LoxoneButton
 from custom_components.loxone.controls.jalousie.cover import LoxoneJalousie
 from custom_components.loxone.controls.window.cover import LoxoneWindow
 from custom_components.loxone.controls.radio.select import LoxoneSelect
-from custom_components.loxone.sensor import LoxoneTextSensor
+from custom_components.loxone.platforms.sensor import LoxoneTextSensor
 from custom_components.loxone.controls.switch.switch import LoxoneSwitch
 from custom_components.loxone.controls.light_controller_v2.light import LoxoneLightControllerV2
 
