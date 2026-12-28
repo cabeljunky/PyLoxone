@@ -5,7 +5,7 @@ sensor and one position sensor per contact it feeds (a connected device of
 the monitor), plus its counter sensors. A contact that an earlier monitor lists is fed by
 that monitor (see window_monitor.contacts_fed_by).
 
-The entity classes stay in binary_sensor.py, sensor.py and window_monitor.py;
+The entity classes are in binary_sensor.py, sensor.py and entities.py;
 the factories import them lazily. A failing monitor is logged and skipped by
 the registry (``build_control_entities``).
 """

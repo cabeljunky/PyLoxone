@@ -1,13 +1,15 @@
-"""Entity classes, moved from select.py."""
+"""Radio: the select of the outputs (LoxoneSelect) and its option maps."""
 
 from __future__ import annotations
 
 import logging
+
 from homeassistant.components.select import SelectEntity
 from homeassistant.exceptions import HomeAssistantError
+
 from ...const import SENDDOMAIN
-from ..base import ControlEntity
 from ...helpers import parse_control_lock
+from ..base import ControlEntity
 
 _LOGGER = logging.getLogger(__name__)
 

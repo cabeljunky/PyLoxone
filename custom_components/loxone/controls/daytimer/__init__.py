@@ -371,7 +371,7 @@ class ScheduleCalendar(ControlEntity, CalendarEntity):
     """A calendar "Schedule" of a control: its entries as events.
 
     Shared by the schedules (``DaytimerCalendar``) and the alarm clocks
-    (``alarm_clock.py``). An event title starts with the name of the
+    (``controls/alarm_clock/``). An event title starts with the name of the
     control, e.g. "Office Heating and Cooling: Comfort temperature", so the
     events of all calendars can be told apart. Subclasses give
     ``_events(first, after_last)``.

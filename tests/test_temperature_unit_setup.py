@@ -2,7 +2,7 @@
 
 A Miniserver set to Fahrenheit sends a bare degree sign in the format string of
 its room controllers (``%.1f °``). The unit then comes from ``msInfo.tempUnit``,
-which the control factories in ``controls/hvac.py`` hand to the entities.
+which the control factories in ``controls/i_room_controller*/`` and ``controls/ac_control/`` hand to the entities.
 """
 
 from __future__ import annotations

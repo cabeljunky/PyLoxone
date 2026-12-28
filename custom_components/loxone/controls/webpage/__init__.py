@@ -3,7 +3,7 @@
 Webpage (spec V17, "Webpage"): the low and high resolution URLs are fixed
 details. The entity state is the URL, the HD URL is an attribute.
 
-The upstream module also had the Tracker; dev has its own in tracker.py.
+The Tracker has its own package (controls/tracker/).
 """
 
 from __future__ import annotations

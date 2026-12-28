@@ -1,9 +1,10 @@
-"""Entity classes, moved from alarm_control_panel.py."""
+"""Alarm: the alarm control panel (LoxoneAlarm)."""
 
 from __future__ import annotations
 
 from homeassistant.components.alarm_control_panel import AlarmControlPanelEntity, AlarmControlPanelState
 from homeassistant.components.alarm_control_panel.const import AlarmControlPanelEntityFeature, CodeFormat
+
 from ... import LoxoneEntity
 from ...const import SECUREDSENDDOMAIN, SENDDOMAIN
 from ...helpers import get_or_create_device

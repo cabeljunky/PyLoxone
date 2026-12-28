@@ -1,15 +1,16 @@
-"""Entity classes, moved from climate.py."""
+"""IRoomController (V1): the climate entity (LoxoneRoomController)."""
 
 from __future__ import annotations
 
 import logging
 from abc import ABC
+
 from homeassistant.components.climate import ClimateEntity
 from homeassistant.components.climate.const import ClimateEntityFeature, HVACAction, HVACMode
+
 from ... import LoxoneEntity
 from ...const import CONF_HVAC_AUTO_MODE, SENDDOMAIN
-from ...helpers import get_or_create_device, temperature_unit_from_format
-from ...helpers import _celsius_to
+from ...helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
 
 _LOGGER = logging.getLogger(__name__)
 

@@ -1,4 +1,4 @@
-"""AudioZoneV2 Loudness: a switch on the Audioserver over PyLoxone-Audio (audio.py).
+"""AudioZoneV2 Loudness: a switch on the Audioserver over PyLoxone-Audio (audioserver.py).
 
 The Audioserver is not contacted: the request of the library is replaced.
 """

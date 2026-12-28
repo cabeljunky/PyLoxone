@@ -1,10 +1,12 @@
-"""Entity classes, moved from switch.py."""
+"""LightControllerV2: the presence detection switch (LoxoneLightPresenceSwitch)."""
 
 from __future__ import annotations
 
 from functools import cached_property
 from typing import Any
+
 from homeassistant.const import EntityCategory
+
 from ...const import SENDDOMAIN
 from ..switch.switch import LoxoneSwitch
 

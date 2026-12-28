@@ -1,9 +1,10 @@
-"""Entity classes, moved from switch.py."""
+"""Switch: the switch entity (LoxoneSwitch), also the base of the switches of sub-controls."""
 
 from __future__ import annotations
 
 from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import STATE_UNKNOWN
+
 from ...const import SENDDOMAIN
 from ..base import ControlEntity
 

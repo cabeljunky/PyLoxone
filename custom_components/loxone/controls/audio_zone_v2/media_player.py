@@ -1,37 +1,49 @@
-"""Entity classes, moved from media_player.py."""
+"""AudioZoneV2: the media player (LoxoneAudioZoneV2, on PyLoxone-Audio; the Miniserver part is _MiniserverAudioZone)."""
 
 from __future__ import annotations
 
-from typing import TYPE_CHECKING
-
 import asyncio
+import logging
 from contextlib import asynccontextmanager
 from dataclasses import replace
 from hashlib import sha256
-import logging
-from typing import Any
+from typing import TYPE_CHECKING, Any
 from urllib.parse import quote
 from uuid import uuid4
+
 from aiohttp import ClientError
-from pyloxone_audio import selection as audio_selection
-from pyloxone_audio.native import AudioCommandError, AudioRepeatMode, audio_mode_supported, audio_player_id
-from homeassistant.components.media_player import BrowseError, BrowseMedia, MediaPlayerDeviceClass, MediaPlayerEntity, MediaPlayerEntityFeature, MediaPlayerState, MediaType, RepeatMode, SearchError, SearchMedia, SearchMediaQuery
+from homeassistant.components.media_player import (
+    BrowseError,
+    BrowseMedia,
+    MediaPlayerDeviceClass,
+    MediaPlayerEntity,
+    MediaPlayerEntityFeature,
+    MediaPlayerState,
+    MediaType,
+    RepeatMode,
+    SearchError,
+    SearchMedia,
+    SearchMediaQuery,
+)
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.exceptions import HomeAssistantError, ServiceValidationError
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.event import async_call_later
 from homeassistant.util import dt as dt_util
+from pyloxone_audio import selection as audio_selection
+from pyloxone_audio.native import AudioCommandError, AudioRepeatMode, audio_mode_supported, audio_player_id
+
 from ... import LoxoneEntity
+from ...const import DEFAULT_AUDIO_ZONE_V2_PLAY_STATE, DOMAIN, SENDDOMAIN
+from ...helpers import get_or_create_device
 from . import announcement as audio_announcement
 from . import sources as audio_sources
-from .audioserver import AudioMetadataCoordinator, AudioServerCommands, zone_audio
 from .artwork import decoded_cover, music_placeholder
+from .audioserver import AudioMetadataCoordinator, AudioServerCommands, zone_audio
 from .catalogue import BROWSE_ARTWORK, AudioCatalogue, CatalogueTarget
 from .models import to_ha_browse, to_ha_search
 from .radio import RADIO_MEDIA_TYPE
-from ...const import DEFAULT_AUDIO_ZONE_V2_PLAY_STATE, DOMAIN, SENDDOMAIN
-from ...helpers import get_or_create_device
 from .spotify_continuity import async_restore_dispatch_fences, spotify_room_uncertain
 
 _LOGGER = logging.getLogger(__name__)

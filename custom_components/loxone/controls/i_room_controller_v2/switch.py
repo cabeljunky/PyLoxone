@@ -1,11 +1,13 @@
-"""Entity classes, moved from switch.py."""
+"""IRoomControllerV2: the override switch (LoxoneRoomControllerOverride)."""
 
 from __future__ import annotations
 
-from functools import cached_property
 import json
+from functools import cached_property
+
 from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import EntityCategory
+
 from ... import LoxoneEntity
 from ...const import SENDDOMAIN
 from ...helpers import get_or_create_device

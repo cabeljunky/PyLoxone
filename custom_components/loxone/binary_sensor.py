@@ -28,7 +28,7 @@ DEFAULT_NAME = "Loxone Binary Sensor"
 
 LOXONE_DEVICE_CLASS_MAP: dict[str, BinarySensorDeviceClass] = {
     # Presence inputs (Ventilation, ...). The PresenceDetector block asks for
-    # "motion" itself (see controls/basic.py).
+    # "motion" itself (see controls/presence_detector/).
     "presence": BinarySensorDeviceClass.PRESENCE,
     "smoke": BinarySensorDeviceClass.SMOKE,
 }

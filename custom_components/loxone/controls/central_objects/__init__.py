@@ -15,9 +15,9 @@ all members:
 CentralWindow's ``moveToPosition``, ``open/[on/off]``, ``close/[on/off]``,
 ``toggle`` and ``protection`` are not exposed. CentralPresence has no
 documented command and gets no entities. CentralLightController is in
-central.py. The buttons name the members (attribute ``members``); the
+light_controller.py. The buttons name the members (attribute ``members``); the
 members' devices are put below the central object's device after setup
-(``central_members.py``).
+(``members.py``).
 """
 
 from __future__ import annotations

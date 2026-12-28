@@ -1,4 +1,4 @@
-"""Entity classes, moved from switch.py."""
+"""Intercom (V1): the switches of its sub-controls (LoxoneIntercomSubControl)."""
 
 from __future__ import annotations
 

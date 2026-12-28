@@ -1,0 +1,674 @@
+{
+ "cats": {
+  "6361743a-0108-96d6-ffff-f72746361743000008": {
+   "name": "Comfort"
+  },
+  "6361743a-010c-9657-ffff-7796361743a4000012": {
+   "name": "Energy"
+  },
+  "6361743a-0111-9657-ffff-7796361743a4000017": {
+   "name": "Energy"
+  },
+  "6361743a-0115-96d6-ffff-f72746361743000021": {
+   "name": "Comfort"
+  },
+  "6361743a-0119-9657-ffff-7796361743a4000025": {
+   "name": "Energy"
+  },
+  "6361743a-0120-9657-ffff-7796361743a4000032": {
+   "name": "Energy"
+  },
+  "6361743a-0125-96d6-ffff-f72746361743000037": {
+   "name": "Comfort"
+  },
+  "6361743a-013d-96d6-ffff-f72746361743000061": {
+   "name": "Comfort"
+  },
+  "6361743a-0144-96d6-ffff-f72746361743000068": {
+   "name": "Comfort"
+  },
+  "6361743a-014b-9637-ffff-269747963617000075": {
+   "name": "Security"
+  },
+  "6361743a-0151-9637-ffff-269747963617000081": {
+   "name": "Security"
+  },
+  "6361743a-0156-96d6-ffff-f72746361743000086": {
+   "name": "Comfort"
+  },
+  "6361743a-015c-9637-ffff-269747963617000092": {
+   "name": "Security"
+  },
+  "6361743a-0160-9637-ffff-269747963617000096": {
+   "name": "Security"
+  },
+  "6361743a-0164-9637-ffff-269747963617000100": {
+   "name": "Security"
+  },
+  "6361743a-0169-96d6-ffff-f72746361743000105": {
+   "name": "Comfort"
+  },
+  "6361743a-016d-96d6-ffff-f72746361743000109": {
+   "name": "Comfort"
+  },
+  "6361743a-0171-96f7-ffff-36361743a446000113": {
+   "name": "Doors"
+  },
+  "6361743a-017a-96f7-ffff-36361743a446000122": {
+   "name": "Doors"
+  },
+  "6361743a-017e-96f7-ffff-36361743a446000126": {
+   "name": "Doors"
+  },
+  "6361743a-0182-96d6-ffff-f72746361743000130": {
+   "name": "Comfort"
+  },
+  "6361743a-019e-96d6-ffff-f72746361743000158": {
+   "name": "Comfort"
+  },
+  "6361743a-01a2-96d6-ffff-f72746361743000162": {
+   "name": "Comfort"
+  },
+  "6361743a-01a6-9637-ffff-269747963617000166": {
+   "name": "Security"
+  },
+  "6361743a-01ab-96d6-ffff-f72746361743000171": {
+   "name": "Comfort"
+  },
+  "6361743a-01b5-96d6-ffff-f72746361743000181": {
+   "name": "Comfort"
+  }
+ },
+ "controls": {
+  "5bec0000-0001-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "AalSmartAlarm 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "alarmCause": "5bec0000-0001-4000-ffff000000000100",
+    "alarmLevel": "5bec0000-0001-4000-ffff000000000101",
+    "disableEndTime": "5bec0000-0001-4000-ffff000000000102",
+    "isLeaveActive": "5bec0000-0001-4000-ffff000000000103",
+    "isLocked": "5bec0000-0001-4000-ffff000000000104"
+   },
+   "type": "AalSmartAlarm",
+   "uuidAction": "5bec0000-0001-4000-ffff000000000000"
+  },
+  "5bec0000-0002-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "AlarmChain 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "activeAlarmText": "5bec0000-0002-4000-ffff000000000100",
+    "activeAlarmType": "5bec0000-0002-4000-ffff000000000101",
+    "iterationCount": "5bec0000-0002-4000-ffff000000000102",
+    "nextAlarmLevelAt": "5bec0000-0002-4000-ffff000000000103",
+    "nextAlarmText": "5bec0000-0002-4000-ffff000000000104"
+   },
+   "type": "AlarmChain",
+   "uuidAction": "5bec0000-0002-4000-ffff000000000000"
+  },
+  "5bec0000-0003-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "clientType": 1
+   },
+   "name": "AudioZone 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "alarmVolume": "5bec0000-0003-4000-ffff000000000100",
+    "bellVolume": "5bec0000-0003-4000-ffff000000000101",
+    "buzzerVolume": "5bec0000-0003-4000-ffff000000000102",
+    "clientState": "5bec0000-0003-4000-ffff000000000103",
+    "defaultVolume": "5bec0000-0003-4000-ffff000000000104",
+    "enableAirPlay": "5bec0000-0003-4000-ffff000000000105",
+    "enableSpotifyConnect": "5bec0000-0003-4000-ffff000000000106",
+    "equalizerSettings": "5bec0000-0003-4000-ffff000000000107",
+    "mastervolume": "5bec0000-0003-4000-ffff000000000108",
+    "maxVolume": "5bec0000-0003-4000-ffff000000000109",
+    "playState": "5bec0000-0003-4000-ffff00000000010a",
+    "power": "5bec0000-0003-4000-ffff00000000010b",
+    "serverState": "5bec0000-0003-4000-ffff00000000010c",
+    "shuffle": "5bec0000-0003-4000-ffff00000000010d",
+    "ttsVolume": "5bec0000-0003-4000-ffff00000000010e",
+    "volume": "5bec0000-0003-4000-ffff00000000010f",
+    "volumeStep": "5bec0000-0003-4000-ffff000000000110"
+   },
+   "type": "AudioZone",
+   "uuidAction": "5bec0000-0003-4000-ffff000000000000"
+  },
+  "5bec0000-0004-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "chargerType": 1,
+    "limitAllowed": false
+   },
+   "name": "CarCharger 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "chargeDuration": "5bec0000-0004-4000-ffff000000000100",
+    "charging": "5bec0000-0004-4000-ffff000000000101",
+    "chargingFinished": "5bec0000-0004-4000-ffff000000000102",
+    "connected": "5bec0000-0004-4000-ffff000000000103",
+    "currentLimit": "5bec0000-0004-4000-ffff000000000104",
+    "currentProfile": "5bec0000-0004-4000-ffff000000000105",
+    "energySession": "5bec0000-0004-4000-ffff000000000106",
+    "limitMode": "5bec0000-0004-4000-ffff000000000107",
+    "maxLimit": "5bec0000-0004-4000-ffff000000000108",
+    "minLimit": "5bec0000-0004-4000-ffff000000000109",
+    "power": "5bec0000-0004-4000-ffff00000000010a",
+    "profiles": "5bec0000-0004-4000-ffff00000000010b",
+    "showLoadManagement": "5bec0000-0004-4000-ffff00000000010c",
+    "status": "5bec0000-0004-4000-ffff00000000010d"
+   },
+   "type": "CarCharger",
+   "uuidAction": "5bec0000-0004-4000-ffff000000000000"
+  },
+  "5bec0000-0005-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "defaultRating": 2,
+   "details": {
+    "loads": [
+     {
+      "id": 0,
+      "minOnTime": 600,
+      "name": "Boiler"
+     },
+     {
+      "id": 1,
+      "minOnTime": 0,
+      "name": ""
+     }
+    ]
+   },
+   "isFavorite": false,
+   "isSecured": false,
+   "name": "EnergyManager 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "currentBat": "5bec0000-0005-4000-ffff000000000101",
+    "currentPower": "5bec0000-0005-4000-ffff000000000100",
+    "loads": "5bec0000-0005-4000-ffff000000000102"
+   },
+   "type": "EnergyManager",
+   "uuidAction": "5bec0000-0005-4000-ffff000000000000"
+  },
+  "5bec0000-0006-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "Fronius 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "batteryCurr": "5bec0000-0006-4000-ffff000000000100",
+    "earningsDay": "5bec0000-0006-4000-ffff000000000101",
+    "generatorType": "5bec0000-0006-4000-ffff000000000102",
+    "gridCurr": "5bec0000-0006-4000-ffff000000000103",
+    "online": "5bec0000-0006-4000-ffff000000000104",
+    "prodCurr": "5bec0000-0006-4000-ffff000000000105",
+    "prodCurrDay": "5bec0000-0006-4000-ffff000000000106",
+    "prodTotal": "5bec0000-0006-4000-ffff000000000107",
+    "stateOfCharge": "5bec0000-0006-4000-ffff000000000108"
+   },
+   "type": "Fronius",
+   "uuidAction": "5bec0000-0006-4000-ffff000000000000"
+  },
+  "5bec0000-0007-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "Heatmixer 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "tempActual": "5bec0000-0007-4000-ffff000000000100",
+    "tempTarget": "5bec0000-0007-4000-ffff000000000101"
+   },
+   "type": "Heatmixer",
+   "uuidAction": "5bec0000-0007-4000-ffff000000000000"
+  },
+  "5bec0000-0008-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "Hourcounter 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "active": "5bec0000-0008-4000-ffff000000000100",
+    "lastActivation": "5bec0000-0008-4000-ffff000000000101",
+    "maintenanceInterval": "5bec0000-0008-4000-ffff000000000102",
+    "overdue": "5bec0000-0008-4000-ffff000000000103",
+    "overdueSince": "5bec0000-0008-4000-ffff000000000104",
+    "remaining": "5bec0000-0008-4000-ffff000000000105",
+    "stateUnit": "5bec0000-0008-4000-ffff000000000106",
+    "total": "5bec0000-0008-4000-ffff000000000107"
+   },
+   "type": "Hourcounter",
+   "uuidAction": "5bec0000-0008-4000-ffff000000000000"
+  },
+  "5bec0000-0009-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "defaultRating": 2,
+   "details": {
+    "text": {
+     "off": "OFF",
+     "on": "ON"
+    }
+   },
+   "isFavorite": false,
+   "isSecured": false,
+   "name": "InfoOnlyDigital 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "active": "5bec0000-0009-4000-ffff000000000100",
+    "values": "5bec0000-0009-4000-ffff000000000101"
+   },
+   "type": "InfoOnlyDigital",
+   "uuidAction": "5bec0000-0009-4000-ffff000000000000"
+  },
+  "5bec0000-000a-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "Intercom 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "bell": "5bec0000-000a-4000-ffff000000000100",
+    "lastBellEvents": "5bec0000-000a-4000-ffff000000000101",
+    "lastBellTimestamp": "5bec0000-000a-4000-ffff000000000102",
+    "version": "5bec0000-000a-4000-ffff000000000103"
+   },
+   "type": "Intercom",
+   "uuidAction": "5bec0000-000a-4000-ffff000000000000"
+  },
+  "5bec0000-000b-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "Irrigation 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "currentZone": "5bec0000-000b-4000-ffff000000000100",
+    "expectedPrecipitation": "5bec0000-000b-4000-ffff000000000101",
+    "maxExpectedPrecipitation": "5bec0000-000b-4000-ffff000000000102",
+    "rainActive": "5bec0000-000b-4000-ffff000000000103",
+    "rainTime": "5bec0000-000b-4000-ffff000000000104",
+    "zones": "5bec0000-000b-4000-ffff000000000105"
+   },
+   "type": "Irrigation",
+   "uuidAction": "5bec0000-000b-4000-ffff000000000000"
+  },
+  "5bec0000-000c-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "LightController 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "activeScene": "5bec0000-000c-4000-ffff000000000100",
+    "sceneList": "5bec0000-000c-4000-ffff000000000101"
+   },
+   "subControls": {
+    "5bec0000-000c-4000-ffff000000000200": {
+     "details": {
+      "pickerType": "Lumitech"
+     },
+     "name": "Stripe",
+     "states": {
+      "color": "5bec0000-000c-4000-ffff000000000300",
+      "favorites": "5bec0000-000c-4000-ffff000000000301"
+     },
+     "type": "ColorPicker",
+     "uuidAction": "5bec0000-000c-4000-ffff000000000200"
+    }
+   },
+   "type": "LightController",
+   "uuidAction": "5bec0000-000c-4000-ffff000000000000"
+  },
+  "5bec0000-000d-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {},
+   "name": "MailBox 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "disableEndTime": "5bec0000-000d-4000-ffff000000000100",
+    "mailReceived": "5bec0000-000d-4000-ffff000000000101",
+    "notificationsDisabledInput": "5bec0000-000d-4000-ffff000000000102",
+    "packetReceived": "5bec0000-000d-4000-ffff000000000103"
+   },
+   "type": "MailBox",
+   "uuidAction": "5bec0000-000d-4000-ffff000000000000"
+  },
+  "5bec0000-000e-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "customName1": "pH",
+    "customUnit1": "pH",
+    "filterBounds": {
+     "max": 7200,
+     "min": 60
+    },
+    "hasCooling": false,
+    "hasCover": true,
+    "hasCustom1": true,
+    "hasCustom2": false,
+    "hasHeating": true,
+    "swimmingMachineType": 2,
+    "waterLevelUnit": "cm"
+   },
+   "name": "PoolController 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "backwashTime": "5bec0000-000e-4000-ffff000000000100",
+    "circulateTime": "5bec0000-000e-4000-ffff000000000101",
+    "coolingApproved": "5bec0000-000e-4000-ffff000000000102",
+    "coverClosing": "5bec0000-000e-4000-ffff000000000103",
+    "coverOpening": "5bec0000-000e-4000-ffff000000000104",
+    "coverPosition": "5bec0000-000e-4000-ffff000000000105",
+    "currentCycle": "5bec0000-000e-4000-ffff000000000106",
+    "currentOpMode": "5bec0000-000e-4000-ffff000000000107",
+    "currentTempMode": "5bec0000-000e-4000-ffff000000000108",
+    "custom1": "5bec0000-000e-4000-ffff000000000109",
+    "custom2": "5bec0000-000e-4000-ffff00000000010a",
+    "cycleAbortable": "5bec0000-000e-4000-ffff00000000010b",
+    "delayTime": "5bec0000-000e-4000-ffff00000000010c",
+    "drainTime": "5bec0000-000e-4000-ffff00000000010d",
+    "drainValve": "5bec0000-000e-4000-ffff00000000010e",
+    "ecoActive": "5bec0000-000e-4000-ffff00000000010f",
+    "error": "5bec0000-000e-4000-ffff000000000110",
+    "filterTime": "5bec0000-000e-4000-ffff000000000111",
+    "heatingApproved": "5bec0000-000e-4000-ffff000000000112",
+    "pump": "5bec0000-000e-4000-ffff000000000113",
+    "remainingTime": "5bec0000-000e-4000-ffff000000000114",
+    "rinseTime": "5bec0000-000e-4000-ffff000000000115",
+    "swimmingMachine": "5bec0000-000e-4000-ffff000000000116",
+    "tempActual": "5bec0000-000e-4000-ffff000000000117",
+    "tempModeCycleActive": "5bec0000-000e-4000-ffff000000000118",
+    "tempTarget": "5bec0000-000e-4000-ffff000000000119",
+    "valvePosition": "5bec0000-000e-4000-ffff00000000011a",
+    "waterLevel": "5bec0000-000e-4000-ffff00000000011b"
+   },
+   "type": "PoolController",
+   "uuidAction": "5bec0000-000e-4000-ffff000000000000"
+  },
+  "5bec0000-000f-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "modeList": {
+     "1": {
+      "name": "Watch TV",
+      "usedButtons": []
+     },
+     "2": {
+      "name": "Radio"
+     }
+    }
+   },
+   "name": "Remote 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "active": "5bec0000-000f-4000-ffff000000000100",
+    "mode": "5bec0000-000f-4000-ffff000000000101",
+    "timeout": "5bec0000-000f-4000-ffff000000000102"
+   },
+   "type": "Remote",
+   "uuidAction": "5bec0000-000f-4000-ffff000000000000"
+  },
+  "5bec0000-0010-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "hasDoorSensor": false,
+    "hasVaporizer": false
+   },
+   "name": "Sauna 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "active": "5bec0000-0010-4000-ffff000000000100",
+    "doorClosed": "5bec0000-0010-4000-ffff000000000101",
+    "drying": "5bec0000-0010-4000-ffff000000000102",
+    "error": "5bec0000-0010-4000-ffff000000000103",
+    "fan": "5bec0000-0010-4000-ffff000000000104",
+    "humidityActual": "5bec0000-0010-4000-ffff000000000105",
+    "humidityTarget": "5bec0000-0010-4000-ffff000000000106",
+    "lessWater": "5bec0000-0010-4000-ffff000000000107",
+    "mode": "5bec0000-0010-4000-ffff000000000108",
+    "power": "5bec0000-0010-4000-ffff000000000109",
+    "presence": "5bec0000-0010-4000-ffff00000000010a",
+    "saunaError": "5bec0000-0010-4000-ffff00000000010b",
+    "tempActual": "5bec0000-0010-4000-ffff00000000010c",
+    "tempBench": "5bec0000-0010-4000-ffff00000000010d",
+    "tempTarget": "5bec0000-0010-4000-ffff00000000010e",
+    "timer": "5bec0000-0010-4000-ffff00000000010f",
+    "timerTotal": "5bec0000-0010-4000-ffff000000000110"
+   },
+   "type": "Sauna",
+   "uuidAction": "5bec0000-0010-4000-ffff000000000000"
+  },
+  "5bec0000-0011-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "hasDoorSensor": true,
+    "hasVaporizer": true
+   },
+   "name": "SaunaVapor 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "active": "5bec0000-0011-4000-ffff000000000100",
+    "doorClosed": "5bec0000-0011-4000-ffff000000000101",
+    "drying": "5bec0000-0011-4000-ffff000000000102",
+    "error": "5bec0000-0011-4000-ffff000000000103",
+    "fan": "5bec0000-0011-4000-ffff000000000104",
+    "humidityActual": "5bec0000-0011-4000-ffff000000000105",
+    "humidityTarget": "5bec0000-0011-4000-ffff000000000106",
+    "lessWater": "5bec0000-0011-4000-ffff000000000107",
+    "mode": "5bec0000-0011-4000-ffff000000000108",
+    "power": "5bec0000-0011-4000-ffff000000000109",
+    "presence": "5bec0000-0011-4000-ffff00000000010a",
+    "saunaError": "5bec0000-0011-4000-ffff00000000010b",
+    "tempActual": "5bec0000-0011-4000-ffff00000000010c",
+    "tempBench": "5bec0000-0011-4000-ffff00000000010d",
+    "tempTarget": "5bec0000-0011-4000-ffff00000000010e",
+    "timer": "5bec0000-0011-4000-ffff00000000010f",
+    "timerTotal": "5bec0000-0011-4000-ffff000000000110"
+   },
+   "type": "SaunaVapor",
+   "uuidAction": "5bec0000-0011-4000-ffff000000000000"
+  },
+  "5bec0000-0012-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "sequences": [
+     {
+      "id": 4,
+      "name": "Gustav"
+     },
+     {
+      "id": 8,
+      "name": "Karl"
+     }
+    ]
+   },
+   "name": "Sequential 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "activeSequence": "5bec0000-0012-4000-ffff000000000100"
+   },
+   "type": "Sequential",
+   "uuidAction": "5bec0000-0012-4000-ffff000000000000"
+  },
+  "5bec0000-0013-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "buffers": [
+     {
+      "name": "Hot water"
+     },
+     {
+      "name": ""
+     }
+    ]
+   },
+   "name": "SolarPumpController 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "bufferState0": "5bec0000-0013-4000-ffff000000000100",
+    "bufferState1": "5bec0000-0013-4000-ffff000000000101",
+    "bufferTemp0": "5bec0000-0013-4000-ffff000000000102",
+    "bufferTemp1": "5bec0000-0013-4000-ffff000000000103",
+    "collectorTemp": "5bec0000-0013-4000-ffff000000000104",
+    "heatOverload": "5bec0000-0013-4000-ffff000000000105",
+    "logicOverride": "5bec0000-0013-4000-ffff000000000106"
+   },
+   "type": "SolarPumpController",
+   "uuidAction": "5bec0000-0013-4000-ffff000000000000"
+  },
+  "5bec0000-0014-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "inputs": [
+     {
+      "name": "Window kitchen",
+      "room": "r1"
+     },
+     {
+      "name": "Window bath",
+      "room": "r2"
+     }
+    ],
+    "status": {
+     "0": {
+      "id": 0,
+      "name": "Open",
+      "prio": 0
+     },
+     "1": {
+      "id": 1,
+      "name": "Closed",
+      "prio": 1
+     }
+    }
+   },
+   "name": "StatusMonitor 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "inputStates": "5bec0000-0014-4000-ffff000000000100",
+    "numDef": "5bec0000-0014-4000-ffff000000000101",
+    "numState0": "5bec0000-0014-4000-ffff000000000102",
+    "numState1": "5bec0000-0014-4000-ffff000000000103"
+   },
+   "type": "StatusMonitor",
+   "uuidAction": "5bec0000-0014-4000-ffff000000000000"
+  },
+  "5bec0000-0015-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "format": "%.1f°",
+    "max": 5,
+    "min": -5,
+    "step": 0.5
+   },
+   "name": "UpDownAnalog 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "error": "5bec0000-0015-4000-ffff000000000100",
+    "value": "5bec0000-0015-4000-ffff000000000101"
+   },
+   "type": "UpDownAnalog",
+   "uuidAction": "5bec0000-0015-4000-ffff000000000000"
+  },
+  "5bec0000-0016-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "format": "%.1f°",
+    "max": 5,
+    "min": -5,
+    "step": 0.5
+   },
+   "name": "LeftRightAnalog 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "error": "5bec0000-0016-4000-ffff000000000100",
+    "value": "5bec0000-0016-4000-ffff000000000101"
+   },
+   "type": "LeftRightAnalog",
+   "uuidAction": "5bec0000-0016-4000-ffff000000000000"
+  },
+  "5bec0000-0017-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "connectedInputs": 8,
+    "connectedParameters": 4,
+    "deviceUUID": "dev-1"
+   },
+   "name": "WallDisplayController 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {
+    "alarmVolume": "5bec0000-0017-4000-ffff000000000100",
+    "ambientMode": "5bec0000-0017-4000-ffff000000000101",
+    "ambientModeReactivation": "5bec0000-0017-4000-ffff000000000102",
+    "areInputsDisabled": "5bec0000-0017-4000-ffff000000000103",
+    "backgroundImage": "5bec0000-0017-4000-ffff000000000104",
+    "bellVolume": "5bec0000-0017-4000-ffff000000000105",
+    "defaultSpeakerVolume": "5bec0000-0017-4000-ffff000000000106",
+    "headerStyle": "5bec0000-0017-4000-ffff000000000107",
+    "isDoNotDisturbActive": "5bec0000-0017-4000-ffff000000000108",
+    "isInEco": "5bec0000-0017-4000-ffff000000000109",
+    "isInNightMode": "5bec0000-0017-4000-ffff00000000010a",
+    "lightMode": "5bec0000-0017-4000-ffff00000000010b",
+    "manualBrightness": "5bec0000-0017-4000-ffff00000000010c",
+    "screensaver": "5bec0000-0017-4000-ffff00000000010d",
+    "screensaverBrightness": "5bec0000-0017-4000-ffff00000000010e",
+    "useAutoBrightness": "5bec0000-0017-4000-ffff00000000010f"
+   },
+   "type": "WallDisplayController",
+   "uuidAction": "5bec0000-0017-4000-ffff000000000000"
+  },
+  "5bec0000-0018-4000-ffff000000000000": {
+   "cat": "6361743a-0108-96d6-ffff-f72746361743000008",
+   "details": {
+    "url": "http://cam/low",
+    "urlHd": "http://cam/hd"
+   },
+   "name": "Webpage 1",
+   "room": "726f6f6d-0101-9617-ffff-c6f7572726f6000001",
+   "states": {},
+   "type": "Webpage",
+   "uuidAction": "5bec0000-0018-4000-ffff000000000000"
+  }
+ },
+ "globalStates": {
+  "notifications": "4d53676c-616c-6c4e-ffff-4e4f474c31303041"
+ },
+ "msInfo": {
+  "firmware": "7.1.0",
+  "isOAuth": false,
+  "mac": "40:2B:0C:11:22:33",
+  "miniserverType": 2,
+  "msName": "PyLoxone Test Miniserver",
+  "serialNr": "TEST-SERIAL-0001"
+ },
+ "rooms": {
+  "726f6f6d-0101-9617-ffff-c6f7572726f6000001": {
+   "name": "Parlour"
+  },
+  "726f6f6d-0102-9666-ffff-96365726f6f6000002": {
+   "name": "Office"
+  },
+  "726f6f6d-0103-9697-ffff-368656e726f6000003": {
+   "name": "Kitchen"
+  },
+  "726f6f6d-0104-9656-ffff-26f6f6d726f6000004": {
+   "name": "Bedroom"
+  },
+  "726f6f6d-0105-9616-ffff-c726f6f6d3a4000005": {
+   "name": "Hall"
+  },
+  "726f6f6d-0106-9617-ffff-4656e726f6f6000006": {
+   "name": "Garden"
+  },
+  "726f6f6d-0107-9617-ffff-8726f6f6d726000007": {
+   "name": "Bathroom"
+  }
+ },
+ "softwareVersion": [
+  "7",
+  "1",
+  "0",
+  "28"
+ ]
+}

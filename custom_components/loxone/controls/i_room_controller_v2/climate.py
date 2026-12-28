@@ -1,22 +1,34 @@
-"""Entity classes, moved from climate.py."""
+"""IRoomControllerV2: the climate entity (LoxoneRoomControllerV2) and its operating modes. The actions are in actions.py."""
 
 from __future__ import annotations
 
+import json
+from abc import ABC
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from enum import Enum
-import json
-from abc import ABC
+
 from homeassistant.components.climate import ClimateEntity
 from homeassistant.components.climate.const import ClimateEntityFeature, HVACAction, HVACMode
 from homeassistant.exceptions import ServiceValidationError
 from homeassistant.util import dt as dt_util
-from ... import LoxoneEntity
-from ...const import CLIMATE_DEMAND_KEY, CLIMATE_EVENT, CONF_HVAC_AUTO_MODE, CONF_IRC_OVERRIDE_HOURS, CONF_IRC_SETPOINT_MODE, DEFAULT_IRC_OVERRIDE_HOURS, DEFAULT_IRC_SETPOINT_MODE, IRC_SETPOINT_MANUAL_OVERRIDE, PRESET_PAUSED_WINDOW, PRESET_SCHEDULE, SENDDOMAIN
-from ...helpers import get_or_create_device, temperature_unit_from_format
-from .actions import IRC_OVERRIDE_MANUAL_MODE_ID, LOXONE_EPOCH, RoomControllerActionsMixin
-from ...helpers import _celsius_to
 
+from ... import LoxoneEntity
+from ...const import (
+    CLIMATE_DEMAND_KEY,
+    CLIMATE_EVENT,
+    CONF_HVAC_AUTO_MODE,
+    CONF_IRC_OVERRIDE_HOURS,
+    CONF_IRC_SETPOINT_MODE,
+    DEFAULT_IRC_OVERRIDE_HOURS,
+    DEFAULT_IRC_SETPOINT_MODE,
+    IRC_SETPOINT_MANUAL_OVERRIDE,
+    PRESET_PAUSED_WINDOW,
+    PRESET_SCHEDULE,
+    SENDDOMAIN,
+)
+from ...helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
+from .actions import IRC_OVERRIDE_MANUAL_MODE_ID, LOXONE_EPOCH, RoomControllerActionsMixin
 
 OPMODETOLOXONE = {
     HVACMode.HEAT_COOL: 3,

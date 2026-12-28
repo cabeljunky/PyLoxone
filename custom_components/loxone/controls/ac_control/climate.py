@@ -1,12 +1,14 @@
-"""Entity classes, moved from climate.py."""
+"""AcControl: the climate entity (LoxoneAcControl). The actions are registered in climate.py."""
 
 from __future__ import annotations
 
 import json
 import logging
 from abc import ABC
+
 from homeassistant.components.climate import ClimateEntity
 from homeassistant.components.climate.const import ClimateEntityFeature, HVACMode
+
 from ... import LoxoneEntity
 from ...const import SENDDOMAIN
 from ...helpers import get_or_create_device, temperature_unit_from_format

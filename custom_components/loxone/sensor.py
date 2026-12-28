@@ -276,9 +276,9 @@ async def async_setup_entry(
 
     # #529: text memory flags and other text values with "Use" ticked in
     # Loxone Config arrive as InfoOnlyText (state "text", like TextInput).
-    # #529 (TextState) and text memory flags (InfoOnlyText): see controls/basic.py.
+    # #529 (TextState) and text memory flags (InfoOnlyText): see controls/text_state/ and controls/info_only_text/.
 
-    # Climate controller demand sensors: see controls/hvac.py.
+    # Climate controller demand sensors: see controls/climate_controller/.
 
     if "globalStates" in loxconfig:
         global_states = loxconfig.get("globalStates")

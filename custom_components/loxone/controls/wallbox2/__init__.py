@@ -1,6 +1,6 @@
 """Wallbox Gen. 2 (Wallbox2): switch, select, number and binary sensors per wallbox.
 
-The per-control builders and the entity classes stay in wallbox2.py; the
+The per-control builders and the entity classes are in entities.py; the
 factories import them lazily.
 
 Structure file 17.3 also gives (spec entities here): the meter part
@@ -193,7 +193,7 @@ class WallboxModeEntity(ControlEntity):
     """One field of a configurable charging mode (1-5).
 
     Follows the ``modes`` state (the Miniserver pushes the modes as JSON,
-    see wallbox2.py) and starts from ``details.modes``.
+    see entities.py) and starts from ``details.modes``.
     """
 
     _field = ""

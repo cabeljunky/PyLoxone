@@ -1,6 +1,6 @@
 """Blinds, shutters, curtains and roof shading (Jalousie), structure file 17.3.
 
-The cover itself is ``LoxoneJalousie`` in ``cover.py`` (``covers.py``).
+The cover itself is ``LoxoneJalousie`` in ``cover.py`` of this package.
 This module adds the other states and commands of the spec, chosen by the
 configuration:
 

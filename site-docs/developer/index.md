@@ -6,8 +6,9 @@ PyLoxone is a Home Assistant custom integration. The code lives in `custom_compo
 
 | Path | Content |
 |---|---|
-| `custom_components/loxone/` | The integration: one file per Home Assistant platform (`light.py`, `cover.py`, `climate.py`, …), `config_flow.py`, `miniserver.py`, `coordinator.py`. `intercom/` (Intercom Gen 2), `wallbox2.py` (Wallbox Gen 2) and `load_manager.py` (Load Manager) are feature packages that feed several platforms |
-| `tests/` | Offline test suite; runs the integration inside the Home Assistant test harness against `tests/fixtures/LoxAPP3.json`, no Miniserver needed |
+| `custom_components/loxone/` | The integration: one file per Home Assistant platform (`light.py`, `cover.py`, `climate.py`, …) with its setup and actions, `config_flow.py`, `miniserver.py`, `coordinator.py`, and the parts of the structure file that are no control (operating modes, Miniserver settings, heating period, statistics) |
+| `custom_components/loxone/controls/<type>/` | One package per control type of the structure file, named after it (`jalousie/`, `i_room_controller_v2/`, `audio_zone_v2/`, …): its registry entry (`__init__.py`), its entity classes (named after their platform: `cover.py`, `climate.py`, …) and its helpers. See [Adding a control type](adding-a-control-type.md) |
+| `tests/` | Offline test suite; runs the integration inside the Home Assistant test harness against the structure files in `tests/fixtures/`, no Miniserver needed. The tests of one control type are in `tests/controls/<type>/`, named like its package; tests of the integration and of several types are in `tests/` |
 | `blueprints/` | Home Assistant blueprints shipped with the integration |
 | `config/` | Home Assistant configuration used by the dev container (git-ignored except `configuration.yaml`) |
 | `scripts/` | Helper scripts, see below |

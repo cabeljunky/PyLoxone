@@ -1,9 +1,8 @@
-"""Entity classes, moved from binary_sensor.py."""
+"""SmokeAlarm: the device class and the alarm level and causes from its states."""
 
 from __future__ import annotations
 
 from homeassistant.components.binary_sensor import BinarySensorDeviceClass
-
 
 # Structure file, SmokeAlarm ("Fire/water alarm"), details availableAlarms:
 # bitmask of what the block monitors.

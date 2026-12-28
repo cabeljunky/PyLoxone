@@ -1,6 +1,6 @@
 """AC control (ACControl), structure file 17.3 "ACControl".
 
-The climate entity is ``LoxoneAcControl`` in ``climate.py`` (``hvac.py``):
+The climate entity is ``LoxoneAcControl`` in ``climate.py`` of this package:
 power, mode, target temperature, fan speed and airflow. Miniservers may
 send the type as ``AcControl`` or, as the documentation writes it,
 ``ACControl``; both are registered.

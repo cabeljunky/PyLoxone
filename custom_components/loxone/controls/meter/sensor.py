@@ -1,13 +1,13 @@
-"""Entity classes, moved from sensor.py."""
+"""Meter: the meter sensors (LoxoneMeterSensor, LoxoneMeterChargeSensor)."""
 
 from __future__ import annotations
 
 from homeassistant.components.sensor import SensorDeviceClass, SensorEntity, SensorStateClass
 from homeassistant.const import PERCENTAGE, UnitOfEnergy, UnitOfVolume
 from homeassistant.helpers.entity import DeviceInfo
+
 from ...const import DOMAIN
 from ...sensor import LoxoneSensor
-
 
 ENERGY_UNITS = frozenset(
     {UnitOfEnergy.WATT_HOUR, UnitOfEnergy.KILO_WATT_HOUR, UnitOfEnergy.MEGA_WATT_HOUR}

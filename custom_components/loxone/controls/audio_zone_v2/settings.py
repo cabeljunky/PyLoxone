@@ -1,4 +1,4 @@
-"""The AudioZoneV2 switch "Loudness", on the Audioserver (PyLoxone-Audio, see audio.py).
+"""The AudioZoneV2 switch "Loudness", on the Audioserver (PyLoxone-Audio, see audioserver.py).
 
 On the zone's device, in the configuration section, when the zone has an
 Audioserver with playback (audio.zone_audio): ``audio/{player}/loudness`` is

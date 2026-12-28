@@ -1,13 +1,13 @@
-"""Entity classes, moved from sensor.py."""
+"""IRoomControllerV2: the sensors Override Reason and Comfort Temperature (Cool)."""
 
 from __future__ import annotations
 
 from homeassistant.components.sensor import SensorDeviceClass, SensorEntity, SensorStateClass
 from homeassistant.const import EntityCategory
 from homeassistant.helpers.entity import DeviceInfo
+
 from ...const import EVENT
 from ...helpers import temperature_unit_from_format
-
 
 # IRoomControllerV2 overrideReason (structure file spec: overrideEntries.reason).
 OVERRIDE_REASONS = {

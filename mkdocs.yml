@@ -4,6 +4,9 @@ site_url: https://jodehli.github.io/PyLoxone/
 repo_url: https://github.com/JoDehli/PyLoxone
 repo_name: JoDehli/PyLoxone
 docs_dir: site-docs
+# The control type pages are linked from controls/index.md.
+not_in_nav: |
+  /controls/*.md
 extra_css:
   - stylesheets/extra.css
 
@@ -36,6 +39,7 @@ theme:
 nav:
   - Home: index.md
   - Supported devices: supported-devices.md
+  - Control types: controls/index.md
   - Setup and configuration: setup.md
   - Sensors: sensors.md
   - Message Center and repairs: message-center.md

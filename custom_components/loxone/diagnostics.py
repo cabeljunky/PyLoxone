@@ -21,7 +21,7 @@ async def async_get_config_entry_diagnostics(
     if miniserver is None:
         return {"error": "Config entry is not loaded"}
     result: dict[str, Any] = {"LoxAPP3.json": miniserver.lox_config.json}
-    # Audio diagnostics (opt-in, see audio_diagnostics.py): only while the
+    # Audio diagnostics (opt-in, see controls/audio_zone_v2/diagnostics.py): only while the
     # collector runs. Its own limits are listed with it.
     diagnostics = getattr(coordinator, "audio_diagnostics", None)
     if diagnostics is not None and not diagnostics.closed:

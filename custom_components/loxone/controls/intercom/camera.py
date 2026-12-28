@@ -1,15 +1,17 @@
-"""Entity classes, moved from camera.py."""
+"""Intercom (V1): the camera from the secured details (LoxoneIntercomCamera)."""
 
 from __future__ import annotations
 
 import logging
 import re
 from urllib.parse import urlsplit
+
 import aiohttp
 from homeassistant.components.camera import Camera
 from homeassistant.core import callback
 from homeassistant.helpers.aiohttp_client import async_aiohttp_proxy_web, async_get_clientsession
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
+
 from ...const import DOMAIN
 from ..base import ControlEntity
 from . import first_jpeg, stream_url

@@ -1,17 +1,25 @@
-"""Entity classes, moved from cover.py."""
+"""Jalousie: the cover (LoxoneJalousie)."""
 
 from __future__ import annotations
 
 import random
 from typing import Any
-from homeassistant.components.cover import ATTR_POSITION, ATTR_TILT_POSITION, CoverDeviceClass, CoverEntity, CoverEntityFeature
+
+from homeassistant.components.cover import (
+    ATTR_POSITION,
+    ATTR_TILT_POSITION,
+    CoverDeviceClass,
+    CoverEntity,
+    CoverEntityFeature,
+)
 from homeassistant.const import STATE_OFF, STATE_ON
 from homeassistant.core import HomeAssistant
+
 from ...const import SENDDOMAIN, SUPPORT_QUICK_SHADE, SUPPORT_SUN_AUTOMATION
+from ...helpers import map_range
 from ..base import ControlEntity
 from . import ROOF_SHADE_TYPE, open_direction
 from . import animation as jalousie_animation
-from ...helpers import map_range
 
 
 class LoxoneJalousie(ControlEntity, CoverEntity):

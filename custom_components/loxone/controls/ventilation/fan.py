@@ -1,11 +1,13 @@
-"""Entity classes, moved from fan.py."""
+"""Ventilation: the fan (LoxoneVentilation) and its modes."""
 
 from __future__ import annotations
 
 import logging
 from typing import Any
+
 from homeassistant.components.fan import FanEntity, FanEntityFeature
 from homeassistant.const import STATE_UNKNOWN
+
 from ... import LoxoneEntity
 from ...const import SENDDOMAIN
 from ...helpers import get_or_create_device

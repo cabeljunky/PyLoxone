@@ -1,15 +1,15 @@
-"""Entity classes, moved from sensor.py."""
+"""TextState: the sensor with the status text, icon and colour (LoxoneTextStateSensor)."""
 
 from __future__ import annotations
 
 import json
 import logging
 from typing import Any
+
 from ...helpers import get_or_create_device
 
 _LOGGER = logging.getLogger(__name__)
 from ...sensor import LoxoneTextSensor
-
 
 # Home Assistant rejects a state longer than 255 characters.
 TEXT_STATE_MAX_LENGTH = 255

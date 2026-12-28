@@ -1,13 +1,16 @@
-"""Entity classes, moved from sensor.py."""
+"""ClimateController: the demand sensor (LoxoneClimateController)."""
 
 from __future__ import annotations
 
 import json
 import logging
+
 from homeassistant.components.sensor import SensorEntity
+
+from custom_components.loxone import LoxoneEntity
+
 from ...const import CLIMATE_DEMAND_KEY, CLIMATE_EVENT
 from ...helpers import get_or_create_device
-from custom_components.loxone import LoxoneEntity
 
 _LOGGER = logging.getLogger(__name__)
 

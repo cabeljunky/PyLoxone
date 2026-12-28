@@ -1,8 +1,9 @@
-"""Entity classes, moved from scene.py."""
+"""LightControllerV2: the moods as Home Assistant scenes (Loxonelightscene)."""
 
 from __future__ import annotations
 
 from homeassistant.components.scene import Scene
+
 from ...const import SENDDOMAIN
 
 

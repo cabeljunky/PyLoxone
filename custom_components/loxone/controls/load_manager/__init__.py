@@ -1,6 +1,6 @@
 """Load managers (LoadManager): sensors and binary sensors per load.
 
-The entity classes and the per-control builders stay in load_manager.py; the
+The entity classes and the per-control builders are in entities.py; the
 factories import them lazily.
 """
 

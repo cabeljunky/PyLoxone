@@ -1,9 +1,10 @@
-"""Entity classes, moved from cover.py."""
+"""Gate: the cover (LoxoneGate)."""
 
 from __future__ import annotations
 
 from homeassistant.components.cover import CoverDeviceClass, CoverEntity, CoverEntityFeature
 from homeassistant.core import HomeAssistant
+
 from ...const import SENDDOMAIN
 from ..base import ControlEntity
 

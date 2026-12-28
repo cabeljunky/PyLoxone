@@ -15,7 +15,7 @@ overrun time in seconds: a number, ``time/{value}``; a sensor when the
 logic sets it, ``parameterConnections`` bit 0). Details: ``maxEntries``
 (most entries of its tracker, attribute ``max_entries`` of the main
 sensor). The tracker (``trackerSubcontrol``) is a Tracker sub-control,
-see ``tracker.py``.
+see ``controls/tracker/``.
 
 ``presence/{s}`` and ``deactivate/{s}`` (presence on, or off, for a
 duration): the buttons "Presence on" and "Presence off", for the duration of

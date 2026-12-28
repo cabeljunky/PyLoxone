@@ -7,8 +7,8 @@ own device (the light's), and follow the option
 ``generate_lightcontroller_subcontrols`` like the light. The controller's
 master brightness (``details.masterValue``, a light on the controller's
 device) gets them on the controller's device, named "{controller} Master
-brightness ...", enabled like that light. The entity classes stay in
-lights/dimmer.py.
+brightness ...", enabled like that light. The entity classes are in
+light.py.
 
 The light: ``on`` (the last position), ``off``, ``{pos}`` (the brightness
 as 0-100; the Miniserver keeps it between ``min`` and ``max``); attributes

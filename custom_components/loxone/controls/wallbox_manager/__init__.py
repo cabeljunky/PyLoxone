@@ -21,7 +21,7 @@ sensors demand and priority demand. Unavailable while the request fails.
 A sensor "Wallboxes" lists the wallboxes of the node tree (number as state,
 ``wallboxes`` attribute with title, control uuid, name and group). The
 Wallbox2 controls with ``details.manager`` have their device below the
-manager's device (see wallbox2.py), so the manager's device page shows them
+manager's device (see controls/wallbox2/entities.py), so the manager's device page shows them
 as connected devices.
 """
 
