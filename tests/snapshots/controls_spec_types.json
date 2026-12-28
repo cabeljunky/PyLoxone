@@ -38,7 +38,7 @@
       "original_device_class": "safety",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "alarm",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -83,7 +83,7 @@
       "original_device_class": null,
       "original_icon": "mdi:home-export-outline",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "leave_active",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -127,7 +127,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "reset_active",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -217,7 +217,7 @@
       "original_device_class": null,
       "original_icon": "mdi:check",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "acknowledged",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -262,7 +262,7 @@
       "original_device_class": "safety",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "ems_alarm",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -307,7 +307,7 @@
       "original_device_class": "safety",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "urgent_alarm",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -352,7 +352,7 @@
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "client_online",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -397,7 +397,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "power",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -442,7 +442,7 @@
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "music_server_online",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -487,7 +487,7 @@
       "original_device_class": "battery_charging",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "charging",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -532,7 +532,7 @@
       "original_device_class": "plug",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "connected",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -577,7 +577,7 @@
       "original_device_class": null,
       "original_icon": "mdi:battery-check",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "charging_finished",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -622,7 +622,7 @@
       "original_device_class": null,
       "original_icon": "mdi:transmission-tower",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "load_management",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -667,7 +667,7 @@
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "online",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -802,7 +802,7 @@
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "online",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -847,7 +847,7 @@
       "original_device_class": "running",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "active",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -892,7 +892,7 @@
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "maintenance_due",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -981,7 +981,7 @@
       "original_device_class": null,
       "original_icon": "mdi:bell-ring",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "bell",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1072,7 +1072,7 @@
       "original_device_class": "moisture",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "rain",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1117,7 +1117,7 @@
       "original_device_class": null,
       "original_icon": "mdi:email",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "mail_received",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1161,7 +1161,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "notifications_disabled_by_input",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1206,7 +1206,7 @@
       "original_device_class": null,
       "original_icon": "mdi:package-variant-closed",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "parcel_received",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1251,7 +1251,7 @@
       "original_device_class": "moving",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cover_closing",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1296,7 +1296,7 @@
       "original_device_class": "moving",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cover_opening",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1340,7 +1340,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cycle_abortable",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1385,7 +1385,7 @@
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "online",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1431,7 +1431,7 @@
       "original_device_class": "running",
       "original_icon": "mdi:pump",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "pump",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1476,7 +1476,7 @@
       "original_device_class": "running",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "temperature_regulation_active",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1521,7 +1521,7 @@
       "original_device_class": null,
       "original_icon": "mdi:weather-windy",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "drying",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1566,7 +1566,7 @@
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "problem",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1611,7 +1611,7 @@
       "original_device_class": "heat",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "heating",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1656,7 +1656,7 @@
       "original_device_class": "presence",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "presence",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1701,7 +1701,7 @@
       "original_device_class": "door",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "door",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1746,7 +1746,7 @@
       "original_device_class": null,
       "original_icon": "mdi:weather-windy",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "drying",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1791,7 +1791,7 @@
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "problem",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1836,7 +1836,7 @@
       "original_device_class": "heat",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "heating",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1881,7 +1881,7 @@
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "water_low",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1926,7 +1926,7 @@
       "original_device_class": "presence",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "presence",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -1971,7 +1971,7 @@
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "heat_overload",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2016,7 +2016,7 @@
       "original_device_class": null,
       "original_icon": "mdi:link-variant",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "overridden_by_logic",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2061,7 +2061,7 @@
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "invalid_value",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2106,7 +2106,7 @@
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "invalid_value",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2228,7 +2228,7 @@
       "original_device_class": null,
       "original_icon": "mdi:check",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "confirm_alarm",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2272,7 +2272,7 @@
       "original_device_class": null,
       "original_icon": "mdi:bell-ring-outline",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_drill",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2316,7 +2316,7 @@
       "original_device_class": null,
       "original_icon": "mdi:play",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "enable",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2360,7 +2360,7 @@
       "original_device_class": null,
       "original_icon": "mdi:alarm-off",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "acknowledge",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2404,7 +2404,7 @@
       "original_device_class": null,
       "original_icon": "mdi:power-sleep",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "music_server_standby",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2448,7 +2448,7 @@
       "original_device_class": null,
       "original_icon": "mdi:power",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "wake_music_server",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2536,7 +2536,7 @@
       "original_device_class": null,
       "original_icon": "mdi:wrench-check",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "reset_maintenance",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2580,7 +2580,7 @@
       "original_device_class": null,
       "original_icon": "mdi:restore",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "reset_all",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2625,7 +2625,7 @@
       "original_device_class": null,
       "original_icon": "mdi:bell-cancel",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "dismiss_ringing",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2669,7 +2669,7 @@
       "original_device_class": null,
       "original_icon": "mdi:play",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2713,7 +2713,7 @@
       "original_device_class": null,
       "original_icon": "mdi:play-circle",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_ignore_rain",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2757,7 +2757,7 @@
       "original_device_class": null,
       "original_icon": "mdi:stop",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "stop",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2801,7 +2801,7 @@
       "original_device_class": null,
       "original_icon": "mdi:email-check",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "confirm_mail",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2845,7 +2845,7 @@
       "original_device_class": null,
       "original_icon": "mdi:package-check",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "confirm_parcel",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2889,7 +2889,7 @@
       "original_device_class": null,
       "original_icon": "mdi:bell-ring",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "enable_notifications",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2934,7 +2934,7 @@
       "original_device_class": null,
       "original_icon": "mdi:alert-remove",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "acknowledge_error",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -2978,7 +2978,7 @@
       "original_device_class": null,
       "original_icon": "mdi:backup-restore",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_backwash",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3022,7 +3022,7 @@
       "original_device_class": null,
       "original_icon": "mdi:lock-open",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "child_lock_off",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3066,7 +3066,7 @@
       "original_device_class": null,
       "original_icon": "mdi:lock",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "child_lock_on",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3110,7 +3110,7 @@
       "original_device_class": null,
       "original_icon": "mdi:sync",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_circulate",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3153,7 +3153,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "close_cover",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3196,7 +3196,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "open_cover",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3240,7 +3240,7 @@
       "original_device_class": null,
       "original_icon": "mdi:water-pump",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_drain",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3284,7 +3284,7 @@
       "original_device_class": null,
       "original_icon": "mdi:filter",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_filter",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3328,7 +3328,7 @@
       "original_device_class": null,
       "original_icon": "mdi:restart",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "reset",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3373,7 +3373,7 @@
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "skip_delay",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3417,7 +3417,7 @@
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "next_phase",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3461,7 +3461,7 @@
       "original_device_class": null,
       "original_icon": "mdi:hot-tub",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "on_at_target_temperature",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3505,7 +3505,7 @@
       "original_device_class": null,
       "original_icon": "mdi:timer-sand",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_timer",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3549,7 +3549,7 @@
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "next_phase",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3593,7 +3593,7 @@
       "original_device_class": null,
       "original_icon": "mdi:hot-tub",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "on_at_target_temperature",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3637,7 +3637,7 @@
       "original_device_class": null,
       "original_icon": "mdi:timer-sand",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "start_timer",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3681,7 +3681,7 @@
       "original_device_class": null,
       "original_icon": "mdi:home",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "go_to_start_screen",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -3947,7 +3947,7 @@
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -4002,7 +4002,7 @@
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "bell_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -4057,7 +4057,7 @@
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "buzzer_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -4112,7 +4112,7 @@
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "default_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -4167,7 +4167,7 @@
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "group_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -4222,7 +4222,7 @@
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "tts_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -4278,7 +4278,7 @@
       "original_device_class": "power",
       "original_icon": "mdi:speedometer",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "charging_limit",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -5062,7 +5062,7 @@
       "original_device_class": null,
       "original_icon": "mdi:swim",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "swimming_machine",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -5117,7 +5117,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -5172,7 +5172,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -5227,7 +5227,7 @@
       "original_device_class": "humidity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_humidity",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -5282,7 +5282,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -5447,7 +5447,7 @@
       "original_device_class": null,
       "original_icon": "mdi:alarm",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "alarm_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -5502,7 +5502,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "ambient_mode_reactivation",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -5557,7 +5557,7 @@
       "original_device_class": null,
       "original_icon": "mdi:bell",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "bell_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -5612,7 +5612,7 @@
       "original_device_class": null,
       "original_icon": "mdi:brightness-6",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "brightness",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -5667,7 +5667,7 @@
       "original_device_class": null,
       "original_icon": "mdi:brightness-4",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "screensaver_brightness",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -5774,7 +5774,7 @@
       "original_device_class": null,
       "original_icon": "mdi:tune",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "limit_mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -5827,7 +5827,7 @@
       "original_device_class": null,
       "original_icon": "mdi:account-switch",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "profile",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -5898,7 +5898,7 @@
       "original_device_class": null,
       "original_icon": "mdi:sprinkler-variant",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "zone",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -5953,7 +5953,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "operating_mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6014,7 +6014,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "temperature_mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6075,7 +6075,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "valve_position",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6138,7 +6138,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6295,7 +6295,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "alarm_cause",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6340,7 +6340,7 @@
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "disabled_until",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6385,7 +6385,7 @@
       "original_device_class": null,
       "original_icon": "mdi:alarm-light",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "active_alarm",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6433,7 +6433,7 @@
       "original_device_class": null,
       "original_icon": "mdi:counter",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "iterations",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6477,7 +6477,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "next_alarm",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6522,7 +6522,7 @@
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "next_level_at",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6578,7 +6578,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "client_state",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6660,7 +6660,7 @@
       "original_device_class": null,
       "original_icon": "mdi:volume-high",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "maximum_volume",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -6722,7 +6722,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "music_server_state",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -6825,7 +6825,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "charging_time",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -6874,7 +6874,7 @@
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "session_energy",
       "unit_of_measurement": "kWh"
     },
     "state": "unknown",
@@ -6920,7 +6920,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "maximum_limit",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -6966,7 +6966,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "minimum_limit",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -7015,7 +7015,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "power",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -7063,7 +7063,7 @@
       "original_device_class": null,
       "original_icon": "mdi:battery",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "battery_input",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -7112,7 +7112,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "power",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -7161,7 +7161,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "battery_power",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -7210,7 +7210,7 @@
       "original_device_class": "battery",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "battery_state_of_charge",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -7258,7 +7258,7 @@
       "original_device_class": null,
       "original_icon": "mdi:cash",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "earnings_today",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -7314,7 +7314,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "data_source",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -7363,7 +7363,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "grid_power",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -7412,7 +7412,7 @@
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "production_today",
       "unit_of_measurement": "kWh"
     },
     "state": "unknown",
@@ -7461,7 +7461,7 @@
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "production_power",
       "unit_of_measurement": "kW"
     },
     "state": "unknown",
@@ -7510,7 +7510,7 @@
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "production_total",
       "unit_of_measurement": "kWh"
     },
     "state": "unknown",
@@ -7608,7 +7608,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -7704,7 +7704,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "maintenance_interval",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -7749,7 +7749,7 @@
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "last_activation",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -7795,7 +7795,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "overdue_since",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -7841,7 +7841,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "remaining_until_maintenance",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -7900,7 +7900,7 @@
       "original_device_class": "enum",
       "original_icon": "mdi:ruler",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "display_unit",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -7946,7 +7946,7 @@
       "original_device_class": "timestamp",
       "original_icon": "mdi:bell-badge",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "last_bell",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -7991,7 +7991,7 @@
       "original_device_class": null,
       "original_icon": "mdi:bell-alert",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "missed_bells",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8035,7 +8035,7 @@
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "firmware",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8083,7 +8083,7 @@
       "original_device_class": null,
       "original_icon": "mdi:weather-rainy",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "expected_precipitation",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8128,7 +8128,7 @@
       "original_device_class": null,
       "original_icon": "mdi:weather-pouring",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "maximum_expected_precipitation",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8174,7 +8174,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "rain_in_the_last_24_h",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -8219,7 +8219,7 @@
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "notifications_disabled_until",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8315,7 +8315,7 @@
       "original_device_class": null,
       "original_icon": "mdi:pool",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cover_closed",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -8424,7 +8424,7 @@
       "original_device_class": "enum",
       "original_icon": "mdi:sync",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cycle",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8482,7 +8482,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "error",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8538,7 +8538,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "operating_mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8584,7 +8584,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "cycle_remaining",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -8646,7 +8646,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "temperature_mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8692,7 +8692,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -8759,7 +8759,7 @@
       "original_device_class": "enum",
       "original_icon": "mdi:valve",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "valve_position",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8808,7 +8808,7 @@
       "original_device_class": null,
       "original_icon": "mdi:waves-arrow-up",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "water_level",
       "unit_of_measurement": "cm"
     },
     "state": "unknown",
@@ -8912,7 +8912,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "error",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -8961,7 +8961,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "bench_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -9010,7 +9010,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -9056,7 +9056,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "timer_remaining",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -9102,7 +9102,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "timer_duration",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -9201,7 +9201,7 @@
       "original_device_class": "humidity",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "humidity",
       "unit_of_measurement": "%"
     },
     "state": "unknown",
@@ -9255,7 +9255,7 @@
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "error",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -9304,7 +9304,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "bench_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -9353,7 +9353,7 @@
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "target_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -9399,7 +9399,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "timer_remaining",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -9445,7 +9445,7 @@
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "timer_duration",
       "unit_of_measurement": "s"
     },
     "state": "unknown",
@@ -9709,7 +9709,7 @@
       "original_device_class": "temperature",
       "original_icon": "mdi:solar-panel",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "collector_temperature",
       "unit_of_measurement": "\u00b0C"
     },
     "state": "unknown",
@@ -9802,7 +9802,7 @@
       "original_device_class": null,
       "original_icon": "mdi:list-status",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "open",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -9850,7 +9850,7 @@
       "original_device_class": null,
       "original_icon": "mdi:list-status",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "closed",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -9895,7 +9895,7 @@
       "original_device_class": null,
       "original_icon": "mdi:wallpaper",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "background_image",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -9982,7 +9982,7 @@
       "original_device_class": "timestamp",
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "loxone_last_keep_alive_message",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10023,7 +10023,7 @@
       "original_device_class": null,
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "loxone_notifications",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10064,7 +10064,7 @@
       "original_device_class": null,
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "loxone_software_version",
       "unit_of_measurement": null
     },
     "state": "7.1.0.28",
@@ -10226,7 +10226,7 @@
       "original_device_class": null,
       "original_icon": "mdi:cast-audio",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "airplay",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10271,7 +10271,7 @@
       "original_device_class": null,
       "original_icon": "mdi:spotify",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "spotify_connect",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10316,7 +10316,7 @@
       "original_device_class": null,
       "original_icon": "mdi:ev-plug-type2",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "charge",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10451,7 +10451,7 @@
       "original_device_class": null,
       "original_icon": "mdi:valve-open",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "drain_valve",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10496,7 +10496,7 @@
       "original_device_class": null,
       "original_icon": "mdi:leaf",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "eco",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10541,7 +10541,7 @@
       "original_device_class": null,
       "original_icon": "mdi:fire",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "heating_approved",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10586,7 +10586,7 @@
       "original_device_class": null,
       "original_icon": "mdi:pump",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "pump",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10676,7 +10676,7 @@
       "original_device_class": null,
       "original_icon": "mdi:fan",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "fan",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10766,7 +10766,7 @@
       "original_device_class": null,
       "original_icon": "mdi:fan",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "fan",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10811,7 +10811,7 @@
       "original_device_class": null,
       "original_icon": "mdi:brightness-auto",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "adaptive_brightness",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10856,7 +10856,7 @@
       "original_device_class": null,
       "original_icon": "mdi:image-filter-hdr",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "ambient_mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10901,7 +10901,7 @@
       "original_device_class": null,
       "original_icon": "mdi:minus-circle",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "do_not_disturb",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10946,7 +10946,7 @@
       "original_device_class": null,
       "original_icon": "mdi:leaf",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "eco",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -10991,7 +10991,7 @@
       "original_device_class": null,
       "original_icon": "mdi:page-layout-header",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "header_style",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -11036,7 +11036,7 @@
       "original_device_class": null,
       "original_icon": "mdi:lock",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "inputs_disabled",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -11081,7 +11081,7 @@
       "original_device_class": null,
       "original_icon": "mdi:theme-light-dark",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "light_mode",
       "unit_of_measurement": null
     },
     "state": "unknown",
@@ -11126,7 +11126,7 @@
       "original_device_class": null,
       "original_icon": "mdi:monitor-screenshot",
       "supported_features": 0,
-      "translation_key": null,
+      "translation_key": "screensaver_shows_date_and_weather",
       "unit_of_measurement": null
     },
     "state": "unknown",

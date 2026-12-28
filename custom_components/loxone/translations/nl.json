@@ -1,5 +1,452 @@
 {
   "entity": {
+    "binary_sensor": {
+      "acknowledged": {
+        "name": "Bevestigd"
+      },
+      "acoustic_alarm": {
+        "name": "Akoestisch alarm"
+      },
+      "active": {
+        "name": "Actief"
+      },
+      "active_control": {
+        "name": "Actieve sturing"
+      },
+      "alarm": {
+        "name": "Alarm"
+      },
+      "alarm_signals_off": {
+        "name": "Alarmsignalen uit"
+      },
+      "audioserver_online": {
+        "name": "Audioserver online"
+      },
+      "automatic_allowed": {
+        "name": "Automatisch toegestaan"
+      },
+      "backup_mode": {
+        "name": "Noodstroommodus"
+      },
+      "battery_defective": {
+        "name": "Batterij defect"
+      },
+      "battery_empty": {
+        "name": "Batterij leeg"
+      },
+      "battery_missing": {
+        "name": "Batterij ontbreekt"
+      },
+      "battery_needs_service": {
+        "name": "Batterij heeft onderhoud nodig"
+      },
+      "battery_test_active": {
+        "name": "Batterijtest actief"
+      },
+      "battery_test_finished": {
+        "name": "Batterijtest klaar"
+      },
+      "battery_test_ok": {
+        "name": "Batterijtest OK"
+      },
+      "bell": {
+        "name": "Bel"
+      },
+      "charging": {
+        "name": "Laden"
+      },
+      "charging_finished": {
+        "name": "Laden klaar"
+      },
+      "client_online": {
+        "name": "Client online"
+      },
+      "confirmation_needed": {
+        "name": "Bevestiging nodig"
+      },
+      "connected": {
+        "name": "Verbonden"
+      },
+      "cooling_period": {
+        "name": "Koelperiode"
+      },
+      "cover_closing": {
+        "name": "Afdekking sluit"
+      },
+      "cover_opening": {
+        "name": "Afdekking opent"
+      },
+      "cycle_abortable": {
+        "name": "Cyclus af te breken"
+      },
+      "door": {
+        "name": "Deur"
+      },
+      "drying": {
+        "name": "Drogen"
+      },
+      "ems_alarm": {
+        "name": "EMS-alarm"
+      },
+      "enabled": {
+        "name": "Ingeschakeld"
+      },
+      "green_alarm": {
+        "name": "Groen alarm"
+      },
+      "green_connected": {
+        "name": "Groen verbonden"
+      },
+      "heat_overload": {
+        "name": "Warmte-overbelasting"
+      },
+      "heating": {
+        "name": "Verwarmen"
+      },
+      "heating_period": {
+        "name": "Verwarmingsperiode"
+      },
+      "internet_error": {
+        "name": "Internetfout"
+      },
+      "invalid_value": {
+        "name": "Ongeldige waarde"
+      },
+      "leave_active": {
+        "name": "Verlaten actief"
+      },
+      "load_management": {
+        "name": "Lastbeheer"
+      },
+      "load_shedding": {
+        "name": "Lastafschakeling"
+      },
+      "locked": {
+        "name": "Vergrendeld"
+      },
+      "locked_on": {
+        "name": "Aan vergrendeld"
+      },
+      "mail_received": {
+        "name": "Post ontvangen"
+      },
+      "maintenance_due": {
+        "name": "Onderhoud nodig"
+      },
+      "maximum_power_exceeded": {
+        "name": "Maximaal vermogen overschreden"
+      },
+      "music_server_online": {
+        "name": "Music Server online"
+      },
+      "nfc_available": {
+        "name": "NFC beschikbaar"
+      },
+      "notifications_disabled_by_input": {
+        "name": "Meldingen uitgeschakeld door ingang"
+      },
+      "online": {
+        "name": "Online"
+      },
+      "overcurrent": {
+        "name": "Overstroom"
+      },
+      "overheating": {
+        "name": "Oververhitting"
+      },
+      "overridden_by_logic": {
+        "name": "Overbrugd door logica"
+      },
+      "parcel_received": {
+        "name": "Pakket ontvangen"
+      },
+      "phase_switching": {
+        "name": "Faseomschakeling"
+      },
+      "power": {
+        "name": "Vermogen"
+      },
+      "presence": {
+        "name": "Aanwezigheid"
+      },
+      "priority": {
+        "name": "Prioriteit"
+      },
+      "problem": {
+        "name": "Probleem"
+      },
+      "pump": {
+        "name": "Pomp"
+      },
+      "rain": {
+        "name": "Regen"
+      },
+      "ready": {
+        "name": "Gereed"
+      },
+      "reset_active": {
+        "name": "Reset actief"
+      },
+      "ringing": {
+        "name": "Gaat over"
+      },
+      "safety_shutdown": {
+        "name": "Veiligheidsuitschakeling"
+      },
+      "temperature_regulation_active": {
+        "name": "Temperatuurregeling actief"
+      },
+      "test_alarm": {
+        "name": "Testalarm"
+      },
+      "timer_alarm": {
+        "name": "Timeralarm"
+      },
+      "urgent_alarm": {
+        "name": "Dringend alarm"
+      },
+      "vehicle_connected": {
+        "name": "Voertuig verbonden"
+      },
+      "water_low": {
+        "name": "Water laag"
+      },
+      "weather_service_error": {
+        "name": "Fout weerdienst"
+      },
+      "yellow_alarm": {
+        "name": "Geel alarm"
+      },
+      "yellow_connected": {
+        "name": "Geel verbonden"
+      }
+    },
+    "button": {
+      "acknowledge": {
+        "name": "Bevestigen"
+      },
+      "acknowledge_error": {
+        "name": "Fout bevestigen"
+      },
+      "acknowledge_filter_change": {
+        "name": "Filtervervanging bevestigen"
+      },
+      "all_off": {
+        "name": "Alles uit"
+      },
+      "automatic_off": {
+        "name": "Automatisch uit"
+      },
+      "automatic_on": {
+        "name": "Automatisch aan"
+      },
+      "cancel_cycle": {
+        "name": "Cyclus annuleren"
+      },
+      "child_lock_off": {
+        "name": "Kinderslot uit"
+      },
+      "child_lock_on": {
+        "name": "Kinderslot aan"
+      },
+      "close_cover": {
+        "name": "Afdekking sluiten"
+      },
+      "confirm_alarm": {
+        "name": "Alarm bevestigen"
+      },
+      "confirm_mail": {
+        "name": "Post bevestigen"
+      },
+      "confirm_parcel": {
+        "name": "Pakket bevestigen"
+      },
+      "dismiss": {
+        "name": "Negeren"
+      },
+      "dismiss_ringing": {
+        "name": "Bellen negeren"
+      },
+      "down": {
+        "name": "Omlaag"
+      },
+      "enable": {
+        "name": "Inschakelen"
+      },
+      "enable_notifications": {
+        "name": "Meldingen inschakelen"
+      },
+      "force_close": {
+        "name": "Geforceerd sluiten"
+      },
+      "force_open": {
+        "name": "Geforceerd openen"
+      },
+      "full_down": {
+        "name": "Helemaal omlaag"
+      },
+      "full_up": {
+        "name": "Helemaal omhoog"
+      },
+      "go_to_start_screen": {
+        "name": "Naar startscherm"
+      },
+      "make_active": {
+        "name": "Activeren"
+      },
+      "manage_now": {
+        "name": "Nu beheren"
+      },
+      "music_server_standby": {
+        "name": "Music Server stand-by"
+      },
+      "mute": {
+        "name": "Dempen"
+      },
+      "next": {
+        "name": "Volgende"
+      },
+      "next_favourite": {
+        "name": "Volgende favoriet"
+      },
+      "next_mood": {
+        "name": "Volgende sfeer"
+      },
+      "next_output": {
+        "name": "Volgende uitgang"
+      },
+      "next_phase": {
+        "name": "Volgende fase"
+      },
+      "on_at_target_temperature": {
+        "name": "Aan bij doeltemperatuur"
+      },
+      "open_cover": {
+        "name": "Afdekking openen"
+      },
+      "partially_open": {
+        "name": "Gedeeltelijk open"
+      },
+      "pause": {
+        "name": "Pauze"
+      },
+      "play": {
+        "name": "Afspelen"
+      },
+      "presence_off": {
+        "name": "Aanwezigheid uit"
+      },
+      "presence_on": {
+        "name": "Aanwezigheid aan"
+      },
+      "previous": {
+        "name": "Vorige"
+      },
+      "previous_mood": {
+        "name": "Vorige sfeer"
+      },
+      "previous_output": {
+        "name": "Vorige uitgang"
+      },
+      "pulse": {
+        "name": "Puls"
+      },
+      "pulse_daily": {
+        "name": "Dagelijkse puls"
+      },
+      "quit_alarm": {
+        "name": "Alarm afsluiten"
+      },
+      "reset": {
+        "name": "Resetten"
+      },
+      "reset_all": {
+        "name": "Alles resetten"
+      },
+      "reset_maintenance": {
+        "name": "Onderhoud resetten"
+      },
+      "shade": {
+        "name": "Schaduw"
+      },
+      "skip_delay": {
+        "name": "Vertraging overslaan"
+      },
+      "snooze": {
+        "name": "Sluimeren"
+      },
+      "start": {
+        "name": "Start"
+      },
+      "start_backwash": {
+        "name": "Terugspoelen starten"
+      },
+      "start_circulate": {
+        "name": "Circuleren starten"
+      },
+      "start_cycle": {
+        "name": "Cyclus starten"
+      },
+      "start_drain": {
+        "name": "Aftappen starten"
+      },
+      "start_drill": {
+        "name": "Oefening starten"
+      },
+      "start_filter": {
+        "name": "Filteren starten"
+      },
+      "start_ignore_rain": {
+        "name": "Start (regen negeren)"
+      },
+      "start_test_alarm": {
+        "name": "Testalarm starten"
+      },
+      "start_timer": {
+        "name": "Timer starten"
+      },
+      "stop": {
+        "name": "Stoppen"
+      },
+      "stop_emergency_heat_timer": {
+        "name": "Noodverwarmingstimer stoppen"
+      },
+      "stop_fan_timer": {
+        "name": "Ventilatortimer stoppen"
+      },
+      "stop_mode_timer": {
+        "name": "Modustimer stoppen"
+      },
+      "stop_timer": {
+        "name": "Timer stoppen"
+      },
+      "toggle": {
+        "name": "Omschakelen"
+      },
+      "trigger_alarm": {
+        "name": "Alarm activeren"
+      },
+      "up": {
+        "name": "Omhoog"
+      },
+      "volume_down": {
+        "name": "Volume omlaag"
+      },
+      "volume_up": {
+        "name": "Volume omhoog"
+      },
+      "wake_music_server": {
+        "name": "Music Server wekken"
+      }
+    },
+    "calendar": {
+      "operating_mode_schedule": {
+        "name": "Schema bedrijfsmodi"
+      },
+      "schedule": {
+        "name": "Schema"
+      }
+    },
     "climate": {
       "room_controller_v2": {
         "state_attributes": {
@@ -42,7 +489,564 @@
         }
       }
     },
+    "datetime": {
+      "emergency_heat_timer": {
+        "name": "Noodverwarmingstimer"
+      },
+      "fan_timer": {
+        "name": "Ventilatortimer"
+      },
+      "mode_timer": {
+        "name": "Modustimer"
+      },
+      "one_time_pulse": {
+        "name": "Eenmalige puls"
+      }
+    },
+    "light": {
+      "master_brightness": {
+        "name": "Masterhelderheid"
+      }
+    },
+    "number": {
+      "alarm_volume": {
+        "name": "Alarmvolume"
+      },
+      "ambient_mode_reactivation": {
+        "name": "Heractivering ambientmodus"
+      },
+      "bell_images": {
+        "name": "Belbeelden"
+      },
+      "bell_volume": {
+        "name": "Belvolume"
+      },
+      "brightness": {
+        "name": "Helderheid"
+      },
+      "brightness_gain": {
+        "name": "Helderheidsversterking"
+      },
+      "buzzer_volume": {
+        "name": "Zoemervolume"
+      },
+      "charging_limit": {
+        "name": "Laadlimiet"
+      },
+      "default_volume": {
+        "name": "Standaardvolume"
+      },
+      "display_brightness": {
+        "name": "Schermhelderheid"
+      },
+      "green_target": {
+        "name": "Doel groen"
+      },
+      "group_volume": {
+        "name": "Groepsvolume"
+      },
+      "manual_limit": {
+        "name": "Handmatige limiet"
+      },
+      "maximum_speed_with_presence": {
+        "name": "Maximale snelheid bij aanwezigheid"
+      },
+      "maximum_speed_without_presence": {
+        "name": "Maximale snelheid zonder aanwezigheid"
+      },
+      "maximum_storage_power": {
+        "name": "Maximaal opslagvermogen"
+      },
+      "maximum_temperature_for_heating": {
+        "name": "Maximumtemperatuur voor verwarmen"
+      },
+      "maximum_volume": {
+        "name": "Maximaal volume"
+      },
+      "minimum_speed_with_presence": {
+        "name": "Minimale snelheid bij aanwezigheid"
+      },
+      "minimum_speed_without_presence": {
+        "name": "Minimale snelheid zonder aanwezigheid"
+      },
+      "minimum_state_of_charge": {
+        "name": "Minimale laadtoestand"
+      },
+      "minimum_temperature_for_cooling": {
+        "name": "Minimumtemperatuur voor koelen"
+      },
+      "overrun_time": {
+        "name": "Nalooptijd"
+      },
+      "position": {
+        "name": "Positie"
+      },
+      "prepare_duration": {
+        "name": "Voorbereidingsduur"
+      },
+      "presence_duration": {
+        "name": "Aanwezigheidsduur"
+      },
+      "pulse_duration": {
+        "name": "Pulsduur"
+      },
+      "rest_mode_after": {
+        "name": "Rustmodus na"
+      },
+      "rest_mode_brightness": {
+        "name": "Helderheid in rustmodus"
+      },
+      "ring_duration": {
+        "name": "Belduur"
+      },
+      "screensaver_brightness": {
+        "name": "Helderheid schermbeveiliging"
+      },
+      "snooze_duration": {
+        "name": "Sluimerduur"
+      },
+      "speaker_volume": {
+        "name": "Luidsprekervolume"
+      },
+      "swimming_machine": {
+        "name": "Tegenstroominstallatie"
+      },
+      "target_humidity": {
+        "name": "Doelluchtvochtigheid"
+      },
+      "target_temperature": {
+        "name": "Doeltemperatuur"
+      },
+      "timer_duration": {
+        "name": "Timerduur"
+      },
+      "tts_volume": {
+        "name": "TTS-volume"
+      },
+      "type": {
+        "name": "Type"
+      },
+      "volume": {
+        "name": "Volume"
+      },
+      "wake_alarm_volume": {
+        "name": "Wekvolume"
+      },
+      "yellow_target": {
+        "name": "Doel geel"
+      }
+    },
+    "select": {
+      "active_control": {
+        "name": "Actieve sturing"
+      },
+      "charging_mode": {
+        "name": "Laadmodus"
+      },
+      "limit_mode": {
+        "name": "Begrenzingsmodus"
+      },
+      "mode": {
+        "name": "Modus"
+      },
+      "mode_after_timer": {
+        "name": "Modus na timer"
+      },
+      "mode_after_unplugging": {
+        "name": "Modus na loskoppelen"
+      },
+      "mood": {
+        "name": "Sfeer"
+      },
+      "operating_mode": {
+        "name": "Bedrijfsmodus"
+      },
+      "profile": {
+        "name": "Profiel"
+      },
+      "rest_mode_display": {
+        "name": "Weergave in rustmodus"
+      },
+      "service_mode": {
+        "name": "Servicemodus"
+      },
+      "temperature_mode": {
+        "name": "Temperatuurmodus"
+      },
+      "valve_position": {
+        "name": "Klepstand"
+      },
+      "wake_alarm_sound": {
+        "name": "Wekgeluid"
+      },
+      "zone": {
+        "name": "Zone"
+      }
+    },
     "sensor": {
+      "active_alarm": {
+        "name": "Actief alarm"
+      },
+      "active_loads": {
+        "name": "Actieve verbruikers"
+      },
+      "active_moods": {
+        "name": "Actieve sferen"
+      },
+      "active_output": {
+        "name": "Actieve uitgang"
+      },
+      "active_since": {
+        "name": "Actief sinds"
+      },
+      "active_until": {
+        "name": "Actief tot"
+      },
+      "actual": {
+        "name": "Actueel"
+      },
+      "alarm": {
+        "name": "Alarm"
+      },
+      "alarm_cause": {
+        "name": "Alarmoorzaak"
+      },
+      "alarm_level": {
+        "name": "Alarmniveau"
+      },
+      "alarm_started": {
+        "name": "Alarm gestart"
+      },
+      "assigned_power": {
+        "name": "Toegewezen vermogen"
+      },
+      "audioserver_state": {
+        "name": "Audioserverstatus"
+      },
+      "authentication": {
+        "name": "Authenticatie"
+      },
+      "available_power": {
+        "name": "Beschikbaar vermogen"
+      },
+      "average_power": {
+        "name": "Gemiddeld vermogen"
+      },
+      "background_colour": {
+        "name": "Achtergrondkleur"
+      },
+      "background_image": {
+        "name": "Achtergrondafbeelding"
+      },
+      "backup_supply_until": {
+        "name": "Noodstroomvoorziening tot"
+      },
+      "battery": {
+        "name": "Batterij"
+      },
+      "battery_input": {
+        "name": "Batterij-ingang"
+      },
+      "battery_power": {
+        "name": "Batterijvermogen"
+      },
+      "battery_state_of_charge": {
+        "name": "Laadtoestand batterij"
+      },
+      "bench_temperature": {
+        "name": "Banktemperatuur"
+      },
+      "button_type": {
+        "name": "Knoptype"
+      },
+      "charging_time": {
+        "name": "Laadtijd"
+      },
+      "client_state": {
+        "name": "Clientstatus"
+      },
+      "closed": {
+        "name": "Gesloten"
+      },
+      "co2_factor": {
+        "name": "CO2-factor"
+      },
+      "codes_changed": {
+        "name": "Codes gewijzigd"
+      },
+      "collector_temperature": {
+        "name": "Collectortemperatuur"
+      },
+      "control_info": {
+        "name": "Regelinfo"
+      },
+      "cooling_demand": {
+        "name": "Koelvraag"
+      },
+      "cover_closed": {
+        "name": "Afdekking gesloten"
+      },
+      "current_alarm": {
+        "name": "Huidig alarm"
+      },
+      "current_power": {
+        "name": "Huidig vermogen"
+      },
+      "current_price": {
+        "name": "Huidige prijs"
+      },
+      "current_status": {
+        "name": "Huidige status"
+      },
+      "current_volume": {
+        "name": "Huidig volume"
+      },
+      "cycle": {
+        "name": "Cyclus"
+      },
+      "cycle_end": {
+        "name": "Einde cyclus"
+      },
+      "cycle_remaining": {
+        "name": "Resterende cyclustijd"
+      },
+      "cycle_start": {
+        "name": "Start cyclus"
+      },
+      "data_source": {
+        "name": "Gegevensbron"
+      },
+      "day_after_tomorrow": {
+        "name": "Overmorgen"
+      },
+      "daylight": {
+        "name": "Daglicht"
+      },
+      "demand": {
+        "name": "Vraag"
+      },
+      "device_name": {
+        "name": "Apparaatnaam"
+      },
+      "device_state": {
+        "name": "Apparaattoestand"
+      },
+      "device_status": {
+        "name": "Apparaatstatus"
+      },
+      "device_type": {
+        "name": "Apparaattype"
+      },
+      "disabled_features": {
+        "name": "Uitgeschakelde functies"
+      },
+      "disabled_until": {
+        "name": "Uitgeschakeld tot"
+      },
+      "display_unit": {
+        "name": "Weergave-eenheid"
+      },
+      "earnings_today": {
+        "name": "Opbrengst vandaag"
+      },
+      "eco_power": {
+        "name": "Eco-vermogen"
+      },
+      "eco_price": {
+        "name": "Eco-prijs"
+      },
+      "emergency_heat_until": {
+        "name": "Noodverwarming tot"
+      },
+      "energy": {
+        "name": "Energie"
+      },
+      "entries": {
+        "name": "Items"
+      },
+      "error": {
+        "name": "Fout"
+      },
+      "expected_precipitation": {
+        "name": "Verwachte neerslag"
+      },
+      "export_price": {
+        "name": "Terugleverprijs"
+      },
+      "fan_timer_until": {
+        "name": "Ventilatortimer tot"
+      },
+      "firmware": {
+        "name": "Firmware"
+      },
+      "forecast_time": {
+        "name": "Voorspellingstijd"
+      },
+      "frost_protection_temperature": {
+        "name": "Vorstbeveiligingstemperatuur"
+      },
+      "green": {
+        "name": "Groen"
+      },
+      "green_target": {
+        "name": "Doel groen"
+      },
+      "grid_power": {
+        "name": "Netvermogen"
+      },
+      "group": {
+        "name": "Groep"
+      },
+      "heating_demand": {
+        "name": "Warmtevraag"
+      },
+      "humidity": {
+        "name": "Luchtvochtigheid"
+      },
+      "import_price": {
+        "name": "Afnameprijs"
+      },
+      "indoor_temperature": {
+        "name": "Binnentemperatuur"
+      },
+      "info": {
+        "name": "Info"
+      },
+      "ip_address": {
+        "name": "IP-adres"
+      },
+      "iterations": {
+        "name": "Herhalingen"
+      },
+      "last_access": {
+        "name": "Laatste toegang"
+      },
+      "last_activation": {
+        "name": "Laatste activering"
+      },
+      "last_bell": {
+        "name": "Laatste bel"
+      },
+      "level": {
+        "name": "Niveau"
+      },
+      "limited_by": {
+        "name": "Begrensd door"
+      },
+      "lock_reason": {
+        "name": "Vergrendelreden"
+      },
+      "locked_loads": {
+        "name": "Vergrendelde verbruikers"
+      },
+      "locked_until": {
+        "name": "Vergrendeld tot"
+      },
+      "loxone_last_keep_alive_message": {
+        "name": "Loxone laatste keep-alive-bericht"
+      },
+      "loxone_notifications": {
+        "name": "Loxone-meldingen"
+      },
+      "loxone_software_version": {
+        "name": "Loxone-softwareversie"
+      },
+      "maintenance_interval": {
+        "name": "Onderhoudsinterval"
+      },
+      "maximum_air_quality": {
+        "name": "Maximale luchtkwaliteit"
+      },
+      "maximum_entries": {
+        "name": "Maximaal aantal items"
+      },
+      "maximum_expected_precipitation": {
+        "name": "Maximale verwachte neerslag"
+      },
+      "maximum_humidity": {
+        "name": "Maximale luchtvochtigheid"
+      },
+      "maximum_limit": {
+        "name": "Maximumlimiet"
+      },
+      "maximum_position": {
+        "name": "Maximale positie"
+      },
+      "maximum_power": {
+        "name": "Maximaal vermogen"
+      },
+      "maximum_price": {
+        "name": "Maximumprijs"
+      },
+      "maximum_technical_power": {
+        "name": "Technisch maximaal vermogen"
+      },
+      "maximum_volume": {
+        "name": "Maximaal volume"
+      },
+      "minimum_limit": {
+        "name": "Minimumlimiet"
+      },
+      "minimum_position": {
+        "name": "Minimale positie"
+      },
+      "minimum_runtime": {
+        "name": "Minimale looptijd"
+      },
+      "missed_bells": {
+        "name": "Gemiste belletjes"
+      },
+      "mode_timer_until": {
+        "name": "Modustimer tot"
+      },
+      "music_server_state": {
+        "name": "Music Server-status"
+      },
+      "next_alarm": {
+        "name": "Volgend alarm"
+      },
+      "next_alarm_level": {
+        "name": "Volgend alarmniveau"
+      },
+      "next_alarm_name": {
+        "name": "Naam volgend alarm"
+      },
+      "next_level_at": {
+        "name": "Volgend niveau om"
+      },
+      "next_level_delay": {
+        "name": "Vertraging tot volgend niveau"
+      },
+      "next_level_delay_total": {
+        "name": "Totale vertraging tot volgend niveau"
+      },
+      "next_period": {
+        "name": "Volgende periode"
+      },
+      "notifications_disabled_until": {
+        "name": "Meldingen uitgeschakeld tot"
+      },
+      "one_time_pulse": {
+        "name": "Eenmalige puls"
+      },
+      "open": {
+        "name": "Open"
+      },
+      "operating_mode": {
+        "name": "Bedrijfsmodus"
+      },
+      "outdoor_temperature": {
+        "name": "Buitentemperatuur"
+      },
+      "outdoor_temperature_data": {
+        "name": "Gegevens buitentemperatuur"
+      },
+      "outdoor_temperature_used": {
+        "name": "Gebruikte buitentemperatuur"
+      },
+      "overdue_since": {
+        "name": "Achterstallig sinds"
+      },
       "override_reason": {
         "state": {
           "none": "Geen",
@@ -57,6 +1061,168 @@
           "fixed": "Vaste setpoint"
         }
       },
+      "override_until": {
+        "name": "Overbrugging tot"
+      },
+      "period": {
+        "name": "Periode"
+      },
+      "play_state": {
+        "name": "Afspeelstatus"
+      },
+      "position": {
+        "name": "Positie"
+      },
+      "power": {
+        "name": "Vermogen"
+      },
+      "power_source": {
+        "name": "Stroombron"
+      },
+      "price_per_hour": {
+        "name": "Prijs per uur"
+      },
+      "price_per_kwh": {
+        "name": "Prijs per kWh"
+      },
+      "priority_price": {
+        "name": "Prioriteitsprijs"
+      },
+      "production_power": {
+        "name": "Productievermogen"
+      },
+      "production_today": {
+        "name": "Productie vandaag"
+      },
+      "production_total": {
+        "name": "Productie totaal"
+      },
+      "rain_in_the_last_24_h": {
+        "name": "Regen in de laatste 24 u"
+      },
+      "remaining_until_maintenance": {
+        "name": "Resterend tot onderhoud"
+      },
+      "reset_input": {
+        "name": "Reset-ingang"
+      },
+      "ringing_remaining": {
+        "name": "Resterende beltijd"
+      },
+      "schedule": {
+        "name": "Schema"
+      },
+      "sensor_alarms": {
+        "name": "Sensoralarmen"
+      },
+      "serial_number": {
+        "name": "Serienummer"
+      },
+      "service_mode_remaining": {
+        "name": "Resterende tijd servicemodus"
+      },
+      "session_energy": {
+        "name": "Energie van de sessie"
+      },
+      "snooze_remaining": {
+        "name": "Resterende sluimertijd"
+      },
+      "speaker_configuration": {
+        "name": "Luidsprekerconfiguratie"
+      },
+      "speed": {
+        "name": "Snelheid"
+      },
+      "stage": {
+        "name": "Trap"
+      },
+      "start_time": {
+        "name": "Starttijd"
+      },
+      "step": {
+        "name": "Stap"
+      },
+      "stopped_by": {
+        "name": "Gestopt door"
+      },
+      "storage_power": {
+        "name": "Opslagvermogen"
+      },
+      "storage_state_of_charge": {
+        "name": "Laadtoestand opslag"
+      },
+      "target_position": {
+        "name": "Doelpositie"
+      },
+      "target_temperature": {
+        "name": "Doeltemperatuur"
+      },
+      "temperature": {
+        "name": "Temperatuur"
+      },
+      "temperature_mode": {
+        "name": "Temperatuurmodus"
+      },
+      "temperature_support": {
+        "name": "Temperatuurondersteuning"
+      },
+      "temporary_limitation": {
+        "name": "Tijdelijke begrenzing"
+      },
+      "threshold": {
+        "name": "Drempel"
+      },
+      "tilted": {
+        "name": "Gekanteld"
+      },
+      "time_server": {
+        "name": "Tijdserver"
+      },
+      "time_zone_offset": {
+        "name": "Tijdzoneverschil"
+      },
+      "timer_alarm_at": {
+        "name": "Timeralarm om"
+      },
+      "timer_duration": {
+        "name": "Timerduur"
+      },
+      "timer_remaining": {
+        "name": "Resterende timertijd"
+      },
+      "today": {
+        "name": "Vandaag"
+      },
+      "tomorrow": {
+        "name": "Morgen"
+      },
+      "total": {
+        "name": "Totaal"
+      },
+      "total_neg": {
+        "name": "Totaal negatief"
+      },
+      "type": {
+        "name": "Type"
+      },
+      "update_channel": {
+        "name": "Updatekanaal"
+      },
+      "used_power": {
+        "name": "Gebruikt vermogen"
+      },
+      "valve_position": {
+        "name": "Klepstand"
+      },
+      "ventilation_reason": {
+        "name": "Ventilatiereden"
+      },
+      "wallboxes": {
+        "name": "Laadpalen"
+      },
+      "water_level": {
+        "name": "Waterniveau"
+      },
       "window_state": {
         "state": {
           "closed": "Gesloten",
@@ -65,11 +1231,132 @@
           "locked": "Vergrendeld",
           "unlocked": "Ontgrendeld"
         }
+      },
+      "yellow": {
+        "name": "Geel"
+      },
+      "yellow_target": {
+        "name": "Doel geel"
       }
     },
     "switch": {
+      "adaptive_brightness": {
+        "name": "Adaptieve helderheid"
+      },
+      "airplay": {
+        "name": "AirPlay"
+      },
+      "ambient_mode": {
+        "name": "Ambientmodus"
+      },
       "audio_diagnostics": {
         "name": "Audiodiagnostiek"
+      },
+      "automatic": {
+        "name": "Automatisch"
+      },
+      "automatic_brightness": {
+        "name": "Automatische helderheid"
+      },
+      "bluetooth": {
+        "name": "Bluetooth"
+      },
+      "charge": {
+        "name": "Laden"
+      },
+      "charging_allowed": {
+        "name": "Laden toegestaan"
+      },
+      "comfort_override": {
+        "name": "Comfortoverbrugging"
+      },
+      "display": {
+        "name": "Scherm"
+      },
+      "display_always_on_battery": {
+        "name": "Scherm altijd aan (batterij)"
+      },
+      "display_always_on_power": {
+        "name": "Scherm altijd aan (net)"
+      },
+      "do_not_disturb": {
+        "name": "Niet storen"
+      },
+      "drain_valve": {
+        "name": "Aftapventiel"
+      },
+      "eco": {
+        "name": "Eco"
+      },
+      "emergency_heat": {
+        "name": "Noodverwarming"
+      },
+      "fan": {
+        "name": "Ventilator"
+      },
+      "header_style": {
+        "name": "Kopstijl"
+      },
+      "heating_approved": {
+        "name": "Verwarmen vrijgegeven"
+      },
+      "inputs_disabled": {
+        "name": "Ingangen uitgeschakeld"
+      },
+      "light_mode": {
+        "name": "Lichtmodus"
+      },
+      "live_video_on_bell": {
+        "name": "Livevideo bij bellen"
+      },
+      "loudness": {
+        "name": "Loudness"
+      },
+      "motion_detection": {
+        "name": "Bewegingsdetectie"
+      },
+      "mute_doorbell": {
+        "name": "Deurbel dempen"
+      },
+      "night_mode": {
+        "name": "Nachtmodus"
+      },
+      "pump": {
+        "name": "Pomp"
+      },
+      "screensaver_shows_date_and_weather": {
+        "name": "Schermbeveiliging toont datum en weer"
+      },
+      "service_mode": {
+        "name": "Servicemodus"
+      },
+      "spotify_connect": {
+        "name": "Spotify Connect"
+      },
+      "touch_protection": {
+        "name": "Aanraakbeveiliging"
+      },
+      "wake_alarm_sloping": {
+        "name": "Oplopend wekgeluid"
+      }
+    },
+    "text": {
+      "background_colour": {
+        "name": "Achtergrondkleur"
+      },
+      "green_name": {
+        "name": "Naam groen"
+      },
+      "voice_replies": {
+        "name": "Spraakantwoorden"
+      },
+      "yellow_name": {
+        "name": "Naam geel"
+      }
+    },
+    "time": {
+      "start_time": {
+        "name": "Starttijd"
       }
     }
   },

@@ -1,5 +1,452 @@
 {
   "entity": {
+    "binary_sensor": {
+      "acknowledged": {
+        "name": "Acknowledged"
+      },
+      "acoustic_alarm": {
+        "name": "Acoustic alarm"
+      },
+      "active": {
+        "name": "Active"
+      },
+      "active_control": {
+        "name": "Active control"
+      },
+      "alarm": {
+        "name": "Alarm"
+      },
+      "alarm_signals_off": {
+        "name": "Alarm signals off"
+      },
+      "audioserver_online": {
+        "name": "Audioserver online"
+      },
+      "automatic_allowed": {
+        "name": "Automatic allowed"
+      },
+      "backup_mode": {
+        "name": "Backup mode"
+      },
+      "battery_defective": {
+        "name": "Battery defective"
+      },
+      "battery_empty": {
+        "name": "Battery empty"
+      },
+      "battery_missing": {
+        "name": "Battery missing"
+      },
+      "battery_needs_service": {
+        "name": "Battery needs service"
+      },
+      "battery_test_active": {
+        "name": "Battery test active"
+      },
+      "battery_test_finished": {
+        "name": "Battery test finished"
+      },
+      "battery_test_ok": {
+        "name": "Battery test OK"
+      },
+      "bell": {
+        "name": "Bell"
+      },
+      "charging": {
+        "name": "Charging"
+      },
+      "charging_finished": {
+        "name": "Charging finished"
+      },
+      "client_online": {
+        "name": "Client online"
+      },
+      "confirmation_needed": {
+        "name": "Confirmation needed"
+      },
+      "connected": {
+        "name": "Connected"
+      },
+      "cooling_period": {
+        "name": "Cooling period"
+      },
+      "cover_closing": {
+        "name": "Cover closing"
+      },
+      "cover_opening": {
+        "name": "Cover opening"
+      },
+      "cycle_abortable": {
+        "name": "Cycle abortable"
+      },
+      "door": {
+        "name": "Door"
+      },
+      "drying": {
+        "name": "Drying"
+      },
+      "ems_alarm": {
+        "name": "EMS alarm"
+      },
+      "enabled": {
+        "name": "Enabled"
+      },
+      "green_alarm": {
+        "name": "Green alarm"
+      },
+      "green_connected": {
+        "name": "Green connected"
+      },
+      "heat_overload": {
+        "name": "Heat overload"
+      },
+      "heating": {
+        "name": "Heating"
+      },
+      "heating_period": {
+        "name": "Heating period"
+      },
+      "internet_error": {
+        "name": "Internet error"
+      },
+      "invalid_value": {
+        "name": "Invalid value"
+      },
+      "leave_active": {
+        "name": "Leave active"
+      },
+      "load_management": {
+        "name": "Load management"
+      },
+      "load_shedding": {
+        "name": "Load shedding"
+      },
+      "locked": {
+        "name": "Locked"
+      },
+      "locked_on": {
+        "name": "Locked on"
+      },
+      "mail_received": {
+        "name": "Mail received"
+      },
+      "maintenance_due": {
+        "name": "Maintenance due"
+      },
+      "maximum_power_exceeded": {
+        "name": "Maximum power exceeded"
+      },
+      "music_server_online": {
+        "name": "Music Server online"
+      },
+      "nfc_available": {
+        "name": "NFC available"
+      },
+      "notifications_disabled_by_input": {
+        "name": "Notifications disabled by input"
+      },
+      "online": {
+        "name": "Online"
+      },
+      "overcurrent": {
+        "name": "Overcurrent"
+      },
+      "overheating": {
+        "name": "Overheating"
+      },
+      "overridden_by_logic": {
+        "name": "Overridden by logic"
+      },
+      "parcel_received": {
+        "name": "Parcel received"
+      },
+      "phase_switching": {
+        "name": "Phase switching"
+      },
+      "power": {
+        "name": "Power"
+      },
+      "presence": {
+        "name": "Presence"
+      },
+      "priority": {
+        "name": "Priority"
+      },
+      "problem": {
+        "name": "Problem"
+      },
+      "pump": {
+        "name": "Pump"
+      },
+      "rain": {
+        "name": "Rain"
+      },
+      "ready": {
+        "name": "Ready"
+      },
+      "reset_active": {
+        "name": "Reset active"
+      },
+      "ringing": {
+        "name": "Ringing"
+      },
+      "safety_shutdown": {
+        "name": "Safety shutdown"
+      },
+      "temperature_regulation_active": {
+        "name": "Temperature regulation active"
+      },
+      "test_alarm": {
+        "name": "Test alarm"
+      },
+      "timer_alarm": {
+        "name": "Timer alarm"
+      },
+      "urgent_alarm": {
+        "name": "Urgent alarm"
+      },
+      "vehicle_connected": {
+        "name": "Vehicle connected"
+      },
+      "water_low": {
+        "name": "Water low"
+      },
+      "weather_service_error": {
+        "name": "Weather service error"
+      },
+      "yellow_alarm": {
+        "name": "Yellow alarm"
+      },
+      "yellow_connected": {
+        "name": "Yellow connected"
+      }
+    },
+    "button": {
+      "acknowledge": {
+        "name": "Acknowledge"
+      },
+      "acknowledge_error": {
+        "name": "Acknowledge error"
+      },
+      "acknowledge_filter_change": {
+        "name": "Acknowledge filter change"
+      },
+      "all_off": {
+        "name": "All off"
+      },
+      "automatic_off": {
+        "name": "Automatic off"
+      },
+      "automatic_on": {
+        "name": "Automatic on"
+      },
+      "cancel_cycle": {
+        "name": "Cancel cycle"
+      },
+      "child_lock_off": {
+        "name": "Child lock off"
+      },
+      "child_lock_on": {
+        "name": "Child lock on"
+      },
+      "close_cover": {
+        "name": "Close cover"
+      },
+      "confirm_alarm": {
+        "name": "Confirm alarm"
+      },
+      "confirm_mail": {
+        "name": "Confirm mail"
+      },
+      "confirm_parcel": {
+        "name": "Confirm parcel"
+      },
+      "dismiss": {
+        "name": "Dismiss"
+      },
+      "dismiss_ringing": {
+        "name": "Dismiss ringing"
+      },
+      "down": {
+        "name": "Down"
+      },
+      "enable": {
+        "name": "Enable"
+      },
+      "enable_notifications": {
+        "name": "Enable notifications"
+      },
+      "force_close": {
+        "name": "Force close"
+      },
+      "force_open": {
+        "name": "Force open"
+      },
+      "full_down": {
+        "name": "Full down"
+      },
+      "full_up": {
+        "name": "Full up"
+      },
+      "go_to_start_screen": {
+        "name": "Go to start screen"
+      },
+      "make_active": {
+        "name": "Make active"
+      },
+      "manage_now": {
+        "name": "Manage now"
+      },
+      "music_server_standby": {
+        "name": "Music Server standby"
+      },
+      "mute": {
+        "name": "Mute"
+      },
+      "next": {
+        "name": "Next"
+      },
+      "next_favourite": {
+        "name": "Next favourite"
+      },
+      "next_mood": {
+        "name": "Next mood"
+      },
+      "next_output": {
+        "name": "Next output"
+      },
+      "next_phase": {
+        "name": "Next phase"
+      },
+      "on_at_target_temperature": {
+        "name": "On at target temperature"
+      },
+      "open_cover": {
+        "name": "Open cover"
+      },
+      "partially_open": {
+        "name": "Partially open"
+      },
+      "pause": {
+        "name": "Pause"
+      },
+      "play": {
+        "name": "Play"
+      },
+      "presence_off": {
+        "name": "Presence off"
+      },
+      "presence_on": {
+        "name": "Presence on"
+      },
+      "previous": {
+        "name": "Previous"
+      },
+      "previous_mood": {
+        "name": "Previous mood"
+      },
+      "previous_output": {
+        "name": "Previous output"
+      },
+      "pulse": {
+        "name": "Pulse"
+      },
+      "pulse_daily": {
+        "name": "Pulse daily"
+      },
+      "quit_alarm": {
+        "name": "Quit alarm"
+      },
+      "reset": {
+        "name": "Reset"
+      },
+      "reset_all": {
+        "name": "Reset all"
+      },
+      "reset_maintenance": {
+        "name": "Reset maintenance"
+      },
+      "shade": {
+        "name": "Shade"
+      },
+      "skip_delay": {
+        "name": "Skip delay"
+      },
+      "snooze": {
+        "name": "Snooze"
+      },
+      "start": {
+        "name": "Start"
+      },
+      "start_backwash": {
+        "name": "Start backwash"
+      },
+      "start_circulate": {
+        "name": "Start circulate"
+      },
+      "start_cycle": {
+        "name": "Start cycle"
+      },
+      "start_drain": {
+        "name": "Start drain"
+      },
+      "start_drill": {
+        "name": "Start drill"
+      },
+      "start_filter": {
+        "name": "Start filter"
+      },
+      "start_ignore_rain": {
+        "name": "Start (ignore rain)"
+      },
+      "start_test_alarm": {
+        "name": "Start test alarm"
+      },
+      "start_timer": {
+        "name": "Start timer"
+      },
+      "stop": {
+        "name": "Stop"
+      },
+      "stop_emergency_heat_timer": {
+        "name": "Stop emergency heat timer"
+      },
+      "stop_fan_timer": {
+        "name": "Stop fan timer"
+      },
+      "stop_mode_timer": {
+        "name": "Stop mode timer"
+      },
+      "stop_timer": {
+        "name": "Stop timer"
+      },
+      "toggle": {
+        "name": "Toggle"
+      },
+      "trigger_alarm": {
+        "name": "Trigger alarm"
+      },
+      "up": {
+        "name": "Up"
+      },
+      "volume_down": {
+        "name": "Volume down"
+      },
+      "volume_up": {
+        "name": "Volume up"
+      },
+      "wake_music_server": {
+        "name": "Wake Music Server"
+      }
+    },
+    "calendar": {
+      "operating_mode_schedule": {
+        "name": "Operating mode schedule"
+      },
+      "schedule": {
+        "name": "Schedule"
+      }
+    },
     "climate": {
       "room_controller_v2": {
         "state_attributes": {
@@ -42,7 +489,564 @@
         }
       }
     },
+    "datetime": {
+      "emergency_heat_timer": {
+        "name": "Emergency heat timer"
+      },
+      "fan_timer": {
+        "name": "Fan timer"
+      },
+      "mode_timer": {
+        "name": "Mode timer"
+      },
+      "one_time_pulse": {
+        "name": "One-time pulse"
+      }
+    },
+    "light": {
+      "master_brightness": {
+        "name": "Master brightness"
+      }
+    },
+    "number": {
+      "alarm_volume": {
+        "name": "Alarm volume"
+      },
+      "ambient_mode_reactivation": {
+        "name": "Ambient mode reactivation"
+      },
+      "bell_images": {
+        "name": "Bell images"
+      },
+      "bell_volume": {
+        "name": "Bell volume"
+      },
+      "brightness": {
+        "name": "Brightness"
+      },
+      "brightness_gain": {
+        "name": "Brightness gain"
+      },
+      "buzzer_volume": {
+        "name": "Buzzer volume"
+      },
+      "charging_limit": {
+        "name": "Charging limit"
+      },
+      "default_volume": {
+        "name": "Default volume"
+      },
+      "display_brightness": {
+        "name": "Display brightness"
+      },
+      "green_target": {
+        "name": "Green target"
+      },
+      "group_volume": {
+        "name": "Group volume"
+      },
+      "manual_limit": {
+        "name": "Manual limit"
+      },
+      "maximum_speed_with_presence": {
+        "name": "Maximum speed with presence"
+      },
+      "maximum_speed_without_presence": {
+        "name": "Maximum speed without presence"
+      },
+      "maximum_storage_power": {
+        "name": "Maximum storage power"
+      },
+      "maximum_temperature_for_heating": {
+        "name": "Maximum temperature for heating"
+      },
+      "maximum_volume": {
+        "name": "Maximum volume"
+      },
+      "minimum_speed_with_presence": {
+        "name": "Minimum speed with presence"
+      },
+      "minimum_speed_without_presence": {
+        "name": "Minimum speed without presence"
+      },
+      "minimum_state_of_charge": {
+        "name": "Minimum state of charge"
+      },
+      "minimum_temperature_for_cooling": {
+        "name": "Minimum temperature for cooling"
+      },
+      "overrun_time": {
+        "name": "Overrun time"
+      },
+      "position": {
+        "name": "Position"
+      },
+      "prepare_duration": {
+        "name": "Prepare duration"
+      },
+      "presence_duration": {
+        "name": "Presence duration"
+      },
+      "pulse_duration": {
+        "name": "Pulse duration"
+      },
+      "rest_mode_after": {
+        "name": "Rest mode after"
+      },
+      "rest_mode_brightness": {
+        "name": "Rest mode brightness"
+      },
+      "ring_duration": {
+        "name": "Ring duration"
+      },
+      "screensaver_brightness": {
+        "name": "Screensaver brightness"
+      },
+      "snooze_duration": {
+        "name": "Snooze duration"
+      },
+      "speaker_volume": {
+        "name": "Speaker volume"
+      },
+      "swimming_machine": {
+        "name": "Swimming machine"
+      },
+      "target_humidity": {
+        "name": "Target humidity"
+      },
+      "target_temperature": {
+        "name": "Target temperature"
+      },
+      "timer_duration": {
+        "name": "Timer duration"
+      },
+      "tts_volume": {
+        "name": "TTS volume"
+      },
+      "type": {
+        "name": "Type"
+      },
+      "volume": {
+        "name": "Volume"
+      },
+      "wake_alarm_volume": {
+        "name": "Wake alarm volume"
+      },
+      "yellow_target": {
+        "name": "Yellow target"
+      }
+    },
+    "select": {
+      "active_control": {
+        "name": "Active control"
+      },
+      "charging_mode": {
+        "name": "Charging mode"
+      },
+      "limit_mode": {
+        "name": "Limit mode"
+      },
+      "mode": {
+        "name": "Mode"
+      },
+      "mode_after_timer": {
+        "name": "Mode after timer"
+      },
+      "mode_after_unplugging": {
+        "name": "Mode after unplugging"
+      },
+      "mood": {
+        "name": "Mood"
+      },
+      "operating_mode": {
+        "name": "Operating mode"
+      },
+      "profile": {
+        "name": "Profile"
+      },
+      "rest_mode_display": {
+        "name": "Rest mode display"
+      },
+      "service_mode": {
+        "name": "Service mode"
+      },
+      "temperature_mode": {
+        "name": "Temperature mode"
+      },
+      "valve_position": {
+        "name": "Valve position"
+      },
+      "wake_alarm_sound": {
+        "name": "Wake alarm sound"
+      },
+      "zone": {
+        "name": "Zone"
+      }
+    },
     "sensor": {
+      "active_alarm": {
+        "name": "Active alarm"
+      },
+      "active_loads": {
+        "name": "Active loads"
+      },
+      "active_moods": {
+        "name": "Active moods"
+      },
+      "active_output": {
+        "name": "Active output"
+      },
+      "active_since": {
+        "name": "Active since"
+      },
+      "active_until": {
+        "name": "Active until"
+      },
+      "actual": {
+        "name": "Actual"
+      },
+      "alarm": {
+        "name": "Alarm"
+      },
+      "alarm_cause": {
+        "name": "Alarm cause"
+      },
+      "alarm_level": {
+        "name": "Alarm level"
+      },
+      "alarm_started": {
+        "name": "Alarm started"
+      },
+      "assigned_power": {
+        "name": "Assigned power"
+      },
+      "audioserver_state": {
+        "name": "Audioserver state"
+      },
+      "authentication": {
+        "name": "Authentication"
+      },
+      "available_power": {
+        "name": "Available power"
+      },
+      "average_power": {
+        "name": "Average power"
+      },
+      "background_colour": {
+        "name": "Background colour"
+      },
+      "background_image": {
+        "name": "Background image"
+      },
+      "backup_supply_until": {
+        "name": "Backup supply until"
+      },
+      "battery": {
+        "name": "Battery"
+      },
+      "battery_input": {
+        "name": "Battery input"
+      },
+      "battery_power": {
+        "name": "Battery power"
+      },
+      "battery_state_of_charge": {
+        "name": "Battery state of charge"
+      },
+      "bench_temperature": {
+        "name": "Bench temperature"
+      },
+      "button_type": {
+        "name": "Button type"
+      },
+      "charging_time": {
+        "name": "Charging time"
+      },
+      "client_state": {
+        "name": "Client state"
+      },
+      "closed": {
+        "name": "Closed"
+      },
+      "co2_factor": {
+        "name": "CO2 factor"
+      },
+      "codes_changed": {
+        "name": "Codes changed"
+      },
+      "collector_temperature": {
+        "name": "Collector temperature"
+      },
+      "control_info": {
+        "name": "Control info"
+      },
+      "cooling_demand": {
+        "name": "Cooling demand"
+      },
+      "cover_closed": {
+        "name": "Cover closed"
+      },
+      "current_alarm": {
+        "name": "Current alarm"
+      },
+      "current_power": {
+        "name": "Current power"
+      },
+      "current_price": {
+        "name": "Current price"
+      },
+      "current_status": {
+        "name": "Current status"
+      },
+      "current_volume": {
+        "name": "Current volume"
+      },
+      "cycle": {
+        "name": "Cycle"
+      },
+      "cycle_end": {
+        "name": "Cycle end"
+      },
+      "cycle_remaining": {
+        "name": "Cycle remaining"
+      },
+      "cycle_start": {
+        "name": "Cycle start"
+      },
+      "data_source": {
+        "name": "Data source"
+      },
+      "day_after_tomorrow": {
+        "name": "Day after tomorrow"
+      },
+      "daylight": {
+        "name": "Daylight"
+      },
+      "demand": {
+        "name": "Demand"
+      },
+      "device_name": {
+        "name": "Device name"
+      },
+      "device_state": {
+        "name": "Device state"
+      },
+      "device_status": {
+        "name": "Device status"
+      },
+      "device_type": {
+        "name": "Device type"
+      },
+      "disabled_features": {
+        "name": "Disabled features"
+      },
+      "disabled_until": {
+        "name": "Disabled until"
+      },
+      "display_unit": {
+        "name": "Display unit"
+      },
+      "earnings_today": {
+        "name": "Earnings today"
+      },
+      "eco_power": {
+        "name": "Eco power"
+      },
+      "eco_price": {
+        "name": "Eco price"
+      },
+      "emergency_heat_until": {
+        "name": "Emergency heat until"
+      },
+      "energy": {
+        "name": "Energy"
+      },
+      "entries": {
+        "name": "Entries"
+      },
+      "error": {
+        "name": "Error"
+      },
+      "expected_precipitation": {
+        "name": "Expected precipitation"
+      },
+      "export_price": {
+        "name": "Export price"
+      },
+      "fan_timer_until": {
+        "name": "Fan timer until"
+      },
+      "firmware": {
+        "name": "Firmware"
+      },
+      "forecast_time": {
+        "name": "Forecast time"
+      },
+      "frost_protection_temperature": {
+        "name": "Frost protection temperature"
+      },
+      "green": {
+        "name": "Green"
+      },
+      "green_target": {
+        "name": "Green target"
+      },
+      "grid_power": {
+        "name": "Grid power"
+      },
+      "group": {
+        "name": "Group"
+      },
+      "heating_demand": {
+        "name": "Heating demand"
+      },
+      "humidity": {
+        "name": "Humidity"
+      },
+      "import_price": {
+        "name": "Import price"
+      },
+      "indoor_temperature": {
+        "name": "Indoor temperature"
+      },
+      "info": {
+        "name": "Info"
+      },
+      "ip_address": {
+        "name": "IP address"
+      },
+      "iterations": {
+        "name": "Iterations"
+      },
+      "last_access": {
+        "name": "Last access"
+      },
+      "last_activation": {
+        "name": "Last activation"
+      },
+      "last_bell": {
+        "name": "Last bell"
+      },
+      "level": {
+        "name": "Level"
+      },
+      "limited_by": {
+        "name": "Limited by"
+      },
+      "lock_reason": {
+        "name": "Lock reason"
+      },
+      "locked_loads": {
+        "name": "Locked loads"
+      },
+      "locked_until": {
+        "name": "Locked until"
+      },
+      "loxone_last_keep_alive_message": {
+        "name": "Loxone Last Keep Alive Message"
+      },
+      "loxone_notifications": {
+        "name": "Loxone Notifications"
+      },
+      "loxone_software_version": {
+        "name": "Loxone Software Version"
+      },
+      "maintenance_interval": {
+        "name": "Maintenance interval"
+      },
+      "maximum_air_quality": {
+        "name": "Maximum air quality"
+      },
+      "maximum_entries": {
+        "name": "Maximum entries"
+      },
+      "maximum_expected_precipitation": {
+        "name": "Maximum expected precipitation"
+      },
+      "maximum_humidity": {
+        "name": "Maximum humidity"
+      },
+      "maximum_limit": {
+        "name": "Maximum limit"
+      },
+      "maximum_position": {
+        "name": "Maximum position"
+      },
+      "maximum_power": {
+        "name": "Maximum power"
+      },
+      "maximum_price": {
+        "name": "Maximum price"
+      },
+      "maximum_technical_power": {
+        "name": "Maximum technical power"
+      },
+      "maximum_volume": {
+        "name": "Maximum volume"
+      },
+      "minimum_limit": {
+        "name": "Minimum limit"
+      },
+      "minimum_position": {
+        "name": "Minimum position"
+      },
+      "minimum_runtime": {
+        "name": "Minimum runtime"
+      },
+      "missed_bells": {
+        "name": "Missed bells"
+      },
+      "mode_timer_until": {
+        "name": "Mode timer until"
+      },
+      "music_server_state": {
+        "name": "Music Server state"
+      },
+      "next_alarm": {
+        "name": "Next alarm"
+      },
+      "next_alarm_level": {
+        "name": "Next alarm level"
+      },
+      "next_alarm_name": {
+        "name": "Next alarm name"
+      },
+      "next_level_at": {
+        "name": "Next level at"
+      },
+      "next_level_delay": {
+        "name": "Next level delay"
+      },
+      "next_level_delay_total": {
+        "name": "Next level delay total"
+      },
+      "next_period": {
+        "name": "Next period"
+      },
+      "notifications_disabled_until": {
+        "name": "Notifications disabled until"
+      },
+      "one_time_pulse": {
+        "name": "One-time pulse"
+      },
+      "open": {
+        "name": "Open"
+      },
+      "operating_mode": {
+        "name": "Operating mode"
+      },
+      "outdoor_temperature": {
+        "name": "Outdoor temperature"
+      },
+      "outdoor_temperature_data": {
+        "name": "Outdoor temperature data"
+      },
+      "outdoor_temperature_used": {
+        "name": "Outdoor temperature used"
+      },
+      "overdue_since": {
+        "name": "Overdue since"
+      },
       "override_reason": {
         "state": {
           "none": "None",
@@ -57,6 +1061,168 @@
           "fixed": "Fixed Setpoint"
         }
       },
+      "override_until": {
+        "name": "Override until"
+      },
+      "period": {
+        "name": "Period"
+      },
+      "play_state": {
+        "name": "Play state"
+      },
+      "position": {
+        "name": "Position"
+      },
+      "power": {
+        "name": "Power"
+      },
+      "power_source": {
+        "name": "Power source"
+      },
+      "price_per_hour": {
+        "name": "Price per hour"
+      },
+      "price_per_kwh": {
+        "name": "Price per kWh"
+      },
+      "priority_price": {
+        "name": "Priority price"
+      },
+      "production_power": {
+        "name": "Production power"
+      },
+      "production_today": {
+        "name": "Production today"
+      },
+      "production_total": {
+        "name": "Production total"
+      },
+      "rain_in_the_last_24_h": {
+        "name": "Rain in the last 24 h"
+      },
+      "remaining_until_maintenance": {
+        "name": "Remaining until maintenance"
+      },
+      "reset_input": {
+        "name": "Reset input"
+      },
+      "ringing_remaining": {
+        "name": "Ringing remaining"
+      },
+      "schedule": {
+        "name": "Schedule"
+      },
+      "sensor_alarms": {
+        "name": "Sensor alarms"
+      },
+      "serial_number": {
+        "name": "Serial number"
+      },
+      "service_mode_remaining": {
+        "name": "Service mode remaining"
+      },
+      "session_energy": {
+        "name": "Session energy"
+      },
+      "snooze_remaining": {
+        "name": "Snooze remaining"
+      },
+      "speaker_configuration": {
+        "name": "Speaker configuration"
+      },
+      "speed": {
+        "name": "Speed"
+      },
+      "stage": {
+        "name": "Stage"
+      },
+      "start_time": {
+        "name": "Start time"
+      },
+      "step": {
+        "name": "Step"
+      },
+      "stopped_by": {
+        "name": "Stopped by"
+      },
+      "storage_power": {
+        "name": "Storage power"
+      },
+      "storage_state_of_charge": {
+        "name": "Storage state of charge"
+      },
+      "target_position": {
+        "name": "Target position"
+      },
+      "target_temperature": {
+        "name": "Target temperature"
+      },
+      "temperature": {
+        "name": "Temperature"
+      },
+      "temperature_mode": {
+        "name": "Temperature mode"
+      },
+      "temperature_support": {
+        "name": "Temperature support"
+      },
+      "temporary_limitation": {
+        "name": "Temporary limitation"
+      },
+      "threshold": {
+        "name": "Threshold"
+      },
+      "tilted": {
+        "name": "Tilted"
+      },
+      "time_server": {
+        "name": "Time server"
+      },
+      "time_zone_offset": {
+        "name": "Time zone offset"
+      },
+      "timer_alarm_at": {
+        "name": "Timer alarm at"
+      },
+      "timer_duration": {
+        "name": "Timer duration"
+      },
+      "timer_remaining": {
+        "name": "Timer remaining"
+      },
+      "today": {
+        "name": "Today"
+      },
+      "tomorrow": {
+        "name": "Tomorrow"
+      },
+      "total": {
+        "name": "Total"
+      },
+      "total_neg": {
+        "name": "Total Neg"
+      },
+      "type": {
+        "name": "Type"
+      },
+      "update_channel": {
+        "name": "Update channel"
+      },
+      "used_power": {
+        "name": "Used power"
+      },
+      "valve_position": {
+        "name": "Valve position"
+      },
+      "ventilation_reason": {
+        "name": "Ventilation reason"
+      },
+      "wallboxes": {
+        "name": "Wallboxes"
+      },
+      "water_level": {
+        "name": "Water level"
+      },
       "window_state": {
         "state": {
           "closed": "Closed",
@@ -65,11 +1231,132 @@
           "locked": "Locked",
           "unlocked": "Unlocked"
         }
+      },
+      "yellow": {
+        "name": "Yellow"
+      },
+      "yellow_target": {
+        "name": "Yellow target"
       }
     },
     "switch": {
+      "adaptive_brightness": {
+        "name": "Adaptive brightness"
+      },
+      "airplay": {
+        "name": "AirPlay"
+      },
+      "ambient_mode": {
+        "name": "Ambient mode"
+      },
       "audio_diagnostics": {
         "name": "Audio diagnostics"
+      },
+      "automatic": {
+        "name": "Automatic"
+      },
+      "automatic_brightness": {
+        "name": "Automatic brightness"
+      },
+      "bluetooth": {
+        "name": "Bluetooth"
+      },
+      "charge": {
+        "name": "Charge"
+      },
+      "charging_allowed": {
+        "name": "Charging allowed"
+      },
+      "comfort_override": {
+        "name": "Comfort Override"
+      },
+      "display": {
+        "name": "Display"
+      },
+      "display_always_on_battery": {
+        "name": "Display always on (battery)"
+      },
+      "display_always_on_power": {
+        "name": "Display always on (power)"
+      },
+      "do_not_disturb": {
+        "name": "Do not disturb"
+      },
+      "drain_valve": {
+        "name": "Drain valve"
+      },
+      "eco": {
+        "name": "Eco"
+      },
+      "emergency_heat": {
+        "name": "Emergency heat"
+      },
+      "fan": {
+        "name": "Fan"
+      },
+      "header_style": {
+        "name": "Header style"
+      },
+      "heating_approved": {
+        "name": "Heating approved"
+      },
+      "inputs_disabled": {
+        "name": "Inputs disabled"
+      },
+      "light_mode": {
+        "name": "Light mode"
+      },
+      "live_video_on_bell": {
+        "name": "Live video on bell"
+      },
+      "loudness": {
+        "name": "Loudness"
+      },
+      "motion_detection": {
+        "name": "Motion detection"
+      },
+      "mute_doorbell": {
+        "name": "Mute doorbell"
+      },
+      "night_mode": {
+        "name": "Night mode"
+      },
+      "pump": {
+        "name": "Pump"
+      },
+      "screensaver_shows_date_and_weather": {
+        "name": "Screensaver shows date and weather"
+      },
+      "service_mode": {
+        "name": "Service mode"
+      },
+      "spotify_connect": {
+        "name": "Spotify Connect"
+      },
+      "touch_protection": {
+        "name": "Touch protection"
+      },
+      "wake_alarm_sloping": {
+        "name": "Wake alarm sloping"
+      }
+    },
+    "text": {
+      "background_colour": {
+        "name": "Background colour"
+      },
+      "green_name": {
+        "name": "Green name"
+      },
+      "voice_replies": {
+        "name": "Voice replies"
+      },
+      "yellow_name": {
+        "name": "Yellow name"
+      }
+    },
+    "time": {
+      "start_time": {
+        "name": "Start time"
       }
     }
   },

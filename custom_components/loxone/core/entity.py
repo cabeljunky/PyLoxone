@@ -7,8 +7,10 @@ unavailable while the connection to the Miniserver is down.
 
 from __future__ import annotations
 
+import json
 import logging
 import re
+from pathlib import Path
 from functools import cached_property
 
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
@@ -24,6 +26,26 @@ from .entry import entry_coordinator
 from .router import MessageRouter
 
 _LOGGER = logging.getLogger(__name__)
+
+
+def _translated_names() -> dict[str, dict[str, str]]:
+    """platform -> English entity name -> translation key, from translations/en.json.
+
+    Read once at import (Home Assistant imports the integration outside the
+    event loop).
+    """
+    path = Path(__file__).parents[1] / "translations" / "en.json"
+    entity = json.loads(path.read_text(encoding="utf-8")).get("entity", {})
+    return {
+        platform: {value["name"]: key for key, value in keys.items() if isinstance(value, dict) and "name" in value}
+        for platform, keys in entity.items()
+    }
+
+
+# Entity names from the code ("Online", "Position") are translated (rule
+# entity-translations): an entity whose name on its device is one of these
+# gets that translation key. Names from the structure file are not in it.
+TRANSLATED_NAMES = _translated_names()
 
 
 def name_on_device(name: str, device_name: str | None) -> str | None:
@@ -170,16 +192,46 @@ class LoxoneEntity(Entity):
     _attr_has_entity_name = True
     _relative_name = True
 
-    @property
-    def name(self):
-        """The name on the device: None for the device's main entity.
-
-        Not cached: the name is read before the device info is set.
-        """
+    def _name_on_device(self) -> str | None:
         name = self._attr_name
         if not self._relative_name:
             return name
         return name_on_device(name, (self.device_info or {}).get("name"))
+
+    @property
+    def translation_key(self) -> str | None:
+        """The class's translation key, or the one of the entity's name on its device."""
+        explicit = getattr(self, "_attr_translation_key", None)
+        if explicit is not None:
+            return explicit
+        platform = getattr(self, "platform", None)
+        if platform is None or not hasattr(self, "_attr_name"):
+            return None
+        return TRANSLATED_NAMES.get(platform.domain, {}).get(self._name_on_device())
+
+    def _translated(self, translations: dict[str, str]) -> str | None:
+        key = self._name_translation_key if self.translation_key is not None else None
+        return translations.get(key) if key else None
+
+    @property
+    def name(self):
+        """The name on the device: None for the device's main entity.
+
+        Translated when it is a name of the code. Not cached: the name is
+        read before the device info is set.
+        """
+        platform_data = getattr(self, "platform_data", None)
+        if platform_data and (translated := self._translated(platform_data.platform_translations)):
+            return translated
+        return self._name_on_device()
+
+    @property
+    def suggested_object_id(self) -> str | None:
+        """The entity ID comes from the English name, whatever the language."""
+        platform_data = getattr(self, "platform_data", None)
+        if platform_data and (translated := self._translated(platform_data.object_id_platform_translations)):
+            return translated
+        return self._name_on_device()
 
     @name.setter
     def name(self, value):
