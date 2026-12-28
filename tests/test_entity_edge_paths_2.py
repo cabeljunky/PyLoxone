@@ -144,3 +144,22 @@ def test_no_heating_period_without_a_serial_and_no_coordinator_without_hass():
 
     assert heating_period_entities(None, None, SimpleNamespace(serial=None, miniserver_id=None)) == []
     assert entry_coordinator(None, "entry") is None
+
+
+async def test_number_range_errors_and_long_values():
+    from custom_components.loxone.platforms.number import LoxoneNumber
+
+    selector = LoxoneNumber(_control("ValueSelector", {"value": "v", "min": "lo", "max": "hi", "step": "st"},
+                                     details={"format": "%.0f%%"}))
+    _quiet(selector)
+    await selector.event_handler(SimpleNamespace(data={"lo": 5, "hi": 50, "st": 5, "v": ["x"] * 100}))
+    assert (selector.native_min_value, selector.native_max_value, selector.native_step) == (5, 50, 5)
+    assert len(selector.native_value) == 255
+    await selector.event_handler(SimpleNamespace(data={"v": {"a": 1}}))
+    assert selector.native_value == "{'a': 1}"
+    assert selector.native_unit_of_measurement == "%"
+
+    analog = LoxoneNumber(_control("UpDownAnalog", {"value": "v", "error": "e"}))
+    _quiet(analog)
+    await analog.event_handler(SimpleNamespace(data={"e": 1, "v": 3}))
+    assert analog.native_value == "unknown"

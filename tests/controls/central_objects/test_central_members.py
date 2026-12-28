@@ -78,3 +78,24 @@ async def test_a_member_keeps_its_parent(hass):
     assert link_central_members(hass, entry, structure) == 1
     assert devices.async_get(member.id).via_device_id == own_parent.id
     assert devices.async_get(other.id).via_device_id is not None
+
+
+async def test_odd_centrals_and_audio_groups_are_skipped(hass):
+    from pytest_homeassistant_custom_component.common import MockConfigEntry
+
+    from custom_components.loxone.controls.central_objects.members import link_audio_groups, link_central_members
+
+    entry = MockConfigEntry(domain="loxone")
+    entry.add_to_hass(hass)
+    devices = dr.async_get(hass)
+    zone = devices.async_get_or_create(config_entry_id=entry.entry_id, identifiers={("loxone", "zone-1")})
+    structure = {"controls": {
+        "c-1": _central("c-1", "CentralJalousie", "No members", []),
+        "z-1": {"type": "AudioZoneV2", "uuidAction": "zone-1",
+                "details": {"groupObjects": [{"uuid": "zone-1"}, "odd", {"uuid": "missing"}]}},
+        "z-2": {"type": "AudioZoneV2", "uuidAction": "zone-2", "details": {"groupObjects": [{"uuid": "zone-1"}]}},
+    }}
+    assert link_central_members(hass, entry, structure) == 0
+    assert link_audio_groups(hass, entry, structure) == 0
+    assert link_audio_groups(hass, entry, None) == 0
+    assert devices.async_get(zone.id).via_device_id is None
