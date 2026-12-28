@@ -26,8 +26,8 @@ def _jalousie(animation, automatic=True, **details):
 async def test_buttons_follow_the_animation(animation, opened, closed, slats):
     buttons = build(Platform.BUTTON, _jalousie(animation))
     by_key = buttons.by_key()
-    assert by_key["full-up"].name == f"Living {opened}"
-    assert by_key["full-down"].name == f"Living {closed}"
+    assert by_key["full-up"].full_name == f"Living {opened}"
+    assert by_key["full-down"].full_name == f"Living {closed}"
     assert ("shade" in by_key) is slats
     assert ("target-slats" in build(Platform.SENSOR, _jalousie(animation)).by_key()) is slats
     for key in ("full-up", "full-down", "stop"):

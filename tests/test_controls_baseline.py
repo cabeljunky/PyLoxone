@@ -13,6 +13,8 @@ from __future__ import annotations
 import json
 import logging
 import os
+
+import pytest
 from datetime import datetime
 from pathlib import Path
 
@@ -161,3 +163,12 @@ async def test_no_duplicate_entities_are_dropped(
         if record.levelno >= logging.ERROR and any(marker in record.getMessage() for marker in _DUPLICATE_MARKERS)
     ]
     assert not duplicates, "entities were dropped as duplicates:\n" + "\n".join(duplicates)
+
+
+@pytest.mark.parametrize("snapshot", ["controls_baseline", "controls_baseline_subcontrols", "controls_real_shapes",
+                                      "controls_real_shapes_2", "controls_spec_types"])
+def test_every_entity_is_named_relative_to_its_device(snapshot):
+    """Rule has-entity-name: Home Assistant puts the device name in front."""
+    records = json.loads((Path(__file__).parent / "snapshots" / f"{snapshot}.json").read_text())
+    assert [r["entity_id"] for r in records if not r["registry"]["has_entity_name"]] == []
+

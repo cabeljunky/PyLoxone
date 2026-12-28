@@ -108,8 +108,8 @@ async def test_entities_only_for_present_states_and_conditions(registry):
     entities, _ = _build(Platform.SENSOR, _loxconfig(_control()))
     assert [e.unique_id for e in entities] == [PARENT, f"{PARENT}-big"]
     main, big = entities
-    assert main.name == "Block"
-    assert big.name == "Block Big"
+    assert main.full_name == "Block"
+    assert big.full_name == "Block Big"
     assert main.native_unit_of_measurement == "h"
     await main.event_handler(_event(**{"s-value": 2.5, "other": 1}))
     assert main.native_value == 2.5
@@ -188,7 +188,7 @@ async def test_sub_control_gets_its_own_device_below_the_parent(registry):
     device = sub.device_info
     assert field(device, "model") == "TestChild"
     assert field(device, "name") == "Block Log"
-    assert sub.name == "Block Log"
+    assert sub.full_name == "Block Log"
     assert field(device, "via_device") == (DOMAIN, PARENT)
     assert field(device, "suggested_area") == "Garden"
     assert sub.extra_state_attributes["parent_type"] == "SomeParent"

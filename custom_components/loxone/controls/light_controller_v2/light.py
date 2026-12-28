@@ -221,7 +221,7 @@ class LoxoneLightControllerV2(LightControllerActionsMixin, LoxoneEntity, LightEn
 
         self.type = "LightControllerV2"
         self._attr_device_info = get_or_create_device(
-            self.unique_id, self.name, self.type, self.room
+            self.unique_id, self._attr_name, self.type, self.room
         )
 
     # No device class: lights have none in Home Assistant (the Loxone type
@@ -318,7 +318,7 @@ class LoxoneLightControllerV2(LightControllerActionsMixin, LoxoneEntity, LightEn
                 # Already on: no command - a plain turn-on must not steal
                 # the running mood or brightness.
                 _LOGGER.debug(
-                    "Light %s is already on; ignoring plain turn_on", self.name
+                    "Light %s is already on; ignoring plain turn_on", self._attr_name
                 )
         self.async_schedule_update_ha_state()
 
@@ -334,7 +334,7 @@ class LoxoneLightControllerV2(LightControllerActionsMixin, LoxoneEntity, LightEn
             return parse_lox_json(data[self.states[state]])
         except (TypeError, ValueError):
             _LOGGER.warning(
-                "Ignoring invalid %s of %s: %r", state, self.name, data[self.states[state]]
+                "Ignoring invalid %s of %s: %r", state, self._attr_name, data[self.states[state]]
             )
             return None
 
@@ -479,7 +479,7 @@ class LoxoneLightControllerV2(LightControllerActionsMixin, LoxoneEntity, LightEn
             # into _attr_state (verify empirically).
             _LOGGER.debug(
                 "LightControllerV2 %s: unexpected own-uuid event %r",
-                self.name,
+                self._attr_name,
                 event.data[self.uuidAction],
             )
 

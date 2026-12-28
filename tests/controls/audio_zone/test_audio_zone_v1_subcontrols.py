@@ -1,6 +1,5 @@
 """AudioZone (V1): the sub-entities next to the media player (structure file 17.3)."""
 
-import pytest
 from homeassistant.const import Platform
 
 from tests.spec_helpers import build, make_control, push
@@ -16,7 +15,7 @@ def _zone(**details):
 
 
 def test_sub_entities():
-    names = lambda platform, **d: {e.name for e in build(platform, _zone(**d))}
+    names = lambda platform, **d: {e.full_name for e in build(platform, _zone(**d))}
     assert names(Platform.SENSOR) == {"Kitchen Music Server state", "Kitchen Maximum volume",
                                       "Kitchen Equalizer settings"}
     assert "Kitchen Client state" in names(Platform.SENSOR, clientType=1)  # UPnP clients only
@@ -31,19 +30,19 @@ def test_sub_entities():
 async def test_values_and_commands():
     sensors = build(Platform.SENSOR, _zone())
     await push(sensors, serverState=-2, maxVolume=80)
-    by_name = {e.name: e for e in sensors}
+    by_name = {e.full_name: e for e in sensors}
     assert by_name["Kitchen Music Server state"].native_value == "not_reachable"
     assert by_name["Kitchen Maximum volume"].native_value == 80
 
     switches = build(Platform.SWITCH, _zone())
     await push(switches, enableAirPlay=1, enableSpotifyConnect=0)
-    airplay, spotify = sorted(switches, key=lambda e: e.name)
+    airplay, spotify = sorted(switches, key=lambda e: e.full_name)
     assert airplay.is_on is True and spotify.is_on is False
     await airplay.async_turn_off()
     await spotify.async_turn_on()
 
     numbers = build(Platform.NUMBER, _zone())
-    tts = next(e for e in numbers if e.name == "Kitchen TTS volume")
+    tts = next(e for e in numbers if e.full_name == "Kitchen TTS volume")
     await tts.async_set_native_value(40)
 
     buttons = build(Platform.BUTTON, _zone())

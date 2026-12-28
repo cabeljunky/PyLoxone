@@ -35,7 +35,7 @@ async def test_room_controller_schedule(freezer):
                       "mode": "s-mode"}}
     parent = make_control("IRoomControllerV2", IRC, ["tempActual"], name="Office", subControls={sub["uuidAction"]: sub})
     schedule = _schedule(parent, {"3": "Monday"})
-    assert schedule.name == "Office Heating and Cooling Schedule"
+    assert schedule.full_name == "Office Heating and Cooling Schedule"
     assert schedule.entity_registry_enabled_default is True
     table = {"default_value": 0.0, "entries": [
         {"mode": 3, "from": 360, "to": 1320, "need_activate": False, "value": 1.0},
@@ -114,7 +114,7 @@ async def test_room_controller_operating_mode_by_name():
            "states": {"value": "s-value", "mode": "s-mode", "modeList": "s-modes"}}
     parent = make_control("IRoomControllerV2", IRC, ["tempActual"], name="Office", subControls={sub["uuidAction"]: sub})
     sensor = _operating_mode(parent, {"10": "Party"})
-    assert sensor.name == "Office Heating and Cooling Operating mode"
+    assert sensor.full_name == "Office Heating and Cooling Operating mode"
     assert sensor.entity_registry_enabled_default is False
     await push([sensor], mode=10)
     assert sensor.native_value == "Party"

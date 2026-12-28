@@ -9,12 +9,10 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.const import Platform
 
 from custom_components.loxone.core import helpers
-from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls import wallbox_manager
 from custom_components.loxone.controls.wallbox2 import update_mode_command
 from custom_components.loxone.controls.wallbox_manager import node_value_command, parse_node_values
 from tests.spec_helpers import build, make_control, push
-from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 BOX = "wb000000-0000-0000-ffff000000000010"
 MANAGER = "wb000000-0000-0000-ffff000000000011"
@@ -47,7 +45,7 @@ async def test_mode_entities():
     assert {k for k in keys if k.startswith("mode-")} == {"mode-1-limit", "mode-1-price", "mode-3-limit",
                                                           "mode-3-price"}
     limit = keys["mode-1-limit"]
-    assert limit.name == "Carport Mode 1 limit"
+    assert limit.full_name == "Carport Mode 1 limit"
     assert limit.native_value == 4.2
     assert limit.native_max_value == 11.0
     await limit.async_set_native_value(30)
@@ -98,14 +96,14 @@ def test_parse_node_values():
     assert node_value_command(MANAGER, ["g-1", "w-1"]) == f"jdev/sps/io/{MANAGER}/getNodeValue/g-1;w-1"
 
 
-async def test_node_entities_are_polled(hass):
+async def test_node_entities_are_polled(hass, monkeypatch):
     sensors = build(Platform.SENSOR, _manager()).by_key()
     flags = build(Platform.BINARY_SENSOR, _manager()).by_key()
     node_keys = {k for k in [*sensors, *flags] if k.startswith("node-")}
     assert node_keys == {"node-g-1-used", "node-g-1-fuse", "node-w-1-used", "node-w-1-assigned",
                          "node-w-1-limitedby", "node-w-1-demand", "node-w-1-priority"}
     used = sensors["node-w-1-used"]
-    assert used.name == "Manager Left used power"
+    assert used.full_name == "Manager Left used power"
     assert used.available is False
 
     reply = json.dumps({"LL": {"control": f"dev/sps/io/{MANAGER}/getNodeValue/g-1;w-1", "Code": "200",
@@ -113,9 +111,10 @@ async def test_node_entities_are_polled(hass):
                                          "w-1": {"assigned": 3, "used": 2.5, "limitedBy": 3, "demand": 1,
                                                  "priority": 0}}}})
     api = Mock(is_connected=True, _request_bare_reply=AsyncMock(return_value=reply))
-    entry = MockConfigEntry(domain=DOMAIN, entry_id="entry")
-    entry.add_to_hass(hass)
-    entry.runtime_data = Mock(api=api)
+    import custom_components.loxone.controls.wallbox_manager as wallbox_manager
+
+    monkeypatch.setattr(wallbox_manager, "entry_coordinator",
+                        lambda hass, entry_id: Mock(api=api) if entry_id == "entry" else None)
     entities = [used, sensors["node-w-1-limitedby"], sensors["node-g-1-fuse"], flags["node-w-1-demand"],
                 flags["node-w-1-priority"]]
     for entity in entities:

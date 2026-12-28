@@ -22,7 +22,7 @@ async def test_sensors_follow_details():
     await push(list(sensors.values()), tempActual=26.5, custom1=7.2, coverPosition=0.25, currentCycle=1,
                valvePosition=-1, currentTempMode=4, error=0, waterLevel=120)
     assert sensors[""].native_value == 26.5
-    assert sensors["custom1"].name == "Pool pH"
+    assert sensors["custom1"].full_name == "Pool pH"
     assert sensors["custom1"].native_unit_of_measurement == "pH"
     assert sensors["cover-position"].native_value == 25
     assert sensors["cycle"].native_value == "filter"

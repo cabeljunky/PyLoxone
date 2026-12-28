@@ -121,7 +121,8 @@ async def test_startup_renames_entries_created_by_the_old_version(hass, mock_con
         # name that itself ends in 2 (the "Cinema Light 2" of the fixture)
         # is not a duplicate.
         assert not any(
-            e.entity_id.endswith("_2") and not (e.original_name or "").endswith("2")
+            e.entity_id.endswith("_2")
+            and not (hass.states.get(e.entity_id).attributes.get("friendly_name") or "").endswith("2")
             for e in registry.entities.values()
             if e.config_entry_id == mock_entry.entry_id
         )

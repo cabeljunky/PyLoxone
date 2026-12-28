@@ -57,7 +57,7 @@ TABLE = {"default_value": 0.0, "entries": [
 async def test_weekday_entries_are_events(freezer):
     freezer.move_to("2026-12-01 12:00:00+00:00")
     calendar = _calendar(_room_controller(), operating_modes={"7": "Friday", "8": "Saturday"})
-    assert calendar.name == "Office Heating and Cooling Schedule"
+    assert calendar.full_name == "Office Heating and Cooling Schedule"
     await push([calendar], entries=TABLE, modes=MODES)
     events = await _events(calendar, (2026, 12, 18), (2026, 12, 20))
     assert [(e.summary, e.start, e.end) for e in events] == [

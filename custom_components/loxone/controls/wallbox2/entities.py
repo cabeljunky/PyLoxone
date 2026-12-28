@@ -281,7 +281,7 @@ class LoxoneWallbox2Select(LoxoneWallbox2Entity, SelectEntity):
         mode_id = self._label_to_id.get(option)
         if mode_id is None:
             _LOGGER.warning(
-                "Unknown mode '%s' for Loxone wallbox %s", option, self.name
+                "Unknown mode '%s' for Loxone wallbox %s", option, self._attr_name
             )
             return
         self._send(CMD_SET_MODE.format(mode_id))

@@ -95,6 +95,7 @@ class LoxonePeriodSensor(CoordinatorEntity[PeriodCoordinator], BinarySensorEntit
     """On while today lies in the heating (cooling) period."""
 
     _attr_has_entity_name = True
+    _relative_name = False
 
     def __init__(self, coordinator: PeriodCoordinator, miniserver: MiniServer, key: str, name: str, icon: str) -> None:
         super().__init__(coordinator)

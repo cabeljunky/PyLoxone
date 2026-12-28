@@ -152,7 +152,7 @@ class _MiniserverAudioZone(LoxoneEntity, MediaPlayerEntity):
         self._volume_step: float | None = None
 
         self.type = "AudioZoneV2"
-        self._attr_device_info = get_or_create_device(self.unique_id, self.name, self.type, self.room)
+        self._attr_device_info = get_or_create_device(self.unique_id, self._attr_name, self.type, self.room)
         details = getattr(self, "details", None) or {}
         self._group_uuids = group_object_uuids(details)
         self._attr_extra_state_attributes.update(

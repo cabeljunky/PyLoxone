@@ -165,7 +165,7 @@ def test_storage_meter_gets_its_state_of_charge():
 
     entities = _setup_meter_entities(_storage_config())
     (charge,) = [e for e in entities if isinstance(e, LoxoneMeterChargeSensor)]
-    assert charge.name == "Stromzähler State of charge"
+    assert charge.full_name == "Stromzähler State of charge"
     assert charge.device_class == SensorDeviceClass.BATTERY
     assert charge.native_unit_of_measurement == "%"
     assert charge.unique_id == "uuid-storage-charge"
@@ -185,7 +185,7 @@ def test_water_tank_gets_a_fill_level_and_no_battery():
     level = _subsensors_by_suffix(entities)["Level"]
     assert level.device_class == SensorDeviceClass.VOLUME_STORAGE
     (fill,) = [e for e in entities if isinstance(e, LoxoneMeterChargeSensor)]
-    assert fill.name == "Stromzähler Fill level"
+    assert fill.full_name == "Stromzähler Fill level"
     assert fill.device_class is None
 
 

@@ -39,7 +39,7 @@ async def _events(calendar, first, after_last):
 
 async def test_alarms_are_events_with_the_alarm_clock_name():
     calendar = _calendar()
-    assert calendar.name == "Bedroom alarm Schedule"
+    assert calendar.full_name == "Bedroom alarm Schedule"
     await push([calendar], entryList=ENTRIES, isEnabled=1, ringDuration=600)
     # Friday 18 and Saturday 19 December 2026.
     events = await _events(calendar, (2026, 12, 18), (2026, 12, 20))

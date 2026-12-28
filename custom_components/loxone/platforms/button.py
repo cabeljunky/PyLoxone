@@ -131,7 +131,7 @@ class LoxoneButton(ControlEntity, ButtonEntity):
         """Return device information."""
         return DeviceInfo(
             identifiers={(DOMAIN, self.unique_id)},
-            name=self.name,
+            name=self._attr_name,
             manufacturer="Loxone",
             model=self.type,
             suggested_area=self.room,

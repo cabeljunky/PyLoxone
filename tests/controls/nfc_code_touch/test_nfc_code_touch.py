@@ -26,7 +26,7 @@ async def test_states():
 
 async def test_output_buttons():
     buttons = build(Platform.BUTTON, make_control("NfcCodeTouch", UUID, STATES, details=OUTPUTS, isSecured=False))
-    assert [b.name for b in buttons] == ["NfcCodeTouch Front door", "NfcCodeTouch Garage"]
+    assert [b.full_name for b in buttons] == ["NfcCodeTouch Front door", "NfcCodeTouch Garage"]
     for button in buttons:
         await button.async_press()
     assert buttons.sent == ["output/1", "output/3"]

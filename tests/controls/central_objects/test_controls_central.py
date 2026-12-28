@@ -51,7 +51,7 @@ def _receive(light, **values):
 
 def test_one_visible_light():
     (light,) = _light()
-    assert light.name == "All lights"
+    assert light.full_name == "All lights"
     assert light.entity_registry_visible_default is True
 
 

@@ -371,6 +371,7 @@ class _WindowContactEntity(LoxoneEntity):
     """Reads one contact's value out of its monitor's ``windowStates``."""
 
     _attr_has_entity_name = True
+    _relative_name = False
     _unique_id_suffix = ""
 
     def __init__(self, contact: WindowContact, initial: list[int | None] | None = None) -> None:
@@ -536,6 +537,7 @@ class LoxoneWindowMonitorCountSensor(LoxoneEntity, SensorEntity):
     """One of a monitor's ``num*`` counters."""
 
     _attr_has_entity_name = True
+    _relative_name = False
     _attr_state_class = SensorStateClass.MEASUREMENT
 
     def __init__(self, monitor: WindowMonitorControl, state_key: str) -> None:
@@ -574,6 +576,7 @@ class LoxoneWindowMonitorSensor(LoxoneEntity, BinarySensorEntity):
     """
 
     _attr_has_entity_name = True
+    _relative_name = False
     _attr_name = None
     _attr_device_class = BinarySensorDeviceClass.WINDOW
 

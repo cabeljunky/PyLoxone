@@ -156,7 +156,7 @@ def test_entities_share_one_device_and_follow_the_room():
 
 def test_names():
     cfg = _loxconfig(_control())
-    names = {e.unique_id.removeprefix(f"{UUID}-"): e.name for e in
+    names = {e.unique_id.removeprefix(f"{UUID}-"): e.full_name for e in
              build_sensors(cfg) + build_binary_sensors(cfg)}
     # mode 2 ("Peak Overload"): currentPower is the average power
     assert names["current-power"] == "Load Manager Average power"
@@ -180,8 +180,8 @@ def test_power_names_follow_the_mode(mode, current, peak_overload):
     if mode is not None:
         details["mode"] = mode
     sensors = _by_suffix(build_sensors(_loxconfig(_control(details=details))))
-    assert sensors["current-power"].name == f"Load Manager {current}"
-    assert sensors["peak-overload-power"].name == f"Load Manager {peak_overload}"
+    assert sensors["current-power"].full_name == f"Load Manager {current}"
+    assert sensors["peak-overload-power"].full_name == f"Load Manager {peak_overload}"
 
 
 def test_power_label_keeps_other_names():
@@ -191,7 +191,7 @@ def test_power_label_keeps_other_names():
 def test_load_without_name_gets_a_default():
     loads = [{"id": 4, "power": 1}]
     cfg = _loxconfig(_control(details={"loads": loads}))
-    names = [e.name for e in build_binary_sensors(cfg)]
+    names = [e.full_name for e in build_binary_sensors(cfg)]
     assert "Load Manager Load 5 locked" in names
 
 

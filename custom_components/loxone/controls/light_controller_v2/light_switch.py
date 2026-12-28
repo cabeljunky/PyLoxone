@@ -34,11 +34,11 @@ class LoxoneLightSwitch(ControlEntity, LightEntity):
         if self._light_controller_id:
             self.type = "LightControllerV2"
             self._attr_entity_registry_enabled_default = control.get("enabled_default", True)
-            self._attr_device_info = light_circuit_device(control, self.name, self.room)
+            self._attr_device_info = light_circuit_device(control, self._attr_name, self.room)
         else:
             self.type = "Light"
             self._attr_device_info = get_or_create_device(
-                self.unique_id, self.name, self.type, self.room
+                self.unique_id, self._attr_name, self.type, self.room
             )
 
         state_attributes = {

@@ -540,7 +540,7 @@ class LoxoneSensor(LoxoneEntity, SensorEntity):
         # The device model is the Loxone type (InfoOnlyAnalog) when the
         # factory gives it; sub-sensors share their parent's device.
         self._attr_device_info = get_or_create_device(
-            _uuid, self.name, kwargs.get("model") or self.type, self.room
+            _uuid, self._attr_name, kwargs.get("model") or self.type, self.room
         )
 
     def classify(self, custom: tuple[LoxoneEntityDescription, ...] = ()) -> None:
@@ -551,7 +551,7 @@ class LoxoneSensor(LoxoneEntity, SensorEntity):
         """
         desc = match_sensor_description(
             unit=self._attr_native_unit_of_measurement,
-            name=self.name,
+            name=self._attr_name,
             category=self._category,
             custom=custom,
         )

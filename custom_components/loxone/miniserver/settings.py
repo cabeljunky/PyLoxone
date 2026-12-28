@@ -95,6 +95,7 @@ class MiniserverConfigSensor(CoordinatorEntity[MiniserverConfigCoordinator], Sen
     """One setting of the Miniserver."""
 
     _attr_has_entity_name = True
+    _relative_name = False
     _attr_entity_category = EntityCategory.DIAGNOSTIC
 
     def __init__(self, coordinator: MiniserverConfigCoordinator, miniserver: MiniServer, key: str, name: str,

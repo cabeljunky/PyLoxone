@@ -61,6 +61,7 @@ class AudioDiagnosticsSwitch(SwitchEntity):
     """Explicit local collection preference; never a household control."""
 
     _attr_has_entity_name = True
+    _relative_name = False
     _attr_name = "Audio diagnostics"
     _attr_translation_key = "audio_diagnostics"
     _attr_entity_category = EntityCategory.DIAGNOSTIC

@@ -30,6 +30,6 @@ async def test_power_prices_and_root_nodes(control_type):
     assert sensors["production-power"].native_value == 4.2
     assert sensors["production-power"].native_unit_of_measurement == "kW"
     assert sensors["production-power"].device_class == SensorDeviceClass.POWER
-    assert sensors["actual1"].name == f"{control_type} House"
+    assert sensors["actual1"].full_name == f"{control_type} House"
     assert sensors["actual1"].native_value == 2.5
     assert sensors["import-price"].native_value == 0.31

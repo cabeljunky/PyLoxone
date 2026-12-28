@@ -118,7 +118,7 @@ class LoxoneVentilation(LoxoneEntity, FanEntity):
 
         # The Loxone type, for the device model and the ``device_type`` attribute.
         self.type = "Ventilation"
-        self._attr_device_info = get_or_create_device(self.unique_id, self.name, self.type, self.room)
+        self._attr_device_info = get_or_create_device(self.unique_id, self._attr_name, self.type, self.room)
         self._modes = ventilation_modes(self._details)
 
     @property

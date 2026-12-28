@@ -20,7 +20,7 @@ def test_light_circuits_are_devices_of_their_own_type_below_the_controller():
         device = entry["device"]
         assert device["via_device"] == [[LIGHT_CONTROLLER, "loxone"]]
         assert device["model"] in {"Dimmer", "EIBDimmer", "Switch", "ColorPickerV2"}
-        assert device["name"] == entry["original_name"]
+        assert device["name"] == entry["attributes"]["friendly_name"]
         assert device["suggested_area"] == "Parlour"
     assert {e["device"]["model"] for e in circuits} == {"Dimmer", "Switch", "ColorPickerV2"}
 

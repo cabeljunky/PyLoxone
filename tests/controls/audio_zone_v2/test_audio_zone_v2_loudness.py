@@ -53,7 +53,7 @@ def test_only_with_audioserver_playback():
     assert loudness_switches(CONTROL, _ctx(coordinator)) == []
     setup_audioservers(coordinator, _entry(), TWO)
     (switch,) = loudness_switches(CONTROL, _ctx(coordinator))
-    assert switch.name == "Kitchen Loudness" and switch.unique_id == f"{CONTROL['uuidAction']}-loudness"
+    assert switch.full_name == "Kitchen Loudness" and switch.unique_id == f"{CONTROL['uuidAction']}-loudness"
     assert switch.entity_category == EntityCategory.CONFIG
     assert switch._commands is coordinator.audio_servers["ms-1"][1]
     # Metadata only: no commands, no switch.

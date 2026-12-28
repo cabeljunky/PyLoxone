@@ -8,7 +8,9 @@ from ...core.const import SENDDOMAIN
 
 
 class Loxonelightscene(Scene):
-    """Representation of a Loxone light scene."""
+    """Representation of a Loxone light scene (no device: the name is whole)."""
+
+    _attr_has_entity_name = True
 
     def __init__(self, name, mood_id, uuid, light_controller_id):
         """Initialize the scene."""

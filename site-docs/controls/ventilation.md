@@ -12,17 +12,16 @@ What one block of this type becomes in the test structure files. Which entities 
 
 | Entity | Platform | Category | Device class | State | Enabled |
 |---|---|---|---|---|---|
-| - Presence | `binary_sensor` |  | `presence` |  | yes |
+| Presence | `binary_sensor` |  | `presence` |  | yes |
 | Acknowledge filter change | `button` | `config` |  |  | yes |
 | (the block itself) | `fan` |  |  |  | yes |
 | Maximum speed with presence | `number` | `config` |  | `presenceMax` | yes |
 | Maximum speed without presence | `number` | `config` |  | `absenceMax` | yes |
 | Minimum speed with presence | `number` | `config` |  | `presenceMin` | yes |
 | Minimum speed without presence | `number` | `config` |  | `absenceMin` | yes |
-| - Humidity | `sensor` |  | `humidity` |  | yes |
-| - Temperature | `sensor` |  | `temperature` |  | yes |
 | Control info | `sensor` | `diagnostic` | `enum` | `controlInfo` | yes |
 | Frost protection temperature | `sensor` | `diagnostic` | `temperature` | `frostTemp` | yes |
+| Humidity | `sensor` |  | `humidity` |  | yes |
 | Indoor temperature | `sensor` |  | `temperature` | `temperatureIndoor` | yes |
 | Maximum air quality | `sensor` | `diagnostic` | `carbon_dioxide` | `airQualityMax` | yes |
 | Maximum humidity | `sensor` | `diagnostic` | `humidity` | `humidityMax` | yes |
@@ -30,6 +29,7 @@ What one block of this type becomes in the test structure files. Which entities 
 | Speed | `sensor` |  |  | `speed` | yes |
 | Stopped by | `sensor` | `diagnostic` |  | `stoppedBy` | yes |
 | Target temperature | `sensor` |  | `temperature` | `temperatureTarget` | yes |
+| Temperature | `sensor` |  | `temperature` |  | yes |
 | Temperature support | `sensor` |  | `enum` | `temperatureSupport` | yes |
 | Ventilation reason | `sensor` |  | `enum` | `ventReason` | yes |
 

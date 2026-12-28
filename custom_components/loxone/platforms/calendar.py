@@ -142,6 +142,7 @@ class LoxoneOperatingModeCalendar(CoordinatorEntity[OperatingModeScheduleCoordin
     """The days on which the schedule switches an operating mode on."""
 
     _attr_has_entity_name = True
+    _relative_name = False
     _attr_name = "Operating mode schedule"
     _attr_icon = "mdi:calendar-clock"
 

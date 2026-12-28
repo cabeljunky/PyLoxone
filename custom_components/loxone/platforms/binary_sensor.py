@@ -156,11 +156,11 @@ class LoxoneDigitalSensor(ControlEntity, BinarySensorEntity):
 
         if self._from_loxone_config:
             self._attr_device_info = get_or_create_device(
-                device_uuid, self.name, self.type, self.room
+                device_uuid, self._attr_name, self.type, self.room
             )
         else:
             self._attr_device_info = get_or_create_device(
-                device_uuid, self.name, self.type, ""
+                device_uuid, self._attr_name, self.type, ""
             )
 
         if self._from_loxone_config:
@@ -281,7 +281,3 @@ class LoxoneCustomBinarySensor(LoxoneEntity, BinarySensorEntity):
                 self._state = self._off_state
             self.async_schedule_update_ha_state()
 
-    @property
-    def name(self):
-        """Return the name of the sensor."""
-        return self._name

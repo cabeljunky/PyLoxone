@@ -39,7 +39,7 @@ def test_efm_root_nodes_name_their_state_by_uuid(name):
     sensors = build(Platform.SENSOR, control).by_key()
     for node in nodes:
         state = by_uuid[node["actualEfmState"]]
-        assert sensors[state.lower()].name == f"{control['name']} {node['title']}"
+        assert sensors[state.lower()].full_name == f"{control['name']} {node['title']}"
 
 
 async def test_efm_node_with_a_state_uuid_reads_that_state():
@@ -51,7 +51,7 @@ async def test_efm_node_with_a_state_uuid_reads_that_state():
     assert "actual0" not in sensors
     await push(list(sensors.values()), actual1=3.5)
     assert sensors["actual1"].native_value == 3.5
-    assert sensors["actual1"].name == "EFM Grid"
+    assert sensors["actual1"].full_name == "EFM Grid"
 
 
 @pytest.mark.parametrize("name", REAL)
@@ -99,7 +99,7 @@ async def test_switch_locked_on_is_a_diagnostic_binary_sensor():
     sensors = build(Platform.BINARY_SENSOR, control).by_key()
     locked = sensors["locked-on"]
     assert locked.entity_category == EntityCategory.DIAGNOSTIC
-    assert locked.name == "Switch Locked on"
+    assert locked.full_name == "Switch Locked on"
     await push([locked], lockedOn=1)
     assert locked.is_on is True
     await push([locked], lockedOn=0)

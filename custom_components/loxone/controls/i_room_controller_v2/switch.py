@@ -23,8 +23,8 @@ class LoxoneRoomControllerOverride(LoxoneEntity, SwitchEntity):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
         self._override_uuid = self.states.get("overrideEntries")
-        self._base_name = self.name  # Original IRC name before modification
-        self._attr_name = f"{self.name} Comfort Override"
+        self._base_name = self._attr_name  # Original IRC name before modification
+        self._attr_name = f"{self._attr_name} Comfort Override"
         self.type = "RoomControllerOverride"
 
         # Use uuidAction (not unique_id) so this groups with the climate entity

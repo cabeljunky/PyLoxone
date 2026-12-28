@@ -19,7 +19,7 @@ class LoxoneLightPresenceSwitch(LoxoneSwitch):
     def __init__(self, control: dict):
         self._presence_id = control["states"]["presence"]
         super().__init__(control, model="LightControllerV2")
-        self.name = f"{self.name} Presence Detection"
+        self.name = f"{self._attr_name} Presence Detection"
 
     @cached_property
     def unique_id(self) -> str:

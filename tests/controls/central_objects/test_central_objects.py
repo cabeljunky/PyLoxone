@@ -28,7 +28,7 @@ def test_no_members_no_buttons():
 def test_jalousie_buttons_are_named_after_the_command():
     control = make_control("CentralJalousie", "cc000000-0000-0000-ffff000000000098", [], details=MEMBERS,
                            name="All blinds")
-    names = {b.unique_id.rsplit("-", 1)[1]: b.name for b in build(Platform.BUTTON, control)}
+    names = {b.unique_id.rsplit("-", 1)[1]: b.full_name for b in build(Platform.BUTTON, control)}
     assert names["fullup"] == "All blinds Up"
     assert names["noauto"] == "All blinds Automatic off"
 

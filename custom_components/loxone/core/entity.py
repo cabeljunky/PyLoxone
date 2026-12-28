@@ -26,6 +26,25 @@ from .router import MessageRouter
 _LOGGER = logging.getLogger(__name__)
 
 
+def name_on_device(name: str, device_name: str | None) -> str | None:
+    """``name`` without the device's name in front.
+
+    None when the entity has the device's name (its main entity); the
+    remainder when the name starts with it ("Wallbox Charging" on the device
+    "Wallbox" is "Charging"); else the name unchanged.
+    """
+    if not device_name or not isinstance(name, str):
+        return name
+    if name.strip() == device_name.strip():
+        return None
+    if name.startswith(device_name + " "):
+        rest = name[len(device_name):].strip()
+        if rest.startswith("- "):
+            rest = rest[2:].strip()
+        return rest or None
+    return name
+
+
 class LoxoneEntity(Entity):
     """
     @DynamicAttrs
@@ -144,9 +163,32 @@ class LoxoneEntity(Entity):
         """Return True if the entity is available and the connection is up."""
         return self._attr_available and self._connection_available()
 
-    @cached_property
+    # Named relative to the device (rule has-entity-name): Home Assistant shows
+    # "<device> <name>", so the device's name is not repeated in the name.
+    # A class that sets ``_attr_has_entity_name`` itself names its entities
+    # relative to the device already and sets ``_relative_name = False``.
+    _attr_has_entity_name = True
+    _relative_name = True
+
+    @property
     def name(self):
-        return self._attr_name
+        """The name on the device: None for the device's main entity.
+
+        Not cached: the name is read before the device info is set.
+        """
+        name = self._attr_name
+        if not self._relative_name:
+            return name
+        return name_on_device(name, (self.device_info or {}).get("name"))
+
+    @name.setter
+    def name(self, value):
+        self._attr_name = value
+
+    @property
+    def full_name(self) -> str | None:
+        """The name with the device's name, as Home Assistant shows it."""
+        return getattr(self, "_attr_name", None)
 
     # @name.setter
     # def name(self, n):

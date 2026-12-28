@@ -88,6 +88,7 @@ class IntercomEntity(Entity):
 
     _attr_should_poll = False
     _attr_has_entity_name = True
+    _relative_name = False
 
     def __init__(self, device, key, name, state_key=None):
         super().__init__()

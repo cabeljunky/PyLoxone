@@ -16,8 +16,8 @@ async def test_buffers_and_collector():
     sensors = build(Platform.SENSOR, CONTROL).by_key()
     binary = build(Platform.BINARY_SENSOR, CONTROL).by_key()
     assert set(sensors) == {"collector", "buffer-0-temp", "buffer-0-state", "buffer-1-temp", "buffer-1-state"}
-    assert sensors["buffer-0-temp"].name == "Solar Hot water temperature"
-    assert sensors["buffer-1-state"].name == "Solar Buffer 2 state"
+    assert sensors["buffer-0-temp"].full_name == "Solar Hot water temperature"
+    assert sensors["buffer-1-state"].full_name == "Solar Buffer 2 state"
     await push([*sensors.values(), *binary.values()], bufferTemp0=58.5, bufferState0=1, collectorTemp=81,
                heatOverload=0, logicOverride=1)
     assert sensors["buffer-0-temp"].native_value == 58.5

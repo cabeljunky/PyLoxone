@@ -161,7 +161,7 @@ class LoxoneRoomControllerV2(RoomControllerActionsMixin, LoxoneEntity, ClimateEn
         self._range_possible = bool(heat_possible and cool_possible)
 
         self._attr_device_info = get_or_create_device(
-            self.unique_id, self.name, kwargs.get("type") or self.type, self.room
+            self.unique_id, self._attr_name, kwargs.get("type") or self.type, self.room
         )
 
     async def async_added_to_hass(self):

@@ -213,6 +213,7 @@ class LoxoneMiniserverFirmwareUpdate(CoordinatorEntity[LoxoneFirmwareCoordinator
     """Tell whether a newer Miniserver firmware is published than the installed one."""
 
     _attr_has_entity_name = True
+    _relative_name = False
     _attr_name = "Firmware"
     _attr_title = "Loxone Miniserver"
     _attr_device_class = UpdateDeviceClass.FIRMWARE

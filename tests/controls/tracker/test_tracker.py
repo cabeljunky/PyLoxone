@@ -30,7 +30,7 @@ async def test_max_entries_is_a_diagnostic_sensor():
     maximum = sensors["max-entries"]
     assert maximum.native_value == 5
     assert maximum.entity_category == EntityCategory.DIAGNOSTIC
-    assert maximum.name == "Log Maximum entries"
+    assert maximum.full_name == "Log Maximum entries"
     assert field(maximum.device_info, "identifiers") == field(sensors[""].device_info, "identifiers")
     # No maxEntries, no sensor.
     assert set(build(Platform.SENSOR, make_control("Tracker", UUID, ["entries"])).by_key()) == {""}

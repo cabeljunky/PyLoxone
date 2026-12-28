@@ -19,7 +19,7 @@ def _build(details, n):
                "details": details, "states": {s: f"{uuid}-{s}" for s in STATES}}
     loxconfig = {"controls": {uuid: control}, "rooms": {}, "cats": {}, "msInfo": {"tempUnit": 0}}
     ctx = SetupContext(None, None, SimpleNamespace(temp_unit=0), loxconfig, None)
-    return {platform: {e.name for e in build_control_entities(platform, ctx)}
+    return {platform: {e.full_name for e in build_control_entities(platform, ctx)}
             for platform in (Platform.FAN, Platform.BINARY_SENSOR, Platform.SENSOR, Platform.NUMBER, Platform.BUTTON)}
 
 

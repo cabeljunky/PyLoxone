@@ -37,11 +37,11 @@
     "disabled": false,
     "domain": "alarm_control_panel",
     "entity_id": "alarm_control_panel.hall_entrance_alarm",
-    "original_name": "Entrance Alarm",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 39,
@@ -89,11 +89,11 @@
     "disabled": false,
     "domain": "alarm_control_panel",
     "entity_id": "alarm_control_panel.hall_home_alarm",
-    "original_name": "Home Alarm",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 39,
@@ -134,11 +134,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.hall_entry_nfc_nfc_available",
-    "original_name": "Entry NFC NFC available",
+    "original_name": "NFC available",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:nfc",
       "supported_features": 0,
@@ -179,11 +179,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.hall_entry_nfc_online",
-    "original_name": "Entry NFC Online",
+    "original_name": "Online",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
@@ -223,11 +223,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.kitchen_kitchen_ventilation_presence",
-    "original_name": "Kitchen Ventilation - Presence",
+    "original_name": "Presence",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "presence",
       "original_icon": null,
       "supported_features": 0,
@@ -268,11 +268,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_wallbox_charging",
-    "original_name": "Wallbox Charging",
+    "original_name": "Charging",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "battery_charging",
       "original_icon": null,
       "supported_features": 0,
@@ -313,11 +313,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_wallbox_vehicle_connected",
-    "original_name": "Wallbox Vehicle connected",
+    "original_name": "Vehicle connected",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "plug",
       "original_icon": null,
       "supported_features": 0,
@@ -357,11 +357,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_wallbox_load_shedding",
-    "original_name": "Wallbox Load shedding",
+    "original_name": "Load shedding",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -401,11 +401,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_wallbox_phase_switching",
-    "original_name": "Wallbox Phase switching",
+    "original_name": "Phase switching",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -451,11 +451,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_load_manager_car_active",
-    "original_name": "Load Manager Car active",
+    "original_name": "Car active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "running",
       "original_icon": null,
       "supported_features": 0,
@@ -500,11 +500,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_load_manager_car_locked",
-    "original_name": "Load Manager Car locked",
+    "original_name": "Car locked",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -536,11 +536,11 @@
     "disabled": true,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_load_manager_car_reduced",
-    "original_name": "Load Manager Car reduced",
+    "original_name": "Car reduced",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -586,11 +586,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_load_manager_water_heater_active",
-    "original_name": "Load Manager Water heater active",
+    "original_name": "Water heater active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "running",
       "original_icon": null,
       "supported_features": 0,
@@ -635,11 +635,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_load_manager_water_heater_locked",
-    "original_name": "Load Manager Water heater locked",
+    "original_name": "Water heater locked",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -681,11 +681,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_load_manager_maximum_power_exceeded",
-    "original_name": "Load Manager Maximum power exceeded",
+    "original_name": "Maximum power exceeded",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -864,11 +864,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.bedroom_breaker_1",
-    "original_name": "Breaker 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -909,11 +909,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.hall_hallway_presence",
-    "original_name": "Hallway Presence",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "motion",
       "original_icon": null,
       "supported_features": 0,
@@ -954,11 +954,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.bathroom_bathroom_smoke",
-    "original_name": "Bathroom Smoke",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "smoke",
       "original_icon": null,
       "supported_features": 0,
@@ -999,11 +999,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.bathroom_bathroom_smoke_alarm_signals_off",
-    "original_name": "Bathroom Smoke Alarm signals off",
+    "original_name": "Alarm signals off",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:bell-off",
       "supported_features": 0,
@@ -1044,11 +1044,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.hall_introduce_pushbutton_active",
-    "original_name": "Introduce Pushbutton Active",
+    "original_name": "Active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:gesture-tap-button",
       "supported_features": 0,
@@ -1088,11 +1088,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.hall_main_door",
-    "original_name": "Main Door",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -1210,11 +1210,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.hall_ac_hallway_toggle",
-    "original_name": "AC Hallway Toggle",
+    "original_name": "Toggle",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:power",
       "supported_features": 0,
@@ -1254,11 +1254,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.hall_hallway_presence_presence_off",
-    "original_name": "Hallway Presence Presence off",
+    "original_name": "Presence off",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:account-off",
       "supported_features": 0,
@@ -1298,11 +1298,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.hall_hallway_presence_presence_on",
-    "original_name": "Hallway Presence Presence on",
+    "original_name": "Presence on",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:account-check",
       "supported_features": 0,
@@ -1342,11 +1342,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.bathroom_bathroom_smoke_acknowledge",
-    "original_name": "Bathroom Smoke Acknowledge",
+    "original_name": "Acknowledge",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:check-circle",
       "supported_features": 0,
@@ -1386,11 +1386,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.bathroom_bathroom_smoke_mute",
-    "original_name": "Bathroom Smoke Mute",
+    "original_name": "Mute",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-off",
       "supported_features": 0,
@@ -1430,11 +1430,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.bathroom_bathroom_smoke_start_test_alarm",
-    "original_name": "Bathroom Smoke Start test alarm",
+    "original_name": "Start test alarm",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:fire-alert",
       "supported_features": 0,
@@ -1476,11 +1476,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.hall_introduce_pushbutton",
-    "original_name": "Introduce Pushbutton",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -1520,11 +1520,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.kitchen_ventilation_radio_all_off",
-    "original_name": "Ventilation Radio All off",
+    "original_name": "All off",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:power-off",
       "supported_features": 0,
@@ -1564,11 +1564,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.kitchen_ventilation_radio_next_output",
-    "original_name": "Ventilation Radio Next output",
+    "original_name": "Next output",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
@@ -1608,11 +1608,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.kitchen_ventilation_radio_previous_output",
-    "original_name": "Ventilation Radio Previous output",
+    "original_name": "Previous output",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-previous",
       "supported_features": 0,
@@ -1652,11 +1652,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_living_jalousie_full_down",
-    "original_name": "Living Jalousie Full down",
+    "original_name": "Full down",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-collapse-down",
       "supported_features": 0,
@@ -1696,11 +1696,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_living_jalousie_full_up",
-    "original_name": "Living Jalousie Full up",
+    "original_name": "Full up",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-collapse-up",
       "supported_features": 0,
@@ -1740,11 +1740,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_living_jalousie_stop",
-    "original_name": "Living Jalousie Stop",
+    "original_name": "Stop",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:stop",
       "supported_features": 0,
@@ -1784,11 +1784,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.garden_garden_gate_force_close",
-    "original_name": "Garden Gate Force close",
+    "original_name": "Force close",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:gate",
       "supported_features": 0,
@@ -1828,11 +1828,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.garden_garden_gate_force_open",
-    "original_name": "Garden Gate Force open",
+    "original_name": "Force open",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:gate-open",
       "supported_features": 0,
@@ -1872,11 +1872,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.garden_garden_gate_partially_open",
-    "original_name": "Garden Gate Partially open",
+    "original_name": "Partially open",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:gate-arrow-right",
       "supported_features": 0,
@@ -1916,11 +1916,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_living_light_controller_next_mood",
-    "original_name": "Living Light Controller Next mood",
+    "original_name": "Next mood",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
@@ -1960,11 +1960,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_living_light_controller_previous_mood",
-    "original_name": "Living Light Controller Previous mood",
+    "original_name": "Previous mood",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-previous",
       "supported_features": 0,
@@ -2004,11 +2004,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_terrace_jalousie_full_down",
-    "original_name": "Terrace Jalousie Full down",
+    "original_name": "Full down",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-collapse-down",
       "supported_features": 0,
@@ -2048,11 +2048,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_terrace_jalousie_full_up",
-    "original_name": "Terrace Jalousie Full up",
+    "original_name": "Full up",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-collapse-up",
       "supported_features": 0,
@@ -2092,11 +2092,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_terrace_jalousie_shade",
-    "original_name": "Terrace Jalousie Shade",
+    "original_name": "Shade",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:blinds",
       "supported_features": 0,
@@ -2136,11 +2136,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_terrace_jalousie_stop",
-    "original_name": "Terrace Jalousie Stop",
+    "original_name": "Stop",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:stop",
       "supported_features": 0,
@@ -2180,11 +2180,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.kitchen_kitchen_ventilation_acknowledge_filter_change",
-    "original_name": "Kitchen Ventilation Acknowledge filter change",
+    "original_name": "Acknowledge filter change",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:air-filter",
       "supported_features": 0,
@@ -2224,11 +2224,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_parlour_audio_zone_next",
-    "original_name": "Parlour Audio Zone Next",
+    "original_name": "Next",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
@@ -2268,11 +2268,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_parlour_audio_zone_next_favourite",
-    "original_name": "Parlour Audio Zone Next favourite",
+    "original_name": "Next favourite",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:playlist-play",
       "supported_features": 0,
@@ -2312,11 +2312,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_parlour_audio_zone_pause",
-    "original_name": "Parlour Audio Zone Pause",
+    "original_name": "Pause",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:pause",
       "supported_features": 0,
@@ -2356,11 +2356,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_parlour_audio_zone_play",
-    "original_name": "Parlour Audio Zone Play",
+    "original_name": "Play",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:play",
       "supported_features": 0,
@@ -2400,11 +2400,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_parlour_audio_zone_previous",
-    "original_name": "Parlour Audio Zone Previous",
+    "original_name": "Previous",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-previous",
       "supported_features": 0,
@@ -2444,11 +2444,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_parlour_audio_zone_volume_down",
-    "original_name": "Parlour Audio Zone Volume down",
+    "original_name": "Volume down",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-minus",
       "supported_features": 0,
@@ -2488,11 +2488,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_parlour_audio_zone_volume_up",
-    "original_name": "Parlour Audio Zone Volume up",
+    "original_name": "Volume up",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-plus",
       "supported_features": 0,
@@ -2532,11 +2532,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.hall_stairwell_down",
-    "original_name": "Stairwell Down",
+    "original_name": "Down",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-down",
       "supported_features": 0,
@@ -2576,11 +2576,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.hall_stairwell_up",
-    "original_name": "Stairwell Up",
+    "original_name": "Up",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-up",
       "supported_features": 0,
@@ -2620,11 +2620,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.hall_energy_manager_2_manage_now",
-    "original_name": "Energy Manager 2 Manage now",
+    "original_name": "Manage now",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:refresh",
       "supported_features": 0,
@@ -2718,11 +2718,11 @@
     "disabled": false,
     "domain": "calendar",
     "entity_id": "calendar.bedroom_bedroom_controller_heating_and_cooling_schedule",
-    "original_name": "Bedroom Controller Heating and Cooling Schedule",
+    "original_name": "Schedule",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:calendar-clock",
       "supported_features": 0,
@@ -2820,7 +2820,7 @@
     "disabled": false,
     "domain": "climate",
     "entity_id": "climate.bedroom_bedroom_controller",
-    "original_name": "Bedroom Controller",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "hvac_modes": [
@@ -2835,7 +2835,7 @@
         "target_temp_step": 0.5
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 256,
@@ -2896,7 +2896,7 @@
     "disabled": false,
     "domain": "climate",
     "entity_id": "climate.office_office_climate",
-    "original_name": "Office Climate",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "hvac_modes": [
@@ -2910,7 +2910,7 @@
         "target_temp_step": 0.5
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 385,
@@ -2967,7 +2967,7 @@
     "disabled": false,
     "domain": "climate",
     "entity_id": "climate.hall_ac_hallway",
-    "original_name": "AC Hallway",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "fan_modes": null,
@@ -2985,7 +2985,7 @@
         "target_temp_step": 0.5
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 425,
@@ -3031,11 +3031,11 @@
     "disabled": false,
     "domain": "cover",
     "entity_id": "cover.parlour_living_jalousie",
-    "original_name": "Living Jalousie",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "shutter",
       "original_icon": null,
       "supported_features": 15,
@@ -3081,11 +3081,11 @@
     "disabled": false,
     "domain": "cover",
     "entity_id": "cover.kitchen_kitchen_window",
-    "original_name": "Kitchen Window",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "window",
       "original_icon": null,
       "supported_features": 4111,
@@ -3127,11 +3127,11 @@
     "disabled": false,
     "domain": "cover",
     "entity_id": "cover.garden_garden_gate",
-    "original_name": "Garden Gate",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "garage",
       "original_icon": null,
       "supported_features": 11,
@@ -3181,11 +3181,11 @@
     "disabled": false,
     "domain": "cover",
     "entity_id": "cover.parlour_terrace_jalousie",
-    "original_name": "Terrace Jalousie",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "blind",
       "original_icon": null,
       "supported_features": 1039,
@@ -3236,7 +3236,7 @@
     "disabled": false,
     "domain": "fan",
     "entity_id": "fan.kitchen_kitchen_ventilation",
-    "original_name": "Kitchen Ventilation",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "preset_modes": [
@@ -3248,7 +3248,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:fan",
       "supported_features": 57,
@@ -3296,7 +3296,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.bedroom_cinema_light_1",
-    "original_name": "Cinema Light 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "effect_list": [],
@@ -3305,7 +3305,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:palette",
       "supported_features": 4,
@@ -3353,7 +3353,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_cinema_light_2",
-    "original_name": "Cinema Light 2",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "effect_list": [],
@@ -3362,7 +3362,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:palette",
       "supported_features": 4,
@@ -3402,7 +3402,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_living_light_controller",
-    "original_name": "Living Light Controller",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "effect_list": [],
@@ -3411,7 +3411,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:hubspot",
       "supported_features": 4,
@@ -3450,7 +3450,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.bedroom_standalone_dimmer",
-    "original_name": "Standalone Dimmer",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "supported_color_modes": [
@@ -3458,7 +3458,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-6",
       "supported_features": 0,
@@ -3497,7 +3497,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.bedroom_eib_dimmer",
-    "original_name": "EIB Dimmer",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "supported_color_modes": [
@@ -3505,7 +3505,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-4",
       "supported_features": 0,
@@ -3549,7 +3549,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_living_light_controller_lcv2_dimmer",
-    "original_name": "Living Light Controller-LCV2 Dimmer",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "supported_color_modes": [
@@ -3557,7 +3557,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-6",
       "supported_features": 0,
@@ -3600,7 +3600,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_living_light_controller_lcv2_switch",
-    "original_name": "Living Light Controller-LCV2 Switch",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "supported_color_modes": [
@@ -3608,7 +3608,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -3655,7 +3655,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_living_light_controller_colour_rgb",
-    "original_name": "Living Light Controller-Colour RGB",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max_color_temp_kelvin": 6500,
@@ -3666,7 +3666,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:eyedropper-variant",
       "supported_features": 0,
@@ -3713,7 +3713,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_living_light_controller_colour_ct",
-    "original_name": "Living Light Controller-Colour CT",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max_color_temp_kelvin": 6500,
@@ -3724,7 +3724,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:eyedropper-variant",
       "supported_features": 0,
@@ -3770,7 +3770,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_living_light_controller_colour_ct_full",
-    "original_name": "Living Light Controller-Colour CT Full",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max_color_temp_kelvin": 6500,
@@ -3780,7 +3780,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:lightbulb",
       "supported_features": 0,
@@ -3822,11 +3822,11 @@
     "disabled": false,
     "domain": "media_player",
     "entity_id": "media_player.parlour_parlour_audio_zone",
-    "original_name": "Parlour Audio Zone",
+    "original_name": null,
     "registry": {
       "capabilities": {},
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "speaker",
       "original_icon": null,
       "supported_features": 22197,
@@ -3870,7 +3870,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_up_down_value",
-    "original_name": "Up-Down Value",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max": 100,
@@ -3879,7 +3879,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -3925,7 +3925,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_wallbox_manual_limit",
-    "original_name": "Wallbox Manual limit",
+    "original_name": "Manual limit",
     "registry": {
       "capabilities": {
         "max": 11.0,
@@ -3934,7 +3934,7 @@
         "step": 0.1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -3983,7 +3983,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_wallbox_mode_2_limit",
-    "original_name": "Wallbox Mode 2 limit",
+    "original_name": "Mode 2 limit",
     "registry": {
       "capabilities": {
         "max": 11.0,
@@ -3992,7 +3992,7 @@
         "step": 0.1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": "mdi:speedometer",
       "supported_features": 0,
@@ -4041,7 +4041,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_wallbox_mode_3_limit",
-    "original_name": "Wallbox Mode 3 limit",
+    "original_name": "Mode 3 limit",
     "registry": {
       "capabilities": {
         "max": 11.0,
@@ -4050,7 +4050,7 @@
         "step": 0.1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": "mdi:speedometer",
       "supported_features": 0,
@@ -4096,7 +4096,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.hall_hallway_presence_presence_duration",
-    "original_name": "Hallway Presence Presence duration",
+    "original_name": "Presence duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4105,7 +4105,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4151,7 +4151,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.hall_hallway_presence_overrun_time",
-    "original_name": "Hallway Presence Overrun time",
+    "original_name": "Overrun time",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4160,7 +4160,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -4204,7 +4204,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_brightness_slider",
-    "original_name": "Brightness Slider",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max": 100.0,
@@ -4213,7 +4213,7 @@
         "step": 10.0
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -4259,7 +4259,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.bedroom_standalone_dimmer_position",
-    "original_name": "Standalone Dimmer Position",
+    "original_name": "Position",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4268,7 +4268,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-percent",
       "supported_features": 0,
@@ -4314,7 +4314,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.bedroom_eib_dimmer_position",
-    "original_name": "EIB Dimmer Position",
+    "original_name": "Position",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4323,7 +4323,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-percent",
       "supported_features": 0,
@@ -4369,7 +4369,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_parlour_audio_zone_volume",
-    "original_name": "Parlour Audio Zone Volume",
+    "original_name": "Volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4378,7 +4378,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-high",
       "supported_features": 0,
@@ -4431,7 +4431,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_living_light_controller_lcv2_dimmer_position",
-    "original_name": "Living Light Controller-LCV2 Dimmer Position",
+    "original_name": "Position",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4440,7 +4440,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-percent",
       "supported_features": 0,
@@ -4551,7 +4551,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_wallbox_charging_mode",
-    "original_name": "Wallbox Charging mode",
+    "original_name": "Charging mode",
     "registry": {
       "capabilities": {
         "options": [
@@ -4562,7 +4562,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -4609,7 +4609,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.kitchen_ventilation_radio",
-    "original_name": "Ventilation Radio",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "options": [
@@ -4620,7 +4620,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -4656,13 +4656,13 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_living_light_controller_mood",
-    "original_name": "Living Light Controller Mood",
+    "original_name": "Mood",
     "registry": {
       "capabilities": {
         "options": []
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:lightbulb-group",
       "supported_features": 0,
@@ -4710,7 +4710,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_entry_nfc_authentication",
-    "original_name": "Entry NFC Authentication",
+    "original_name": "Authentication",
     "registry": {
       "capabilities": {
         "options": [
@@ -4722,7 +4722,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -4763,11 +4763,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_entry_nfc_codes_changed",
-    "original_name": "Entry NFC Codes changed",
+    "original_name": "Codes changed",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
@@ -4809,11 +4809,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_entry_nfc_last_access",
-    "original_name": "Entry NFC Last access",
+    "original_name": "Last access",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": "mdi:history",
       "supported_features": 0,
@@ -4850,13 +4850,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.energy_meter_total",
-    "original_name": "Energy Meter Total",
+    "original_name": "Total",
     "registry": {
       "capabilities": {
         "state_class": "total_increasing"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
@@ -4893,13 +4893,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.energy_meter_total_neg",
-    "original_name": "Energy Meter Total Neg",
+    "original_name": "Total Neg",
     "registry": {
       "capabilities": {
         "state_class": "total_increasing"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
@@ -4936,13 +4936,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.energy_meter_level",
-    "original_name": "Energy Meter Level",
+    "original_name": "Level",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy_storage",
       "original_icon": null,
       "supported_features": 0,
@@ -4979,13 +4979,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_bedroom_controller_comfort_temperature",
-    "original_name": "Bedroom Controller Comfort Temperature",
+    "original_name": "Comfort Temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -5043,7 +5043,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_bedroom_controller_override_reason",
-    "original_name": "Bedroom Controller Override Reason",
+    "original_name": "Override Reason",
     "registry": {
       "capabilities": {
         "options": [
@@ -5071,7 +5071,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -5108,13 +5108,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.kitchen_kitchen_ventilation_humidity",
-    "original_name": "Kitchen Ventilation - Humidity",
+    "original_name": "Humidity",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "humidity",
       "original_icon": null,
       "supported_features": 0,
@@ -5155,7 +5155,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -5199,13 +5199,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_load_manager_available_power",
-    "original_name": "Load Manager Available power",
+    "original_name": "Available power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -5237,13 +5237,13 @@
     "disabled": true,
     "domain": "sensor",
     "entity_id": "sensor.parlour_load_manager_available_peak_power",
-    "original_name": "Load Manager Available peak power",
+    "original_name": "Available peak power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -5287,13 +5287,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_load_manager_average_power",
-    "original_name": "Load Manager Average power",
+    "original_name": "Average power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -5337,13 +5337,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_load_manager_locked_loads",
-    "original_name": "Load Manager Locked loads",
+    "original_name": "Locked loads",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:power-plug-off",
       "supported_features": 0,
@@ -5387,13 +5387,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_load_manager_maximum_power",
-    "original_name": "Load Manager Maximum power",
+    "original_name": "Maximum power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -5437,13 +5437,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_load_manager_maximum_technical_power",
-    "original_name": "Load Manager Maximum technical power",
+    "original_name": "Maximum technical power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -5487,13 +5487,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_load_manager_current_power",
-    "original_name": "Load Manager Current power",
+    "original_name": "Current power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -5645,11 +5645,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_status_text",
-    "original_name": "Status Text",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -5690,11 +5690,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.garden_climate_controller_us",
-    "original_name": "Climate Controller US",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -5731,13 +5731,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_temperature_parlour",
-    "original_name": "Temperature Parlour",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -5774,13 +5774,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.kitchen_energy_kitchenv2",
-    "original_name": "Energy Kitchenv2",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "state_class": "total_increasing"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
@@ -5808,7 +5808,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -5849,11 +5849,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.garden_climate_controller",
-    "original_name": "Climate Controller",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -5900,7 +5900,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bathroom_bathroom_smoke_alarm_level",
-    "original_name": "Bathroom Smoke Alarm level",
+    "original_name": "Alarm level",
     "registry": {
       "capabilities": {
         "options": [
@@ -5910,7 +5910,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:fire-alert",
       "supported_features": 0,
@@ -5956,7 +5956,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_introduce_pushbutton_button_type",
-    "original_name": "Introduce Pushbutton Button type",
+    "original_name": "Button type",
     "registry": {
       "capabilities": {
         "options": [
@@ -5966,7 +5966,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:gesture-tap-button",
       "supported_features": 0,
@@ -6014,7 +6014,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.kitchen_ventilation_radio_active_output",
-    "original_name": "Ventilation Radio Active output",
+    "original_name": "Active output",
     "registry": {
       "capabilities": {
         "options": [
@@ -6025,7 +6025,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:radiobox-marked",
       "supported_features": 0,
@@ -6057,11 +6057,11 @@
     "disabled": true,
     "domain": "sensor",
     "entity_id": "sensor.parlour_living_jalousie_configuration_mode",
-    "original_name": "Living Jalousie Configuration mode",
+    "original_name": "Configuration mode",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:cog",
       "supported_features": 0,
@@ -6102,11 +6102,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_living_light_controller_active_moods",
-    "original_name": "Living Light Controller Active moods",
+    "original_name": "Active moods",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:lightbulb-multiple",
       "supported_features": 0,
@@ -6148,11 +6148,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_terrace_jalousie_target_position",
-    "original_name": "Terrace Jalousie Target position",
+    "original_name": "Target position",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:target",
       "supported_features": 0,
@@ -6193,11 +6193,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_entrance_alarm_next_level_at",
-    "original_name": "Entrance Alarm Next level at",
+    "original_name": "Next level at",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
@@ -6238,11 +6238,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_standalone_dimmer_maximum_position",
-    "original_name": "Standalone Dimmer Maximum position",
+    "original_name": "Maximum position",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6283,11 +6283,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_standalone_dimmer_minimum_position",
-    "original_name": "Standalone Dimmer Minimum position",
+    "original_name": "Minimum position",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6329,11 +6329,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_standalone_dimmer_position",
-    "original_name": "Standalone Dimmer Position",
+    "original_name": "Position",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-percent",
       "supported_features": 0,
@@ -6375,11 +6375,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_eib_dimmer_position",
-    "original_name": "EIB Dimmer Position",
+    "original_name": "Position",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-percent",
       "supported_features": 0,
@@ -6420,11 +6420,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_eib_dimmer_step",
-    "original_name": "EIB Dimmer Step",
+    "original_name": "Step",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6465,11 +6465,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_home_alarm_next_level_at",
-    "original_name": "Home Alarm Next level at",
+    "original_name": "Next level at",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
@@ -6517,11 +6517,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_home_alarm_alarm_sensors",
-    "original_name": "Home Alarm Alarm Sensors",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:format-list-bulleted",
       "supported_features": 0,
@@ -6566,11 +6566,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.hall_home_alarm_alarm_sensors_maximum_entries",
-    "original_name": "Home Alarm Alarm Sensors Maximum entries",
+    "original_name": "Maximum entries",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:format-list-numbered",
       "supported_features": 0,
@@ -6613,13 +6613,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.kitchen_kitchen_ventilation_indoor_temperature",
-    "original_name": "Kitchen Ventilation Indoor temperature",
+    "original_name": "Indoor temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -6666,7 +6666,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_parlour_audio_zone_play_state",
-    "original_name": "Parlour Audio Zone Play state",
+    "original_name": "Play state",
     "registry": {
       "capabilities": {
         "options": [
@@ -6676,7 +6676,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:play-pause",
       "supported_features": 0,
@@ -6718,11 +6718,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_parlour_audio_zone_current_volume",
-    "original_name": "Parlour Audio Zone Current volume",
+    "original_name": "Current volume",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-high",
       "supported_features": 0,
@@ -6749,7 +6749,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6790,11 +6790,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.garden_device_tracker",
-    "original_name": "Device Tracker",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:format-list-bulleted",
       "supported_features": 0,
@@ -6834,11 +6834,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.garden_device_tracker_maximum_entries",
-    "original_name": "Device Tracker Maximum entries",
+    "original_name": "Maximum entries",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:format-list-numbered",
       "supported_features": 0,
@@ -6881,13 +6881,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.garden_wallbox_garage_energy",
-    "original_name": "Wallbox Garage Energy",
+    "original_name": "Energy",
     "registry": {
       "capabilities": {
         "state_class": "total_increasing"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
@@ -6931,13 +6931,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.garden_wallbox_garage_power",
-    "original_name": "Wallbox Garage Power",
+    "original_name": "Power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": "mdi:ev-station",
       "supported_features": 0,
@@ -6985,11 +6985,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_bedroom_controller_heating_and_cooling",
-    "original_name": "Bedroom Controller Heating and Cooling",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:calendar-clock",
       "supported_features": 0,
@@ -7026,11 +7026,11 @@
     "disabled": true,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_bedroom_controller_heating_and_cooling_operating_mode",
-    "original_name": "Bedroom Controller Heating and Cooling Operating mode",
+    "original_name": "Operating mode",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:calendar-today",
       "supported_features": 0,
@@ -7075,11 +7075,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.bedroom_bedroom_controller_heating_and_cooling_schedule",
-    "original_name": "Bedroom Controller Heating and Cooling Schedule",
+    "original_name": "Schedule",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:calendar-week",
       "supported_features": 0,
@@ -7127,11 +7127,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_living_light_controller_lcv2_dimmer_maximum_position",
-    "original_name": "Living Light Controller-LCV2 Dimmer Maximum position",
+    "original_name": "Maximum position",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7179,11 +7179,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_living_light_controller_lcv2_dimmer_minimum_position",
-    "original_name": "Living Light Controller-LCV2 Dimmer Minimum position",
+    "original_name": "Minimum position",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7232,11 +7232,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_living_light_controller_lcv2_dimmer_position",
-    "original_name": "Living Light Controller-LCV2 Dimmer Position",
+    "original_name": "Position",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-percent",
       "supported_features": 0,
@@ -7284,11 +7284,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_living_light_controller_lcv2_dimmer_step",
-    "original_name": "Living Light Controller-LCV2 Dimmer Step",
+    "original_name": "Step",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7330,7 +7330,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
@@ -7371,7 +7371,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
@@ -7412,7 +7412,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
@@ -7570,11 +7570,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_wallbox_charging_allowed",
-    "original_name": "Wallbox Charging allowed",
+    "original_name": "Charging allowed",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7612,11 +7612,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.bedroom_bedroom_controller_comfort_override",
-    "original_name": "Bedroom Controller Comfort Override",
+    "original_name": "Comfort Override",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7650,11 +7650,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_living_room_light_switch",
-    "original_name": "Living Room Light Switch",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7688,11 +7688,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.hall_door_timed_switch",
-    "original_name": "Door Timed Switch",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7733,11 +7733,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.hall_entrance_alarm_motion_detection",
-    "original_name": "Entrance Alarm Motion detection",
+    "original_name": "Motion detection",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:motion-sensor",
       "supported_features": 0,
@@ -7776,11 +7776,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.main_intercom_micro",
-    "original_name": "Main Intercom - Micro",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -7857,7 +7857,7 @@
     "disabled": false,
     "domain": "text",
     "entity_id": "text.parlour_wallbox_mode_1_name",
-    "original_name": "Wallbox Mode 1 name",
+    "original_name": "Mode 1 name",
     "registry": {
       "capabilities": {
         "max": 64,
@@ -7866,7 +7866,7 @@
         "pattern": null
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:rename",
       "supported_features": 0,
@@ -7913,7 +7913,7 @@
     "disabled": false,
     "domain": "text",
     "entity_id": "text.parlour_wallbox_mode_2_name",
-    "original_name": "Wallbox Mode 2 name",
+    "original_name": "Mode 2 name",
     "registry": {
       "capabilities": {
         "max": 64,
@@ -7922,7 +7922,7 @@
         "pattern": null
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:rename",
       "supported_features": 0,
@@ -7969,7 +7969,7 @@
     "disabled": false,
     "domain": "text",
     "entity_id": "text.parlour_wallbox_mode_3_name",
-    "original_name": "Wallbox Mode 3 name",
+    "original_name": "Mode 3 name",
     "registry": {
       "capabilities": {
         "max": 64,
@@ -7978,7 +7978,7 @@
         "pattern": null
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:rename",
       "supported_features": 0,
@@ -8022,7 +8022,7 @@
     "disabled": false,
     "domain": "text",
     "entity_id": "text.office_status_input",
-    "original_name": "Status Input",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max": 255,
@@ -8031,7 +8031,7 @@
         "pattern": null
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,

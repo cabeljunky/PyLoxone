@@ -72,11 +72,11 @@ class TunableWhiteLight(ControlEntity, LightEntity):
         if self._light_controller_id:
             self.type = "LightControllerV2"
             self._attr_entity_registry_enabled_default = control.get("enabled_default", True)
-            self._attr_device_info = light_circuit_device(control, self.name, self.room)
+            self._attr_device_info = light_circuit_device(control, self._attr_name, self.room)
         else:
             self.type = "ColorPickerV2"
             self._attr_device_info = get_or_create_device(
-                self.unique_id, self.name, self.type, self.room
+                self.unique_id, self._attr_name, self.type, self.room
             )
 
     @property
@@ -136,7 +136,7 @@ class TunableWhiteLight(ControlEntity, LightEntity):
             _color = e.data[self._color_uuid]
 
             if _color.startswith("temp"):
-                _color = _parse_color(_color, self.name)
+                _color = _parse_color(_color, self._attr_name)
                 if _color is None:
                     return
                 self._attr_color_mode = ColorMode.COLOR_TEMP
@@ -196,11 +196,11 @@ class RGBColorPicker(ControlEntity, LightEntity):
         if self._light_controller_id:
             self.type = "LightControllerV2"
             self._attr_entity_registry_enabled_default = control.get("enabled_default", True)
-            self._attr_device_info = light_circuit_device(control, self.name, self.room)
+            self._attr_device_info = light_circuit_device(control, self._attr_name, self.room)
         else:
             self.type = "ColorPickerV2"
             self._attr_device_info = get_or_create_device(
-                self.unique_id, self.name, self.type, self.room
+                self.unique_id, self._attr_name, self.type, self.room
             )
 
     @property
@@ -299,7 +299,7 @@ class RGBColorPicker(ControlEntity, LightEntity):
             _color = e.data[self._color_uuid]
 
             if _color.startswith("hsv"):
-                _color = _parse_color(_color, self.name)
+                _color = _parse_color(_color, self._attr_name)
                 if _color is None:
                     return
                 self._attr_color_mode = ColorMode.HS
@@ -307,7 +307,7 @@ class RGBColorPicker(ControlEntity, LightEntity):
                 self._attr_brightness = lox_to_hass(_color[2])
                 request_update = True
             elif _color.startswith("temp"):
-                _color = _parse_color(_color, self.name)
+                _color = _parse_color(_color, self._attr_name)
                 if _color is None:
                     return
                 self._attr_color_mode = ColorMode.COLOR_TEMP
@@ -338,9 +338,9 @@ class LumiTech(RGBColorPicker):
         if self._light_controller_id:
             self.type = "LightControllerV2"
             self._attr_entity_registry_enabled_default = control.get("enabled_default", True)
-            self._attr_device_info = light_circuit_device(control, self.name, self.room)
+            self._attr_device_info = light_circuit_device(control, self._attr_name, self.room)
         else:
             self.type = "LumiTech"
             self._attr_device_info = get_or_create_device(
-                self.unique_id, self.name, self.type, self.room
+                self.unique_id, self._attr_name, self.type, self.room
             )

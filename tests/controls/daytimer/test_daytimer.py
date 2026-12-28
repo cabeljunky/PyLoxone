@@ -46,7 +46,7 @@ def test_room_controller_daytimer_is_a_disabled_sub_device():
     assert main.entity_registry_enabled_default is True  # the current value is shown
     assert field(main.device_info, "model") == "IRCV2Daytimer"
     assert field(main.device_info, "via_device") == (DOMAIN, IRC)
-    assert main.name == "Office Heating and Cooling"
+    assert main.full_name == "Office Heating and Cooling"
 
 
 import pytest  # noqa: E402

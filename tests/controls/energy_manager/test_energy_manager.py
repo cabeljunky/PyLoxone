@@ -20,7 +20,7 @@ async def test_sensors_and_loads():
     assert sensors["current-power"].native_value == 3.2
     assert switches["load-0"].is_on is False
     assert switches["load-1"].is_on is True
-    assert switches["load-1"].name == "EnergyManager Load 2"
+    assert switches["load-1"].full_name == "EnergyManager Load 2"
     assert binary["load-0-active"].is_on is True
     assert binary["load-1-active"].is_on is False
 

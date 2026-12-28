@@ -43,7 +43,7 @@ class LoxoneAcControl(LoxoneEntity, ClimateEntity, ABC):
         self._stateAttribValues = {}
         self.type = "AcControl"
         self._attr_device_info = get_or_create_device(
-            self.unique_id, self.name, kwargs.get("type") or self.type, self.room
+            self.unique_id, self._attr_name, kwargs.get("type") or self.type, self.room
         )
 
     async def event_handler(self, event):

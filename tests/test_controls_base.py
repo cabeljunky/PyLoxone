@@ -20,7 +20,7 @@ def test_main_entity_uses_the_plain_uuid_action():
     entity = ControlEntity(CONTROL)
 
     assert entity.unique_id == "ctrl"
-    assert entity.name == "Example"
+    assert entity.full_name == "Example"
     assert entity.details == {"format": "%.1f"}
 
 
@@ -28,7 +28,7 @@ def test_key_and_suffix_make_a_sub_entity():
     entity = ControlEntity(CONTROL, key="extra", suffix="Extra", icon="mdi:star")
 
     assert entity.unique_id == "ctrl-extra"
-    assert entity.name == "Example Extra"
+    assert entity.full_name == "Example Extra"
     assert entity.icon == "mdi:star"
 
 

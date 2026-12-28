@@ -55,7 +55,7 @@ class LoxoneTextStateSensor(LoxoneTextSensor):
         self._icon_color_uuid = states.get("iconAndColor")
         self._icon_and_color: dict[str, str] = {}
         self._attr_device_info = get_or_create_device(
-            self.unique_id, self.name, self.type, kwargs.get("room", "")
+            self.unique_id, self._attr_name, self.type, kwargs.get("room", "")
         )
 
     async def event_handler(self, e):
@@ -81,7 +81,7 @@ class LoxoneTextStateSensor(LoxoneTextSensor):
 
     async def async_set_value(self, value):
         """The Status block is an output; it takes no value."""
-        _LOGGER.warning("Ignoring write to read-only TextState '%s'", self.name)
+        _LOGGER.warning("Ignoring write to read-only TextState '%s'", self._attr_name)
 
     @property
     def extra_state_attributes(self):

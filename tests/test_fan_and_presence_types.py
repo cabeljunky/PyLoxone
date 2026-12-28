@@ -96,7 +96,7 @@ def test_ventilation_outdoor_temperature_follows_the_miniserver_unit():
     def outdoor(control, **kwargs):
         # The ventilation has more sensors (speed, ...); this test is about the outdoor temperature.
         sensors = build_control_entities(Platform.SENSOR, _structure(control, **kwargs))
-        return next(s for s in sensors if s.name.endswith("- Temperature"))
+        return next(s for s in sensors if s.full_name.endswith("- Temperature"))
 
     celsius = outdoor(_ventilation("ve000000-0000-0000-ffff000000000006"))
     assert celsius.native_unit_of_measurement == "°C"

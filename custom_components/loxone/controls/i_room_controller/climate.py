@@ -90,7 +90,7 @@ class LoxoneRoomController(LoxoneEntity, ClimateEntity, ABC):
 
         # Device model: the structure file type (IRoomController).
         self._attr_device_info = get_or_create_device(
-            self.unique_id, self.name, kwargs.get("type") or "IRoomController", self.room
+            self.unique_id, self._attr_name, kwargs.get("type") or "IRoomController", self.room
         )
 
     async def event_handler(self, event):
@@ -263,7 +263,7 @@ class LoxoneRoomController(LoxoneEntity, ClimateEntity, ABC):
         else:
             target_mode = IRC_HVAC_TO_MODE.get(hvac_mode)
             if target_mode is None:
-                _LOGGER.warning("%s: unsupported hvac mode %s", self.name, hvac_mode)
+                _LOGGER.warning("%s: unsupported hvac mode %s", self._attr_name, hvac_mode)
                 return
             if (
                 _irc_int(self.get_state_value("serviceMode"))

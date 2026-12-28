@@ -382,7 +382,7 @@ class ScheduleCalendar(ControlEntity, CalendarEntity):
     def __init__(self, control: dict, mode_names: dict[int, str], schedule: Any = None) -> None:
         super().__init__(control, key="calendar", suffix="Schedule")
         # The name of the control (its device), without " Schedule".
-        self._component = (self.name or "").removesuffix(" Schedule") or "Schedule"
+        self._component = (self._attr_name or "").removesuffix(" Schedule") or "Schedule"
         self._mode_names = dict(mode_names)
         # The coordinator of the operating mode schedule, or None.
         self._schedule = schedule

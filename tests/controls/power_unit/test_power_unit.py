@@ -13,7 +13,7 @@ async def test_outputs_and_flags():
     sensors = build(Platform.SENSOR, CONTROL).by_key()
     binary = build(Platform.BINARY_SENSOR, CONTROL).by_key()
     assert {"output-1", "output-3"} <= set(sensors) and "output-2" not in sensors
-    assert sensors["output-3"].name == "UPS West (3)"
+    assert sensors["output-3"].full_name == "UPS West (3)"
     await push([*sensors.values(), *binary.values()], outputPower=1.2, CP3=0.4, fuse=0b100,
                batteryStateOfCharge=95, deviceInfo=0b1000000001, supplyTimeRemaining=0)
     assert sensors[""].native_value == 1.2

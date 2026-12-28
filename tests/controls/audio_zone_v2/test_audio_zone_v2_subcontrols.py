@@ -15,7 +15,7 @@ def _zone(states=STATES, **details):
 
 
 def test_sub_entities():
-    names = lambda platform, control: {e.name for e in build(platform, control)}
+    names = lambda platform, control: {e.full_name for e in build(platform, control)}
     assert names(Platform.SENSOR, _zone()) == {
         "Parlour Play state", "Parlour Current volume",
         "Parlour Audioserver state", "Parlour Client state",
@@ -24,7 +24,7 @@ def test_sub_entities():
     settings = {"Parlour Default volume", "Parlour Maximum volume", "Parlour Alarm volume", "Parlour Bell volume",
                 "Parlour Buzzer volume", "Parlour TTS volume"}
     assert names(Platform.NUMBER, _zone()) == {"Parlour Volume", *settings}
-    assert {e.name for e in build(Platform.NUMBER, _zone()) if e.entity_category == EntityCategory.CONFIG} == settings
+    assert {e.full_name for e in build(Platform.NUMBER, _zone()) if e.entity_category == EntityCategory.CONFIG} == settings
     # Without an Audioserver no Loudness switch.
     assert names(Platform.BINARY_SENSOR, _zone()) == {"Parlour Power", "Parlour Locked", "Parlour Audioserver online",
                                                       "Parlour Client online"}
@@ -44,12 +44,12 @@ def test_sub_entities():
 async def test_values_and_commands():
     sensors = build(Platform.SENSOR, _zone())
     await push(sensors, serverState=-5)
-    by_name = {e.name: e for e in sensors}
+    by_name = {e.full_name: e for e in sensors}
     assert by_name["Parlour Audioserver state"].native_value == "rebooting"
 
     numbers = build(Platform.NUMBER, _zone())
     await push(numbers, ttsVolume=30, maxVolume=80)
-    by_name = {e.name: e for e in numbers}
+    by_name = {e.full_name: e for e in numbers}
     assert by_name["Parlour TTS volume"].native_value == 30
     assert by_name["Parlour Maximum volume"].native_value == 80
     for name in ("Default", "Maximum", "Alarm", "Bell", "Buzzer", "TTS"):
@@ -59,7 +59,7 @@ async def test_values_and_commands():
                             "buzzervolume/25", "ttsvolume/25"]
     assert by_name["Parlour TTS volume"].native_value == 30
 
-    binary = {e.name: e for e in build(Platform.BINARY_SENSOR, _zone())}
+    binary = {e.full_name: e for e in build(Platform.BINARY_SENSOR, _zone())}
     await push(binary.values(), isLocked=1, power=1)
     assert binary["Parlour Locked"].is_on is False  # lock device class: off = locked
     assert binary["Parlour Power"].is_on is True

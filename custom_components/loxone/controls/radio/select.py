@@ -147,11 +147,11 @@ class LoxoneSelect(ControlEntity, SelectEntity):
         # caller of the select service.
         if self._locked:
             raise HomeAssistantError(
-                f"Loxone Radio block {self.name} is locked and ignores selections"
+                f"Loxone Radio block {self._attr_name} is locked and ignores selections"
             )
         number = self._option_to_num.get(option)
         if number is None:
-            _LOGGER.warning("Unknown option '%s' for Loxone select %s", option, self.name)
+            _LOGGER.warning("Unknown option '%s' for Loxone select %s", option, self._attr_name)
             return
         if number == self._all_off_num:
             self.hass.bus.async_fire(SENDDOMAIN, dict(uuid=self.uuidAction, value="reset"))

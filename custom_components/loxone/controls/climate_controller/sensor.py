@@ -39,7 +39,7 @@ class LoxoneClimateController(LoxoneEntity, SensorEntity):
         self.type = "ClimateController"
 
         self._attr_device_info = get_or_create_device(
-            self.unique_id, self.name, self.type, self.room
+            self.unique_id, self._attr_name, self.type, self.room
         )
 
     async def event_handler(self, e):

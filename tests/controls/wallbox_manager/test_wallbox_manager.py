@@ -14,7 +14,7 @@ async def test_totals_and_root_nodes():
                            details=DETAILS, name="Wallboxes")
     sensors = build(Platform.SENSOR, control).by_key()
     assert {"actual0", "limitedby0", "used-power"} <= set(sensors)
-    assert sensors["actual0"].name == "Wallboxes Garage assigned power"
+    assert sensors["actual0"].full_name == "Wallboxes Garage assigned power"
     await push(list(sensors.values()), Cp=7.2, actual0=11, limitedBy0=0b1001)
     assert sensors["used-power"].native_value == 7.2
     assert sensors["actual0"].native_value == 11

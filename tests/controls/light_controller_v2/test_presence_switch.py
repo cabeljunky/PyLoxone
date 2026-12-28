@@ -40,7 +40,7 @@ def switch(monkeypatch):
 
 def test_identity_and_device(switch):
     assert switch.unique_id == "presence-state-uuid"
-    assert switch.name == "Light Presence Detection"
+    assert switch.full_name == "Light Presence Detection"
     assert switch.entity_category == EntityCategory.CONFIG
     assert switch.extra_state_attributes == {
         "uuid": "light-uuid",

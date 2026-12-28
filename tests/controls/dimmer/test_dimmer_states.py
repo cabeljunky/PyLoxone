@@ -75,7 +75,7 @@ async def test_light_controller_circuit_gets_position_number_and_sensors():
     assert field(device, "identifiers") == {("loxone", CIRCUIT)}
     assert field(device, "name") == "Kitchen-Dimmer AI1"
     assert field(device, "via_device") == ("loxone", LC_UUID)
-    assert position.name == "Kitchen-Dimmer AI1 Position"
+    assert position.full_name == "Kitchen-Dimmer AI1 Position"
     assert all(e.entity_registry_enabled_default for e in (*numbers, *sensors))
 
 
@@ -92,7 +92,7 @@ async def test_master_brightness_gets_position_number_on_the_controller_device()
     assert [n.unique_id for n in numbers] == [f"{MASTER}-position"]
     assert {s.unique_id for s in sensors} == {f"{MASTER}-{key}" for key in ("position-state", "min", "max", "step")}
     (position,) = numbers
-    assert position.name == "Kitchen Master brightness Position"
+    assert position.full_name == "Kitchen Master brightness Position"
     assert field(position.device_info, "identifiers") == {("loxone", LC_UUID)}
     assert all(e.entity_registry_enabled_default for e in (*numbers, *sensors))
     sent = []

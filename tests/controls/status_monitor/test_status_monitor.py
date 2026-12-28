@@ -16,7 +16,7 @@ async def test_status_counts_and_inputs():
                            details=DETAILS, name="Windows")
     sensors = build(Platform.SENSOR, control).by_key()
     assert set(sensors) == {"status-0", "status-1", ""}
-    assert sensors["status-0"].name == "Windows Open"
+    assert sensors["status-0"].full_name == "Windows Open"
     await push(list(sensors.values()), numState0=1, numState1=1, inputStates="1,0")
     assert sensors["status-0"].native_value == 1
     assert sensors[""].native_value == 2

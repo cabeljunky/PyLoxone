@@ -109,6 +109,7 @@ CONTROLS = spec_controls(
 - `key=""` makes the main entity (unique ID `{uuidAction}`), any other key makes `{uuidAction}-{key}`.
 - The value helpers `number`, `flag`, `text`, `loxone_time` (seconds since 2009), `unix_time`, `json_value` and `mapped({...})` convert the raw values and return `None` for anything they cannot read.
 - `extra={Platform.X: factory}` adds a hand-written factory for entities that do not fit a spec.
+- Names: give the full name (control name + suffix, as the specs do). Every `LoxoneEntity` sets `has_entity_name`; its `name` drops the device's name in front (`None` for the device's main entity), so Home Assistant shows the same friendly name and makes the same entity ID. Code that needs the full name reads `self._attr_name` (tests: `entity.full_name`), not `self.name`.
 
 ## Sub-controls
 

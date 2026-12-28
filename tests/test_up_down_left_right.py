@@ -11,8 +11,8 @@ UUID = "ud000000-0000-0000-ffff000000000001"
 async def test_digital_buttons():
     up_down = build(Platform.BUTTON, make_control("UpDownDigital", UUID, [], name="Stairs"))
     left_right = build(Platform.BUTTON, make_control("LeftRightDigital", UUID.replace("01", "02"), [], name="Pan"))
-    assert [b.name for b in up_down] == ["Stairs Up", "Stairs Down"]
-    assert [b.name for b in left_right] == ["Pan Right", "Pan Left"]
+    assert [b.full_name for b in up_down] == ["Stairs Up", "Stairs Down"]
+    assert [b.full_name for b in left_right] == ["Pan Right", "Pan Left"]
     for button in up_down:
         await button.async_press()
     assert up_down.sent == ["PulseUp", "PulseDown"]

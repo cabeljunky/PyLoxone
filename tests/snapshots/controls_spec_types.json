@@ -30,11 +30,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_aalsmartalarm_1_alarm",
-    "original_name": "AalSmartAlarm 1 Alarm",
+    "original_name": "Alarm",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "safety",
       "original_icon": null,
       "supported_features": 0,
@@ -75,11 +75,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_aalsmartalarm_1_leave_active",
-    "original_name": "AalSmartAlarm 1 Leave active",
+    "original_name": "Leave active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:home-export-outline",
       "supported_features": 0,
@@ -119,11 +119,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_aalsmartalarm_1_reset_active",
-    "original_name": "AalSmartAlarm 1 Reset active",
+    "original_name": "Reset active",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -164,11 +164,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_alarmchain_1",
-    "original_name": "AlarmChain 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "safety",
       "original_icon": null,
       "supported_features": 0,
@@ -209,11 +209,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_alarmchain_1_acknowledged",
-    "original_name": "AlarmChain 1 Acknowledged",
+    "original_name": "Acknowledged",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:check",
       "supported_features": 0,
@@ -254,11 +254,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_alarmchain_1_ems_alarm",
-    "original_name": "AlarmChain 1 EMS alarm",
+    "original_name": "EMS alarm",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "safety",
       "original_icon": null,
       "supported_features": 0,
@@ -299,11 +299,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_alarmchain_1_urgent_alarm",
-    "original_name": "AlarmChain 1 Urgent alarm",
+    "original_name": "Urgent alarm",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "safety",
       "original_icon": null,
       "supported_features": 0,
@@ -344,11 +344,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_audiozone_1_client_online",
-    "original_name": "AudioZone 1 Client online",
+    "original_name": "Client online",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
@@ -389,11 +389,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_audiozone_1_power",
-    "original_name": "AudioZone 1 Power",
+    "original_name": "Power",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -434,11 +434,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_audiozone_1_music_server_online",
-    "original_name": "AudioZone 1 Music Server online",
+    "original_name": "Music Server online",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
@@ -479,11 +479,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_carcharger_1_charging",
-    "original_name": "CarCharger 1 Charging",
+    "original_name": "Charging",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "battery_charging",
       "original_icon": null,
       "supported_features": 0,
@@ -524,11 +524,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_carcharger_1_connected",
-    "original_name": "CarCharger 1 Connected",
+    "original_name": "Connected",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "plug",
       "original_icon": null,
       "supported_features": 0,
@@ -569,11 +569,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_carcharger_1_charging_finished",
-    "original_name": "CarCharger 1 Charging finished",
+    "original_name": "Charging finished",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:battery-check",
       "supported_features": 0,
@@ -614,11 +614,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_carcharger_1_load_management",
-    "original_name": "CarCharger 1 Load management",
+    "original_name": "Load management",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:transmission-tower",
       "supported_features": 0,
@@ -659,11 +659,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_carcharger_1_online",
-    "original_name": "CarCharger 1 Online",
+    "original_name": "Online",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
@@ -704,11 +704,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_energymanager_1_boiler_active",
-    "original_name": "EnergyManager 1 Boiler active",
+    "original_name": "Boiler active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -749,11 +749,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_energymanager_1_load_2_active",
-    "original_name": "EnergyManager 1 Load 2 active",
+    "original_name": "Load 2 active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -794,11 +794,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_fronius_1_online",
-    "original_name": "Fronius 1 Online",
+    "original_name": "Online",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
@@ -839,11 +839,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_hourcounter_1_active",
-    "original_name": "Hourcounter 1 Active",
+    "original_name": "Active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "running",
       "original_icon": null,
       "supported_features": 0,
@@ -884,11 +884,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_hourcounter_1_maintenance_due",
-    "original_name": "Hourcounter 1 Maintenance due",
+    "original_name": "Maintenance due",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -928,11 +928,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_infoonlydigital_1",
-    "original_name": "InfoOnlyDigital 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -973,11 +973,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_intercom_1_bell",
-    "original_name": "Intercom 1 Bell",
+    "original_name": "Bell",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:bell-ring",
       "supported_features": 0,
@@ -1019,11 +1019,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_irrigation_1",
-    "original_name": "Irrigation 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "running",
       "original_icon": "mdi:sprinkler",
       "supported_features": 0,
@@ -1064,11 +1064,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_irrigation_1_rain",
-    "original_name": "Irrigation 1 Rain",
+    "original_name": "Rain",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "moisture",
       "original_icon": null,
       "supported_features": 0,
@@ -1109,11 +1109,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_mailbox_1_mail_received",
-    "original_name": "MailBox 1 Mail received",
+    "original_name": "Mail received",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:email",
       "supported_features": 0,
@@ -1153,11 +1153,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_mailbox_1_notifications_disabled_by_input",
-    "original_name": "MailBox 1 Notifications disabled by input",
+    "original_name": "Notifications disabled by input",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -1198,11 +1198,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_mailbox_1_parcel_received",
-    "original_name": "MailBox 1 Parcel received",
+    "original_name": "Parcel received",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:package-variant-closed",
       "supported_features": 0,
@@ -1243,11 +1243,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_poolcontroller_1_cover_closing",
-    "original_name": "PoolController 1 Cover closing",
+    "original_name": "Cover closing",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "moving",
       "original_icon": null,
       "supported_features": 0,
@@ -1288,11 +1288,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_poolcontroller_1_cover_opening",
-    "original_name": "PoolController 1 Cover opening",
+    "original_name": "Cover opening",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "moving",
       "original_icon": null,
       "supported_features": 0,
@@ -1332,11 +1332,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_poolcontroller_1_cycle_abortable",
-    "original_name": "PoolController 1 Cycle abortable",
+    "original_name": "Cycle abortable",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -1377,11 +1377,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_poolcontroller_1_online",
-    "original_name": "PoolController 1 Online",
+    "original_name": "Online",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "connectivity",
       "original_icon": null,
       "supported_features": 0,
@@ -1423,11 +1423,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_poolcontroller_1_pump",
-    "original_name": "PoolController 1 Pump",
+    "original_name": "Pump",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "running",
       "original_icon": "mdi:pump",
       "supported_features": 0,
@@ -1468,11 +1468,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_poolcontroller_1_temperature_regulation_active",
-    "original_name": "PoolController 1 Temperature regulation active",
+    "original_name": "Temperature regulation active",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "running",
       "original_icon": null,
       "supported_features": 0,
@@ -1513,11 +1513,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_sauna_1_drying",
-    "original_name": "Sauna 1 Drying",
+    "original_name": "Drying",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:weather-windy",
       "supported_features": 0,
@@ -1558,11 +1558,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_sauna_1_problem",
-    "original_name": "Sauna 1 Problem",
+    "original_name": "Problem",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -1603,11 +1603,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_sauna_1_heating",
-    "original_name": "Sauna 1 Heating",
+    "original_name": "Heating",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "heat",
       "original_icon": null,
       "supported_features": 0,
@@ -1648,11 +1648,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_sauna_1_presence",
-    "original_name": "Sauna 1 Presence",
+    "original_name": "Presence",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "presence",
       "original_icon": null,
       "supported_features": 0,
@@ -1693,11 +1693,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_saunavapor_1_door",
-    "original_name": "SaunaVapor 1 Door",
+    "original_name": "Door",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "door",
       "original_icon": null,
       "supported_features": 0,
@@ -1738,11 +1738,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_saunavapor_1_drying",
-    "original_name": "SaunaVapor 1 Drying",
+    "original_name": "Drying",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:weather-windy",
       "supported_features": 0,
@@ -1783,11 +1783,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_saunavapor_1_problem",
-    "original_name": "SaunaVapor 1 Problem",
+    "original_name": "Problem",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -1828,11 +1828,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_saunavapor_1_heating",
-    "original_name": "SaunaVapor 1 Heating",
+    "original_name": "Heating",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "heat",
       "original_icon": null,
       "supported_features": 0,
@@ -1873,11 +1873,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_saunavapor_1_water_low",
-    "original_name": "SaunaVapor 1 Water low",
+    "original_name": "Water low",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -1918,11 +1918,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_saunavapor_1_presence",
-    "original_name": "SaunaVapor 1 Presence",
+    "original_name": "Presence",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "presence",
       "original_icon": null,
       "supported_features": 0,
@@ -1963,11 +1963,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_solarpumpcontroller_1_heat_overload",
-    "original_name": "SolarPumpController 1 Heat overload",
+    "original_name": "Heat overload",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -2008,11 +2008,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_solarpumpcontroller_1_overridden_by_logic",
-    "original_name": "SolarPumpController 1 Overridden by logic",
+    "original_name": "Overridden by logic",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:link-variant",
       "supported_features": 0,
@@ -2053,11 +2053,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_updownanalog_1_invalid_value",
-    "original_name": "UpDownAnalog 1 Invalid value",
+    "original_name": "Invalid value",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -2098,11 +2098,11 @@
     "disabled": false,
     "domain": "binary_sensor",
     "entity_id": "binary_sensor.parlour_leftrightanalog_1_invalid_value",
-    "original_name": "LeftRightAnalog 1 Invalid value",
+    "original_name": "Invalid value",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "problem",
       "original_icon": null,
       "supported_features": 0,
@@ -2220,11 +2220,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_aalsmartalarm_1_confirm_alarm",
-    "original_name": "AalSmartAlarm 1 Confirm alarm",
+    "original_name": "Confirm alarm",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:check",
       "supported_features": 0,
@@ -2264,11 +2264,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_aalsmartalarm_1_start_drill",
-    "original_name": "AalSmartAlarm 1 Start drill",
+    "original_name": "Start drill",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:bell-ring-outline",
       "supported_features": 0,
@@ -2308,11 +2308,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_aalsmartalarm_1_enable",
-    "original_name": "AalSmartAlarm 1 Enable",
+    "original_name": "Enable",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:play",
       "supported_features": 0,
@@ -2352,11 +2352,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_alarmchain_1_acknowledge",
-    "original_name": "AlarmChain 1 Acknowledge",
+    "original_name": "Acknowledge",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:alarm-off",
       "supported_features": 0,
@@ -2396,11 +2396,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_audiozone_1_music_server_standby",
-    "original_name": "AudioZone 1 Music Server standby",
+    "original_name": "Music Server standby",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:power-sleep",
       "supported_features": 0,
@@ -2440,11 +2440,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_audiozone_1_wake_music_server",
-    "original_name": "AudioZone 1 Wake Music Server",
+    "original_name": "Wake Music Server",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:power",
       "supported_features": 0,
@@ -2484,11 +2484,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_energymanager_1_boiler_trigger",
-    "original_name": "EnergyManager 1 Boiler trigger",
+    "original_name": "Boiler trigger",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:play",
       "supported_features": 0,
@@ -2528,11 +2528,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_hourcounter_1_reset_maintenance",
-    "original_name": "Hourcounter 1 Reset maintenance",
+    "original_name": "Reset maintenance",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:wrench-check",
       "supported_features": 0,
@@ -2572,11 +2572,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_hourcounter_1_reset_all",
-    "original_name": "Hourcounter 1 Reset all",
+    "original_name": "Reset all",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:restore",
       "supported_features": 0,
@@ -2617,11 +2617,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_intercom_1_dismiss_ringing",
-    "original_name": "Intercom 1 Dismiss ringing",
+    "original_name": "Dismiss ringing",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:bell-cancel",
       "supported_features": 0,
@@ -2661,11 +2661,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_irrigation_1_start",
-    "original_name": "Irrigation 1 Start",
+    "original_name": "Start",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:play",
       "supported_features": 0,
@@ -2705,11 +2705,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_irrigation_1_start_ignore_rain",
-    "original_name": "Irrigation 1 Start (ignore rain)",
+    "original_name": "Start (ignore rain)",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:play-circle",
       "supported_features": 0,
@@ -2749,11 +2749,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_irrigation_1_stop",
-    "original_name": "Irrigation 1 Stop",
+    "original_name": "Stop",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:stop",
       "supported_features": 0,
@@ -2793,11 +2793,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_mailbox_1_confirm_mail",
-    "original_name": "MailBox 1 Confirm mail",
+    "original_name": "Confirm mail",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:email-check",
       "supported_features": 0,
@@ -2837,11 +2837,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_mailbox_1_confirm_parcel",
-    "original_name": "MailBox 1 Confirm parcel",
+    "original_name": "Confirm parcel",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:package-check",
       "supported_features": 0,
@@ -2881,11 +2881,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_mailbox_1_enable_notifications",
-    "original_name": "MailBox 1 Enable notifications",
+    "original_name": "Enable notifications",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:bell-ring",
       "supported_features": 0,
@@ -2926,11 +2926,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_acknowledge_error",
-    "original_name": "PoolController 1 Acknowledge error",
+    "original_name": "Acknowledge error",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:alert-remove",
       "supported_features": 0,
@@ -2970,11 +2970,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_start_backwash",
-    "original_name": "PoolController 1 Start backwash",
+    "original_name": "Start backwash",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:backup-restore",
       "supported_features": 0,
@@ -3014,11 +3014,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_child_lock_off",
-    "original_name": "PoolController 1 Child lock off",
+    "original_name": "Child lock off",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:lock-open",
       "supported_features": 0,
@@ -3058,11 +3058,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_child_lock_on",
-    "original_name": "PoolController 1 Child lock on",
+    "original_name": "Child lock on",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:lock",
       "supported_features": 0,
@@ -3102,11 +3102,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_start_circulate",
-    "original_name": "PoolController 1 Start circulate",
+    "original_name": "Start circulate",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:sync",
       "supported_features": 0,
@@ -3145,11 +3145,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_close_cover",
-    "original_name": "PoolController 1 Close cover",
+    "original_name": "Close cover",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -3188,11 +3188,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_open_cover",
-    "original_name": "PoolController 1 Open cover",
+    "original_name": "Open cover",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -3232,11 +3232,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_start_drain",
-    "original_name": "PoolController 1 Start drain",
+    "original_name": "Start drain",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:water-pump",
       "supported_features": 0,
@@ -3276,11 +3276,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_start_filter",
-    "original_name": "PoolController 1 Start filter",
+    "original_name": "Start filter",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:filter",
       "supported_features": 0,
@@ -3320,11 +3320,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_reset",
-    "original_name": "PoolController 1 Reset",
+    "original_name": "Reset",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:restart",
       "supported_features": 0,
@@ -3365,11 +3365,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_poolcontroller_1_skip_delay",
-    "original_name": "PoolController 1 Skip delay",
+    "original_name": "Skip delay",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
@@ -3409,11 +3409,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_sauna_1_next_phase",
-    "original_name": "Sauna 1 Next phase",
+    "original_name": "Next phase",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
@@ -3453,11 +3453,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_sauna_1_on_at_target_temperature",
-    "original_name": "Sauna 1 On at target temperature",
+    "original_name": "On at target temperature",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:hot-tub",
       "supported_features": 0,
@@ -3497,11 +3497,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_sauna_1_start_timer",
-    "original_name": "Sauna 1 Start timer",
+    "original_name": "Start timer",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:timer-sand",
       "supported_features": 0,
@@ -3541,11 +3541,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_saunavapor_1_next_phase",
-    "original_name": "SaunaVapor 1 Next phase",
+    "original_name": "Next phase",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:skip-next",
       "supported_features": 0,
@@ -3585,11 +3585,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_saunavapor_1_on_at_target_temperature",
-    "original_name": "SaunaVapor 1 On at target temperature",
+    "original_name": "On at target temperature",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:hot-tub",
       "supported_features": 0,
@@ -3629,11 +3629,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_saunavapor_1_start_timer",
-    "original_name": "SaunaVapor 1 Start timer",
+    "original_name": "Start timer",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:timer-sand",
       "supported_features": 0,
@@ -3673,11 +3673,11 @@
     "disabled": false,
     "domain": "button",
     "entity_id": "button.parlour_walldisplaycontroller_1_go_to_start_screen",
-    "original_name": "WallDisplayController 1 Go to start screen",
+    "original_name": "Go to start screen",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:home",
       "supported_features": 0,
@@ -3765,7 +3765,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_lightcontroller_1",
-    "original_name": "LightController 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "effect_list": [],
@@ -3774,7 +3774,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:lightbulb-group",
       "supported_features": 4,
@@ -3831,7 +3831,7 @@
     "disabled": false,
     "domain": "light",
     "entity_id": "light.parlour_lightcontroller_1_stripe",
-    "original_name": "LightController 1 Stripe",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max_color_temp_kelvin": 6500,
@@ -3842,7 +3842,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -3884,11 +3884,11 @@
     "disabled": false,
     "domain": "media_player",
     "entity_id": "media_player.parlour_audiozone_1",
-    "original_name": "AudioZone 1",
+    "original_name": null,
     "registry": {
       "capabilities": {},
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:speaker",
       "supported_features": 318903,
@@ -3934,7 +3934,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_audiozone_1_alarm_volume",
-    "original_name": "AudioZone 1 Alarm volume",
+    "original_name": "Alarm volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -3943,7 +3943,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
@@ -3989,7 +3989,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_audiozone_1_bell_volume",
-    "original_name": "AudioZone 1 Bell volume",
+    "original_name": "Bell volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -3998,7 +3998,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
@@ -4044,7 +4044,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_audiozone_1_buzzer_volume",
-    "original_name": "AudioZone 1 Buzzer volume",
+    "original_name": "Buzzer volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4053,7 +4053,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
@@ -4099,7 +4099,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_audiozone_1_default_volume",
-    "original_name": "AudioZone 1 Default volume",
+    "original_name": "Default volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4108,7 +4108,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
@@ -4154,7 +4154,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_audiozone_1_group_volume",
-    "original_name": "AudioZone 1 Group volume",
+    "original_name": "Group volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4163,7 +4163,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
@@ -4209,7 +4209,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_audiozone_1_tts_volume",
-    "original_name": "AudioZone 1 TTS volume",
+    "original_name": "TTS volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -4218,7 +4218,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-medium",
       "supported_features": 0,
@@ -4265,7 +4265,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_carcharger_1_charging_limit",
-    "original_name": "CarCharger 1 Charging limit",
+    "original_name": "Charging limit",
     "registry": {
       "capabilities": {
         "max": 22,
@@ -4274,7 +4274,7 @@
         "step": 0.1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": "mdi:speedometer",
       "supported_features": 0,
@@ -4315,7 +4315,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_1_duration",
-    "original_name": "Irrigation 1 Zone 1 duration",
+    "original_name": "Zone 1 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4324,7 +4324,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4365,7 +4365,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_2_duration",
-    "original_name": "Irrigation 1 Zone 2 duration",
+    "original_name": "Zone 2 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4374,7 +4374,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4415,7 +4415,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_3_duration",
-    "original_name": "Irrigation 1 Zone 3 duration",
+    "original_name": "Zone 3 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4424,7 +4424,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4465,7 +4465,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_4_duration",
-    "original_name": "Irrigation 1 Zone 4 duration",
+    "original_name": "Zone 4 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4474,7 +4474,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4515,7 +4515,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_5_duration",
-    "original_name": "Irrigation 1 Zone 5 duration",
+    "original_name": "Zone 5 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4524,7 +4524,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4565,7 +4565,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_6_duration",
-    "original_name": "Irrigation 1 Zone 6 duration",
+    "original_name": "Zone 6 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4574,7 +4574,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4615,7 +4615,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_7_duration",
-    "original_name": "Irrigation 1 Zone 7 duration",
+    "original_name": "Zone 7 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4624,7 +4624,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4665,7 +4665,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_irrigation_1_zone_8_duration",
-    "original_name": "Irrigation 1 Zone 8 duration",
+    "original_name": "Zone 8 duration",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4674,7 +4674,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-cog-outline",
       "supported_features": 0,
@@ -4720,7 +4720,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_backwash_time",
-    "original_name": "PoolController 1 Backwash time",
+    "original_name": "Backwash time",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4729,7 +4729,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -4775,7 +4775,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_circulate_time",
-    "original_name": "PoolController 1 Circulate time",
+    "original_name": "Circulate time",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4784,7 +4784,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -4830,7 +4830,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_delay_time",
-    "original_name": "PoolController 1 Delay time",
+    "original_name": "Delay time",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4839,7 +4839,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -4885,7 +4885,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_drain_time",
-    "original_name": "PoolController 1 Drain time",
+    "original_name": "Drain time",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -4894,7 +4894,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -4940,7 +4940,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_filter_time",
-    "original_name": "PoolController 1 Filter time",
+    "original_name": "Filter time",
     "registry": {
       "capabilities": {
         "max": 7200.0,
@@ -4949,7 +4949,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -4995,7 +4995,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_rinse_time",
-    "original_name": "PoolController 1 Rinse time",
+    "original_name": "Rinse time",
     "registry": {
       "capabilities": {
         "max": 86400,
@@ -5004,7 +5004,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -5049,7 +5049,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_swimming_machine",
-    "original_name": "PoolController 1 Swimming machine",
+    "original_name": "Swimming machine",
     "registry": {
       "capabilities": {
         "max": 1,
@@ -5058,7 +5058,7 @@
         "step": 0.01
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:swim",
       "supported_features": 0,
@@ -5104,7 +5104,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_poolcontroller_1_target_temperature",
-    "original_name": "PoolController 1 Target temperature",
+    "original_name": "Target temperature",
     "registry": {
       "capabilities": {
         "max": 40,
@@ -5113,7 +5113,7 @@
         "step": 0.5
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -5159,7 +5159,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_sauna_1_target_temperature",
-    "original_name": "Sauna 1 Target temperature",
+    "original_name": "Target temperature",
     "registry": {
       "capabilities": {
         "max": 110,
@@ -5168,7 +5168,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -5214,7 +5214,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_saunavapor_1_target_humidity",
-    "original_name": "SaunaVapor 1 Target humidity",
+    "original_name": "Target humidity",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -5223,7 +5223,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "humidity",
       "original_icon": null,
       "supported_features": 0,
@@ -5269,7 +5269,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_saunavapor_1_target_temperature",
-    "original_name": "SaunaVapor 1 Target temperature",
+    "original_name": "Target temperature",
     "registry": {
       "capabilities": {
         "max": 110,
@@ -5278,7 +5278,7 @@
         "step": 1
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -5324,7 +5324,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_updownanalog_1",
-    "original_name": "UpDownAnalog 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max": 5.0,
@@ -5333,7 +5333,7 @@
         "step": 0.5
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-up-down",
       "supported_features": 0,
@@ -5379,7 +5379,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_leftrightanalog_1",
-    "original_name": "LeftRightAnalog 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "max": 5.0,
@@ -5388,7 +5388,7 @@
         "step": 0.5
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:arrow-up-down",
       "supported_features": 0,
@@ -5434,7 +5434,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_walldisplaycontroller_1_alarm_volume",
-    "original_name": "WallDisplayController 1 Alarm volume",
+    "original_name": "Alarm volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -5443,7 +5443,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:alarm",
       "supported_features": 0,
@@ -5489,7 +5489,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_walldisplaycontroller_1_ambient_mode_reactivation",
-    "original_name": "WallDisplayController 1 Ambient mode reactivation",
+    "original_name": "Ambient mode reactivation",
     "registry": {
       "capabilities": {
         "max": 3600,
@@ -5498,7 +5498,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -5544,7 +5544,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_walldisplaycontroller_1_bell_volume",
-    "original_name": "WallDisplayController 1 Bell volume",
+    "original_name": "Bell volume",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -5553,7 +5553,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:bell",
       "supported_features": 0,
@@ -5599,7 +5599,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_walldisplaycontroller_1_brightness",
-    "original_name": "WallDisplayController 1 Brightness",
+    "original_name": "Brightness",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -5608,7 +5608,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-6",
       "supported_features": 0,
@@ -5654,7 +5654,7 @@
     "disabled": false,
     "domain": "number",
     "entity_id": "number.parlour_walldisplaycontroller_1_screensaver_brightness",
-    "original_name": "WallDisplayController 1 Screensaver brightness",
+    "original_name": "Screensaver brightness",
     "registry": {
       "capabilities": {
         "max": 100,
@@ -5663,7 +5663,7 @@
         "step": 1
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-4",
       "supported_features": 0,
@@ -5712,11 +5712,11 @@
     "disabled": false,
     "domain": "remote",
     "entity_id": "remote.parlour_remote_1",
-    "original_name": "Remote 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:remote-tv",
       "supported_features": 4,
@@ -5761,7 +5761,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_carcharger_1_limit_mode",
-    "original_name": "CarCharger 1 Limit mode",
+    "original_name": "Limit mode",
     "registry": {
       "capabilities": {
         "options": [
@@ -5770,7 +5770,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:tune",
       "supported_features": 0,
@@ -5814,7 +5814,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_carcharger_1_profile",
-    "original_name": "CarCharger 1 Profile",
+    "original_name": "Profile",
     "registry": {
       "capabilities": {
         "options": [
@@ -5823,7 +5823,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:account-switch",
       "supported_features": 0,
@@ -5877,7 +5877,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_irrigation_1_zone",
-    "original_name": "Irrigation 1 Zone",
+    "original_name": "Zone",
     "registry": {
       "capabilities": {
         "options": [
@@ -5894,7 +5894,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:sprinkler-variant",
       "supported_features": 0,
@@ -5939,7 +5939,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_poolcontroller_1_operating_mode",
-    "original_name": "PoolController 1 Operating mode",
+    "original_name": "Operating mode",
     "registry": {
       "capabilities": {
         "options": [
@@ -5949,7 +5949,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -5997,7 +5997,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_poolcontroller_1_temperature_mode",
-    "original_name": "PoolController 1 Temperature mode",
+    "original_name": "Temperature mode",
     "registry": {
       "capabilities": {
         "options": [
@@ -6010,7 +6010,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6058,7 +6058,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_poolcontroller_1_valve_position",
-    "original_name": "PoolController 1 Valve position",
+    "original_name": "Valve position",
     "registry": {
       "capabilities": {
         "options": [
@@ -6071,7 +6071,7 @@
         ]
       },
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6120,7 +6120,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_saunavapor_1_mode",
-    "original_name": "SaunaVapor 1 Mode",
+    "original_name": "Mode",
     "registry": {
       "capabilities": {
         "options": [
@@ -6134,7 +6134,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6180,7 +6180,7 @@
     "disabled": false,
     "domain": "select",
     "entity_id": "select.parlour_sequential_1",
-    "original_name": "Sequential 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "options": [
@@ -6190,7 +6190,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:playlist-play",
       "supported_features": 0,
@@ -6237,7 +6237,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_aalsmartalarm_1",
-    "original_name": "AalSmartAlarm 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "options": [
@@ -6247,7 +6247,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:alarm-light",
       "supported_features": 0,
@@ -6287,11 +6287,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_aalsmartalarm_1_alarm_cause",
-    "original_name": "AalSmartAlarm 1 Alarm cause",
+    "original_name": "Alarm cause",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6332,11 +6332,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_aalsmartalarm_1_disabled_until",
-    "original_name": "AalSmartAlarm 1 Disabled until",
+    "original_name": "Disabled until",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
@@ -6377,11 +6377,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_alarmchain_1_active_alarm",
-    "original_name": "AlarmChain 1 Active alarm",
+    "original_name": "Active alarm",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:alarm-light",
       "supported_features": 0,
@@ -6423,13 +6423,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_alarmchain_1_iterations",
-    "original_name": "AlarmChain 1 Iterations",
+    "original_name": "Iterations",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:counter",
       "supported_features": 0,
@@ -6469,11 +6469,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_alarmchain_1_next_alarm",
-    "original_name": "AlarmChain 1 Next alarm",
+    "original_name": "Next alarm",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -6514,11 +6514,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_alarmchain_1_next_level_at",
-    "original_name": "AlarmChain 1 Next level at",
+    "original_name": "Next level at",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
@@ -6564,7 +6564,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_audiozone_1_client_state",
-    "original_name": "AudioZone 1 Client state",
+    "original_name": "Client state",
     "registry": {
       "capabilities": {
         "options": [
@@ -6574,7 +6574,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -6606,11 +6606,11 @@
     "disabled": true,
     "domain": "sensor",
     "entity_id": "sensor.parlour_audiozone_1_equalizer_settings",
-    "original_name": "AudioZone 1 Equalizer settings",
+    "original_name": "Equalizer settings",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:equalizer",
       "supported_features": 0,
@@ -6652,11 +6652,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_audiozone_1_maximum_volume",
-    "original_name": "AudioZone 1 Maximum volume",
+    "original_name": "Maximum volume",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:volume-high",
       "supported_features": 0,
@@ -6705,7 +6705,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_audiozone_1_music_server_state",
-    "original_name": "AudioZone 1 Music Server state",
+    "original_name": "Music Server state",
     "registry": {
       "capabilities": {
         "options": [
@@ -6718,7 +6718,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -6765,7 +6765,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_carcharger_1",
-    "original_name": "CarCharger 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "options": [
@@ -6775,7 +6775,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:ev-station",
       "supported_features": 0,
@@ -6817,11 +6817,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_carcharger_1_charging_time",
-    "original_name": "CarCharger 1 Charging time",
+    "original_name": "Charging time",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -6864,13 +6864,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_carcharger_1_session_energy",
-    "original_name": "CarCharger 1 Session energy",
+    "original_name": "Session energy",
     "registry": {
       "capabilities": {
         "state_class": "total"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
@@ -6912,11 +6912,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_carcharger_1_maximum_limit",
-    "original_name": "CarCharger 1 Maximum limit",
+    "original_name": "Maximum limit",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -6958,11 +6958,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_carcharger_1_minimum_limit",
-    "original_name": "CarCharger 1 Minimum limit",
+    "original_name": "Minimum limit",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -7005,13 +7005,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_carcharger_1_power",
-    "original_name": "CarCharger 1 Power",
+    "original_name": "Power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -7053,13 +7053,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_energymanager_1_battery_input",
-    "original_name": "EnergyManager 1 Battery input",
+    "original_name": "Battery input",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:battery",
       "supported_features": 0,
@@ -7102,13 +7102,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_energymanager_1_power",
-    "original_name": "EnergyManager 1 Power",
+    "original_name": "Power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -7151,13 +7151,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_battery_power",
-    "original_name": "Fronius 1 Battery power",
+    "original_name": "Battery power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -7200,13 +7200,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_battery_state_of_charge",
-    "original_name": "Fronius 1 Battery state of charge",
+    "original_name": "Battery state of charge",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "battery",
       "original_icon": null,
       "supported_features": 0,
@@ -7248,13 +7248,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_earnings_today",
-    "original_name": "Fronius 1 Earnings today",
+    "original_name": "Earnings today",
     "registry": {
       "capabilities": {
         "state_class": "total"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:cash",
       "supported_features": 0,
@@ -7300,7 +7300,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_data_source",
-    "original_name": "Fronius 1 Data source",
+    "original_name": "Data source",
     "registry": {
       "capabilities": {
         "options": [
@@ -7310,7 +7310,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -7353,13 +7353,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_grid_power",
-    "original_name": "Fronius 1 Grid power",
+    "original_name": "Grid power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -7402,13 +7402,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_production_today",
-    "original_name": "Fronius 1 Production today",
+    "original_name": "Production today",
     "registry": {
       "capabilities": {
         "state_class": "total"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
@@ -7451,13 +7451,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_production_power",
-    "original_name": "Fronius 1 Production power",
+    "original_name": "Production power",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "power",
       "original_icon": null,
       "supported_features": 0,
@@ -7500,13 +7500,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_fronius_1_production_total",
-    "original_name": "Fronius 1 Production total",
+    "original_name": "Production total",
     "registry": {
       "capabilities": {
         "state_class": "total_increasing"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "energy",
       "original_icon": null,
       "supported_features": 0,
@@ -7549,13 +7549,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_heatmixer_1",
-    "original_name": "Heatmixer 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -7598,13 +7598,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_heatmixer_1_target_temperature",
-    "original_name": "Heatmixer 1 Target temperature",
+    "original_name": "Target temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -7648,13 +7648,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_hourcounter_1",
-    "original_name": "Hourcounter 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "state_class": "total_increasing"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": "mdi:timer-sand",
       "supported_features": 0,
@@ -7696,11 +7696,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_hourcounter_1_maintenance_interval",
-    "original_name": "Hourcounter 1 Maintenance interval",
+    "original_name": "Maintenance interval",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -7741,11 +7741,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_hourcounter_1_last_activation",
-    "original_name": "Hourcounter 1 Last activation",
+    "original_name": "Last activation",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
@@ -7787,11 +7787,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_hourcounter_1_overdue_since",
-    "original_name": "Hourcounter 1 Overdue since",
+    "original_name": "Overdue since",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -7833,11 +7833,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_hourcounter_1_remaining_until_maintenance",
-    "original_name": "Hourcounter 1 Remaining until maintenance",
+    "original_name": "Remaining until maintenance",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -7885,7 +7885,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_hourcounter_1_display_unit",
-    "original_name": "Hourcounter 1 Display unit",
+    "original_name": "Display unit",
     "registry": {
       "capabilities": {
         "options": [
@@ -7896,7 +7896,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:ruler",
       "supported_features": 0,
@@ -7938,11 +7938,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_intercom_1_last_bell",
-    "original_name": "Intercom 1 Last bell",
+    "original_name": "Last bell",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": "mdi:bell-badge",
       "supported_features": 0,
@@ -7983,11 +7983,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_intercom_1_missed_bells",
-    "original_name": "Intercom 1 Missed bells",
+    "original_name": "Missed bells",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:bell-alert",
       "supported_features": 0,
@@ -8027,11 +8027,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_intercom_1_firmware",
-    "original_name": "Intercom 1 Firmware",
+    "original_name": "Firmware",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -8073,13 +8073,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_irrigation_1_expected_precipitation",
-    "original_name": "Irrigation 1 Expected precipitation",
+    "original_name": "Expected precipitation",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:weather-rainy",
       "supported_features": 0,
@@ -8120,11 +8120,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_irrigation_1_maximum_expected_precipitation",
-    "original_name": "Irrigation 1 Maximum expected precipitation",
+    "original_name": "Maximum expected precipitation",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:weather-pouring",
       "supported_features": 0,
@@ -8166,11 +8166,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_irrigation_1_rain_in_the_last_24_h",
-    "original_name": "Irrigation 1 Rain in the last 24 h",
+    "original_name": "Rain in the last 24 h",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -8211,11 +8211,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_mailbox_1_notifications_disabled_until",
-    "original_name": "MailBox 1 Notifications disabled until",
+    "original_name": "Notifications disabled until",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": null,
       "supported_features": 0,
@@ -8259,13 +8259,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1",
-    "original_name": "PoolController 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": "mdi:pool-thermometer",
       "supported_features": 0,
@@ -8307,11 +8307,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_cover_closed",
-    "original_name": "PoolController 1 Cover closed",
+    "original_name": "Cover closed",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:pool",
       "supported_features": 0,
@@ -8353,13 +8353,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_ph",
-    "original_name": "PoolController 1 pH",
+    "original_name": "pH",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": null,
       "supported_features": 0,
@@ -8408,7 +8408,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_cycle",
-    "original_name": "PoolController 1 Cycle",
+    "original_name": "Cycle",
     "registry": {
       "capabilities": {
         "options": [
@@ -8420,7 +8420,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:sync",
       "supported_features": 0,
@@ -8467,7 +8467,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_error",
-    "original_name": "PoolController 1 Error",
+    "original_name": "Error",
     "registry": {
       "capabilities": {
         "options": [
@@ -8478,7 +8478,7 @@
         ]
       },
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -8524,7 +8524,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_operating_mode",
-    "original_name": "PoolController 1 Operating mode",
+    "original_name": "Operating mode",
     "registry": {
       "capabilities": {
         "options": [
@@ -8534,7 +8534,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -8576,11 +8576,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_cycle_remaining",
-    "original_name": "PoolController 1 Cycle remaining",
+    "original_name": "Cycle remaining",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -8629,7 +8629,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_temperature_mode",
-    "original_name": "PoolController 1 Temperature mode",
+    "original_name": "Temperature mode",
     "registry": {
       "capabilities": {
         "options": [
@@ -8642,7 +8642,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -8684,11 +8684,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_target_temperature",
-    "original_name": "PoolController 1 Target temperature",
+    "original_name": "Target temperature",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -8740,7 +8740,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_valve_position",
-    "original_name": "PoolController 1 Valve position",
+    "original_name": "Valve position",
     "registry": {
       "capabilities": {
         "options": [
@@ -8755,7 +8755,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": "mdi:valve",
       "supported_features": 0,
@@ -8798,13 +8798,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_poolcontroller_1_water_level",
-    "original_name": "PoolController 1 Water level",
+    "original_name": "Water level",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:waves-arrow-up",
       "supported_features": 0,
@@ -8848,13 +8848,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_sauna_1",
-    "original_name": "Sauna 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": "mdi:thermometer",
       "supported_features": 0,
@@ -8899,7 +8899,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_sauna_1_error",
-    "original_name": "Sauna 1 Error",
+    "original_name": "Error",
     "registry": {
       "capabilities": {
         "options": [
@@ -8908,7 +8908,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -8951,13 +8951,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_sauna_1_bench_temperature",
-    "original_name": "Sauna 1 Bench temperature",
+    "original_name": "Bench temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -9000,13 +9000,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_sauna_1_target_temperature",
-    "original_name": "Sauna 1 Target temperature",
+    "original_name": "Target temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -9048,11 +9048,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_sauna_1_timer_remaining",
-    "original_name": "Sauna 1 Timer remaining",
+    "original_name": "Timer remaining",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -9094,11 +9094,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_sauna_1_timer_duration",
-    "original_name": "Sauna 1 Timer duration",
+    "original_name": "Timer duration",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -9142,13 +9142,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_saunavapor_1",
-    "original_name": "SaunaVapor 1",
+    "original_name": null,
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": "mdi:thermometer",
       "supported_features": 0,
@@ -9191,13 +9191,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_saunavapor_1_humidity",
-    "original_name": "SaunaVapor 1 Humidity",
+    "original_name": "Humidity",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "humidity",
       "original_icon": null,
       "supported_features": 0,
@@ -9242,7 +9242,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_saunavapor_1_error",
-    "original_name": "SaunaVapor 1 Error",
+    "original_name": "Error",
     "registry": {
       "capabilities": {
         "options": [
@@ -9251,7 +9251,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -9294,13 +9294,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_saunavapor_1_bench_temperature",
-    "original_name": "SaunaVapor 1 Bench temperature",
+    "original_name": "Bench temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -9343,13 +9343,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_saunavapor_1_target_temperature",
-    "original_name": "SaunaVapor 1 Target temperature",
+    "original_name": "Target temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -9391,11 +9391,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_saunavapor_1_timer_remaining",
-    "original_name": "SaunaVapor 1 Timer remaining",
+    "original_name": "Timer remaining",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -9437,11 +9437,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_saunavapor_1_timer_duration",
-    "original_name": "SaunaVapor 1 Timer duration",
+    "original_name": "Timer duration",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "duration",
       "original_icon": null,
       "supported_features": 0,
@@ -9488,7 +9488,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_solarpumpcontroller_1_hot_water_state",
-    "original_name": "SolarPumpController 1 Hot water state",
+    "original_name": "Hot water state",
     "registry": {
       "capabilities": {
         "options": [
@@ -9499,7 +9499,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -9542,13 +9542,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_solarpumpcontroller_1_hot_water_temperature",
-    "original_name": "SolarPumpController 1 Hot water temperature",
+    "original_name": "Hot water temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -9595,7 +9595,7 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_solarpumpcontroller_1_buffer_2_state",
-    "original_name": "SolarPumpController 1 Buffer 2 state",
+    "original_name": "Buffer 2 state",
     "registry": {
       "capabilities": {
         "options": [
@@ -9606,7 +9606,7 @@
         ]
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "enum",
       "original_icon": null,
       "supported_features": 0,
@@ -9649,13 +9649,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_solarpumpcontroller_1_buffer_2_temperature",
-    "original_name": "SolarPumpController 1 Buffer 2 temperature",
+    "original_name": "Buffer 2 temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": null,
       "supported_features": 0,
@@ -9699,13 +9699,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_solarpumpcontroller_1_collector_temperature",
-    "original_name": "SolarPumpController 1 Collector temperature",
+    "original_name": "Collector temperature",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "temperature",
       "original_icon": "mdi:solar-panel",
       "supported_features": 0,
@@ -9746,11 +9746,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_statusmonitor_1",
-    "original_name": "StatusMonitor 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:monitor-eye",
       "supported_features": 0,
@@ -9792,13 +9792,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_statusmonitor_1_open",
-    "original_name": "StatusMonitor 1 Open",
+    "original_name": "Open",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:list-status",
       "supported_features": 0,
@@ -9840,13 +9840,13 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_statusmonitor_1_closed",
-    "original_name": "StatusMonitor 1 Closed",
+    "original_name": "Closed",
     "registry": {
       "capabilities": {
         "state_class": "measurement"
       },
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:list-status",
       "supported_features": 0,
@@ -9887,11 +9887,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_walldisplaycontroller_1_background_image",
-    "original_name": "WallDisplayController 1 Background image",
+    "original_name": "Background image",
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:wallpaper",
       "supported_features": 0,
@@ -9932,11 +9932,11 @@
     "disabled": false,
     "domain": "sensor",
     "entity_id": "sensor.parlour_webpage_1",
-    "original_name": "Webpage 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:web",
       "supported_features": 0,
@@ -9978,7 +9978,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": "timestamp",
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
@@ -10019,7 +10019,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
@@ -10060,7 +10060,7 @@
     "registry": {
       "capabilities": null,
       "entity_category": "diagnostic",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:information-outline",
       "supported_features": 0,
@@ -10218,11 +10218,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_audiozone_1_airplay",
-    "original_name": "AudioZone 1 AirPlay",
+    "original_name": "AirPlay",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:cast-audio",
       "supported_features": 0,
@@ -10263,11 +10263,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_audiozone_1_spotify_connect",
-    "original_name": "AudioZone 1 Spotify Connect",
+    "original_name": "Spotify Connect",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:spotify",
       "supported_features": 0,
@@ -10308,11 +10308,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_carcharger_1_charge",
-    "original_name": "CarCharger 1 Charge",
+    "original_name": "Charge",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:ev-plug-type2",
       "supported_features": 0,
@@ -10353,11 +10353,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_energymanager_1_boiler",
-    "original_name": "EnergyManager 1 Boiler",
+    "original_name": "Boiler",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:power-plug",
       "supported_features": 0,
@@ -10398,11 +10398,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_energymanager_1_load_2",
-    "original_name": "EnergyManager 1 Load 2",
+    "original_name": "Load 2",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:power-plug",
       "supported_features": 0,
@@ -10443,11 +10443,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_poolcontroller_1_drain_valve",
-    "original_name": "PoolController 1 Drain valve",
+    "original_name": "Drain valve",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:valve-open",
       "supported_features": 0,
@@ -10488,11 +10488,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_poolcontroller_1_eco",
-    "original_name": "PoolController 1 Eco",
+    "original_name": "Eco",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:leaf",
       "supported_features": 0,
@@ -10533,11 +10533,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_poolcontroller_1_heating_approved",
-    "original_name": "PoolController 1 Heating approved",
+    "original_name": "Heating approved",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:fire",
       "supported_features": 0,
@@ -10578,11 +10578,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_poolcontroller_1_pump",
-    "original_name": "PoolController 1 Pump",
+    "original_name": "Pump",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:pump",
       "supported_features": 0,
@@ -10623,11 +10623,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_sauna_1",
-    "original_name": "Sauna 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:hot-tub",
       "supported_features": 0,
@@ -10668,11 +10668,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_sauna_1_fan",
-    "original_name": "Sauna 1 Fan",
+    "original_name": "Fan",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:fan",
       "supported_features": 0,
@@ -10713,11 +10713,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_saunavapor_1",
-    "original_name": "SaunaVapor 1",
+    "original_name": null,
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:hot-tub",
       "supported_features": 0,
@@ -10758,11 +10758,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_saunavapor_1_fan",
-    "original_name": "SaunaVapor 1 Fan",
+    "original_name": "Fan",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:fan",
       "supported_features": 0,
@@ -10803,11 +10803,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_adaptive_brightness",
-    "original_name": "WallDisplayController 1 Adaptive brightness",
+    "original_name": "Adaptive brightness",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:brightness-auto",
       "supported_features": 0,
@@ -10848,11 +10848,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_ambient_mode",
-    "original_name": "WallDisplayController 1 Ambient mode",
+    "original_name": "Ambient mode",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:image-filter-hdr",
       "supported_features": 0,
@@ -10893,11 +10893,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_do_not_disturb",
-    "original_name": "WallDisplayController 1 Do not disturb",
+    "original_name": "Do not disturb",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:minus-circle",
       "supported_features": 0,
@@ -10938,11 +10938,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_eco",
-    "original_name": "WallDisplayController 1 Eco",
+    "original_name": "Eco",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:leaf",
       "supported_features": 0,
@@ -10983,11 +10983,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_header_style",
-    "original_name": "WallDisplayController 1 Header style",
+    "original_name": "Header style",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:page-layout-header",
       "supported_features": 0,
@@ -11028,11 +11028,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_inputs_disabled",
-    "original_name": "WallDisplayController 1 Inputs disabled",
+    "original_name": "Inputs disabled",
     "registry": {
       "capabilities": null,
       "entity_category": "None",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:lock",
       "supported_features": 0,
@@ -11073,11 +11073,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_light_mode",
-    "original_name": "WallDisplayController 1 Light mode",
+    "original_name": "Light mode",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:theme-light-dark",
       "supported_features": 0,
@@ -11118,11 +11118,11 @@
     "disabled": false,
     "domain": "switch",
     "entity_id": "switch.parlour_walldisplaycontroller_1_screensaver_shows_date_and_weather",
-    "original_name": "WallDisplayController 1 Screensaver shows date and weather",
+    "original_name": "Screensaver shows date and weather",
     "registry": {
       "capabilities": null,
       "entity_category": "config",
-      "has_entity_name": false,
+      "has_entity_name": true,
       "original_device_class": null,
       "original_icon": "mdi:monitor-screenshot",
       "supported_features": 0,
