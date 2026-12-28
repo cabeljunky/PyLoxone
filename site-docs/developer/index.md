@@ -37,7 +37,10 @@ The recommended setup is the [dev container](devcontainer.md). It contains Pytho
 ./scripts/test                                  # whole suite
 ./scripts/test -q                               # quiet
 ./scripts/test tests/controls/light_controller_v2/test_light_commands.py -x  # one file, stop at first failure
+./scripts/test -q --cov=custom_components/loxone --cov-report=term-missing:skip-covered  # coverage
 ```
+
+The quality scale rule `test-coverage` asks for more than 95 % coverage in every module; keep new code at that level.
 
 The test virtualenv is created on first use. It is separate from `.venv` on purpose: the test requirements pin a specific Home Assistant version.
 
