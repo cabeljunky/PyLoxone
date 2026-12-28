@@ -17,7 +17,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers import entity_registry as er
 
 from .const import DOMAIN
-from .controls.fans import sub_entity_platforms
+from .controls.ventilation import sub_entity_platforms
 from .helpers import get_all
 
 _LOGGER = logging.getLogger(__name__)

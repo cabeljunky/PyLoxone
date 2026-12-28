@@ -103,7 +103,7 @@ async def async_setup_entry(
     loxconfig = miniserver.lox_config.json
     entities = []
 
-    # #524 WindowMonitor contact sensors: see controls/window_monitor.py.
+    # #524 WindowMonitor contact sensors: see controls/window_monitor/__init__.py.
 
     @callback
     def async_add_binary_sensors(_):

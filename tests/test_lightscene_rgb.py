@@ -2,7 +2,7 @@
 
 from homeassistant.const import Platform
 
-from custom_components.loxone.controls.light_scene_parsing import parse_hsv, scene_names
+from custom_components.loxone.controls.light_controller_v2.scene_parsing import parse_hsv, scene_names
 from tests.spec_helpers import build, make_control, push
 
 UUID = "ll000000-0000-0000-ffff000000000002"

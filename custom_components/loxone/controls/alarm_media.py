@@ -14,7 +14,7 @@ play state and current volume, and of the settings in ``details``
 ``playerGroup``, ``groupObjects``); the Audioserver and client state (sensors); the zone's volume settings
 (numbers in the configuration section: default, maximum, alarm, bell, buzzer and TTS volume, with the
 AudioZone V1 commands, experimental: 17.3 lists none for AudioZoneV2) and Loudness (a switch on the
-Audioserver, controls/audio_settings.py), the
+Audioserver, controls/audio_zone_v2/settings.py), the
 client power and the reset input (binary sensors), Bluetooth (switch,
 ``bluetooth/{1|0}``), and buttons for ``resetbluetoothpairings`` and
 ``presence/{on,off}`` (the latter when the block uses presence).
@@ -181,7 +181,7 @@ AUDIO_ZONE_V2_SWITCHES = (
 )
 
 def _loudness(control: dict, ctx: SetupContext) -> list:
-    from .audio_settings import loudness_switches
+    from .audio_zone_v2.settings import loudness_switches
 
     return loudness_switches(control, ctx)
 

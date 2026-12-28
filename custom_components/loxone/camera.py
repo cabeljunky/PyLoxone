@@ -25,7 +25,7 @@ from .const import DOMAIN
 
 from .controls import SetupContext, build_control_entities
 from .controls.base import ControlEntity
-from .controls.intercoms import first_jpeg, stream_url
+from .controls.intercom import first_jpeg, stream_url
 from .miniserver import get_miniserver_from_hass
 
 _LOGGER = logging.getLogger(__name__)

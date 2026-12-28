@@ -313,7 +313,7 @@ async def async_setup_entry(
     for key in messageCenter.keys():
         sensor = messageCenter.get(key)
         entities.append(LoxoneMessageCenterSensor(miniserver, **sensor))
-    # #524 WindowMonitor sensors: see controls/window_monitor.py.
+    # #524 WindowMonitor sensors: see controls/window_monitor/__init__.py.
 
     # LoadManager: power values and the number of locked loads (the
     # per-load flags live on the binary_sensor platform).
@@ -353,7 +353,7 @@ async def async_setup_entry(
 
     async_add_entities(entities, update_before_add=True)
 
-    # The alarm clock entries (controls/alarm_clock.py).
+    # The alarm clock entries (controls/alarm_clock/__init__.py).
     from .controls.alarm_clock import ACTIONS as ALARM_ACTIONS, async_handle_action
 
     try:
@@ -364,7 +364,7 @@ async def async_setup_entry(
         platform.async_register_entity_service(
             name, schema, partial(async_handle_action, method=method, fields=[str(key) for key in schema])
         )
-    # The loads of an energy manager (controls/energy_manager2.py).
+    # The loads of an energy manager (controls/energy_manager2/__init__.py).
     from .controls.energy_manager2 import ACTIONS as LOAD_ACTIONS, async_handle_action as handle_load_action
 
     for name, (schema, method) in LOAD_ACTIONS.items():

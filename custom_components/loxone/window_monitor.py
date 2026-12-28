@@ -297,7 +297,7 @@ def contacts_fed_by(
 
 def _monitor_lookup(loxconfig: dict) -> list[dict]:
     """Every WindowMonitor control, in structure order. A lookup only: entities
-    are created per control by controls/window_monitor.py."""
+    are created per control by controls/window_monitor/__init__.py."""
     controls = loxconfig.get("controls") or {}
     return [
         control

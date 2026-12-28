@@ -10,7 +10,7 @@ from homeassistant.const import Platform
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-from custom_components.loxone.controls.lights import master_uuids
+from custom_components.loxone.controls.light_controller_v2 import master_uuids
 from tests.spec_helpers import build, make_control, push
 
 FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3_harness.json"

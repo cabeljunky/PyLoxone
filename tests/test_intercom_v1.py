@@ -12,7 +12,7 @@ from homeassistant.const import Platform
 from homeassistant.helpers import entity_registry as er
 
 from custom_components.loxone import entry_platforms
-from custom_components.loxone.controls.intercoms import bell_events, bell_time, first_jpeg, stream_url
+from custom_components.loxone.controls.intercom import bell_events, bell_time, first_jpeg, stream_url
 from tests.spec_helpers import build, make_control, push
 
 FIXTURE = Path(__file__).parent / "fixtures" / "LoxAPP3_harness.json"

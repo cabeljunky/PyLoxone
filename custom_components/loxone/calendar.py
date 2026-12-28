@@ -1,7 +1,7 @@
 """The operating mode schedule of the Miniserver as a calendar.
 
 The calendars of the schedules (daytimers) and alarm clocks are made in
-``controls/daytimer.py`` and ``controls/alarm_clock.py``; they use the
+``controls/daytimer/__init__.py`` and ``controls/alarm_clock/__init__.py``; they use the
 entries read here. They are only made with the option
 ``generate_schedule_calendars`` (off by default).
 

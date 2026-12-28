@@ -1,7 +1,7 @@
 """Webpage (structure file 17.3, "Webpage"): the URL as a sensor, the HD URL as an attribute.
 
 From upstream (feat/updownleftright-webpage-tracker). dev keeps its own
-Tracker (controls/tracker.py) and UpDownLeftRight (controls/up_down_left_right.py).
+Tracker (controls/tracker/__init__.py) and UpDownLeftRight (controls/up_down_left_right.py).
 """
 
 from homeassistant.const import Platform

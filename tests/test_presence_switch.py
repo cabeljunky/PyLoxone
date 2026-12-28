@@ -1,6 +1,6 @@
 """Characterization of the light controller's presence detection switch.
 
-The snapshot tests cannot cover it: its factory (controls/lights.py) asks for a
+The snapshot tests cannot cover it: its factory (controls/light_controller_v2/__init__.py) asks for a
 top-level ``presence`` key, which the fixture does not have. The entity is
 therefore built here the way the factory builds it.
 """

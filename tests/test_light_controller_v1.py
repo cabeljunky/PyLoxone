@@ -4,7 +4,7 @@ from homeassistant.components.light import ColorMode
 from homeassistant.const import Platform
 
 from custom_components.loxone.const import DOMAIN
-from custom_components.loxone.controls.light_controller_v1 import parse_scenes
+from custom_components.loxone.controls.light_controller import parse_scenes
 from tests.spec_helpers import build, make_control, push
 from tests.device_info import field
 
