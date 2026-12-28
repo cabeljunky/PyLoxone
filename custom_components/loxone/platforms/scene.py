@@ -12,8 +12,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
-from ..core.const import (CONF_SCENE_GEN, CONF_SCENE_GEN_DELAY, DEFAULT_DELAY_SCENE,
-                    DOMAIN)
+from ..core.const import (CONF_SCENE_GEN, CONF_SCENE_GEN_DELAY, DEFAULT_DELAY_SCENE)
 from ..controls.light_controller_v2.scene import Loxonelightscene
 
 # Values are pushed over the Miniserver's websocket and commands share that
@@ -58,16 +57,11 @@ async def async_setup_entry(
         entity_ids = hass.states.async_entity_ids("light")
 
         for entity_id in entity_ids:
-            state = hass.states.get(entity_id)
-            if not state:
-                continue
-
-            att = state.attributes
-            if att.get("platform") != DOMAIN:
-                continue
-
+            # Whether it is ours is decided by the entity's entry below, not
+            # by a state attribute (the light controller has no ``platform``).
             entity = hass.data["light"].get_entity(entity_id)
-            if not entity or entity.device_class != "LightControllerV2":
+            # The control type; a light's device_class is always None.
+            if not entity or getattr(entity, "type", None) != "LightControllerV2":
                 continue
 
             # With several Miniservers every entry runs this generation:
@@ -82,7 +76,8 @@ async def async_setup_entry(
                 uuid = entity.uuidAction
                 scenes.append(
                     Loxonelightscene(
-                        f"{entity.name}-{effect}",
+                        # The whole name: ``name`` is the one on the device.
+                        f"{entity.full_name}-{effect}",
                         mood_id,
                         uuid,
                         entity.unique_id,
