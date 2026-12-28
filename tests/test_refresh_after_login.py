@@ -54,3 +54,33 @@ async def test_nothing_is_read_before_the_login(hass, monkeypatch, mock_connecti
     heat = next(e for e in hass.data["entity_components"]["binary_sensor"].entities
                 if getattr(e, "_key", None) == "heating_period")
     assert heat.extra_state_attributes == {"start": "10-15", "end": "04-15"}
+
+
+async def test_the_coordinators_before_and_after_the_login(hass, monkeypatch):
+    from types import SimpleNamespace
+
+    import pytest
+    from homeassistant.helpers.update_coordinator import UpdateFailed
+
+    from custom_components.loxone.miniserver import heating_period, operating_modes, settings
+    from custom_components.loxone.platforms import calendar
+
+    entry = MockConfigEntry(domain="loxone")
+    entry.add_to_hass(hass)
+    kinds = (heating_period.PeriodCoordinator, settings.MiniserverConfigCoordinator,
+             calendar.OperatingModeScheduleCoordinator)
+    for kind in kinds:
+        coordinator = kind(hass, entry)
+        entry.runtime_data = None  # not loaded
+        with pytest.raises(UpdateFailed, match="not loaded"):
+            await coordinator._async_update_data()
+        entry.runtime_data = SimpleNamespace(api=object(), session_ready=False)
+        coordinator.data = "kept"
+        assert await coordinator._async_update_data() == "kept"
+        assert coordinator.update_interval == __import__(kind.__module__, fromlist=["x"]).RETRY_INTERVAL
+
+    # A reply the period cannot be read from fails the update.
+    entry.runtime_data = SimpleNamespace(api=object(), session_ready=True)
+    monkeypatch.setattr(operating_modes, "async_request", AsyncMock(side_effect=ValueError("no JSON")))
+    with pytest.raises(UpdateFailed, match="no JSON"):
+        await heating_period.PeriodCoordinator(hass, entry)._async_update_data()
