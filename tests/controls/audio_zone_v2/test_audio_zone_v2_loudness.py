@@ -11,9 +11,10 @@ from homeassistant.const import EntityCategory
 from homeassistant.exceptions import HomeAssistantError
 
 from custom_components.loxone.controls.audio_zone_v2.audioserver import AudioCommandError, AudioServerCommands, loudness_value, setup_audioservers
-from custom_components.loxone.core.const import CONF_AUDIOSERVER_PLAYBACK, DOMAIN
+from custom_components.loxone.core.const import CONF_AUDIOSERVER_PLAYBACK
 from custom_components.loxone.controls.audio_zone_v2.settings import LoudnessSwitch, loudness_switches
 from tests.controls.audio_zone_v2.test_audio_zone_v2_audioserver import CONTROL, ENTRY_ID, TWO, _coordinator, _entry
+from tests.fake_entries import fake_hass
 
 
 def _commands(reply=None):
@@ -43,7 +44,7 @@ async def test_loudness_commands():
 
 
 def _ctx(coordinator, **options):
-    hass = SimpleNamespace(data={DOMAIN: {ENTRY_ID: coordinator}})
+    hass = fake_hass({ENTRY_ID: coordinator})
     return SimpleNamespace(hass=hass, config_entry=_entry(**options))
 
 

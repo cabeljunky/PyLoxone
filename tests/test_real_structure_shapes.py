@@ -28,7 +28,6 @@ from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 from homeassistant.helpers.entity_platform import async_get_platforms
 
-from custom_components.loxone.core.const import DOMAIN
 from tests.test_controls_baseline import _collect
 
 HERE = Path(__file__).parent
@@ -168,7 +167,7 @@ async def test_a_zone_outside_a_group(hass, real_entry, loxapp3):
     player = _zone_player(hass, uuid)
     assert player._audio_player_id == control["details"]["playerid"] == 1
     # Its own server of the structure file (a wireless speaker), of the two.
-    servers = hass.data[DOMAIN][real_entry.entry_id].audio_servers
+    servers = real_entry.runtime_data.audio_servers
     assert len(real_entry.audioservers_started) == 2
     assert player._audio_metadata is servers[control["details"]["server"]][0]
     assert loxapp3["mediaServer"][control["details"]["server"]]["deviceType"] == "Wireless Speaker"

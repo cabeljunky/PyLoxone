@@ -28,7 +28,7 @@ import pytest
 from homeassistant.helpers.entity_platform import async_get_platforms
 
 from custom_components.loxone.core.const import DOMAIN, EVENT
-from custom_components.loxone import LoxoneEntity
+from custom_components.loxone.core.entity import LoxoneEntity
 from custom_components.loxone.controls.base import collect_uuids
 
 
@@ -94,7 +94,7 @@ def _bus_entities(hass) -> list:
 
 def _router(hass):
     """The router of the (single) loxone config entry."""
-    (coordinator,) = hass.data[DOMAIN].values()
+    (coordinator,) = [e.runtime_data for e in hass.config_entries.async_entries(DOMAIN)]
     return coordinator.router
 
 

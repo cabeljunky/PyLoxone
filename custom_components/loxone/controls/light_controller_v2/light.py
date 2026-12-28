@@ -8,7 +8,7 @@ from homeassistant.components.light import (ATTR_BRIGHTNESS, ATTR_EFFECT,
                                             LightEntityFeature)
 from homeassistant.const import STATE_UNKNOWN
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import SENDDOMAIN
 from .actions import LightControllerActionsMixin
 from ...core.helpers import (get_or_create_device, hass_to_lox, lox2hass_mapped,

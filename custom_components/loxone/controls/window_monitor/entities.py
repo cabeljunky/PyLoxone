@@ -57,7 +57,7 @@ from homeassistant.components.sensor import SensorDeviceClass, SensorEntity, Sen
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.entity import EntityCategory
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import DOMAIN
 from ...core.helpers import get_or_create_device, get_room_name_from_room_uuid
 

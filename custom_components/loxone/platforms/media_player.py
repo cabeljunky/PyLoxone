@@ -10,9 +10,6 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
-from ..core.const import (
-    DOMAIN,
-)
 from homeassistant.const import Platform
 from ..controls import SetupContext, build_control_entities
 from ..miniserver import get_miniserver_from_hass
@@ -41,7 +38,7 @@ async def async_setup_entry(
     """Load Loxone Audio zones based on a config entry."""
     miniserver = get_miniserver_from_hass(hass, config_entry)
     loxconfig = miniserver.lox_config.json
-    coordinator = hass.data[DOMAIN][config_entry.entry_id]
+    coordinator = config_entry.runtime_data
     # Set up with the entry (audio.setup_audioservers), before the platforms.
     servers = getattr(coordinator, "audio_servers", None) or {}
     if servers:

@@ -21,7 +21,7 @@ from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.dispatcher import async_dispatcher_send
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
-from custom_components.loxone import connection_state_signal
+from custom_components.loxone.core.entity import connection_state_signal
 from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls.intercom_v2 import entities as controls
 
@@ -76,7 +76,7 @@ def loxapp3(request) -> dict:
 @pytest.fixture
 async def intercom(hass, mock_connection, mock_entry, setup_loxone_entry):
     await setup_loxone_entry(mock_entry)
-    return mock_entry, hass.data[DOMAIN][mock_entry.entry_id]
+    return mock_entry, mock_entry.runtime_data
 
 
 def entity_id(hass, entry, suffix):
@@ -332,7 +332,7 @@ async def test_disconnect_clears_feedback_and_reload_keeps_identity(hass, interc
 
     assert await hass.config_entries.async_reload(entry.entry_id)
     await hass.async_block_till_done()
-    coordinator = hass.data[DOMAIN][entry.entry_id]
+    coordinator = entry.runtime_data
     writer = old.async_write_ha_state = Mock()
     await initial_states(hass, coordinator)
     writer.assert_not_called()  # the old entity no longer listens
@@ -356,7 +356,7 @@ async def test_states_reach_only_the_owning_miniserver(hass, loxapp3, intercom, 
     entry_b.add_to_hass(hass)
     assert await hass.config_entries.async_setup(entry_b.entry_id)
     await hass.async_block_till_done()
-    coordinator_b = hass.data[DOMAIN][entry_b.entry_id]
+    coordinator_b = entry_b.runtime_data
     await initial_states(hass, coordinator_b)
 
     mute_a, mute_b = entity_id(hass, entry_a, "mute"), entity_id(hass, entry_b, "mute")
@@ -370,7 +370,7 @@ async def test_secured_intercom_has_feedback_but_no_actors(hass, loxapp3, mock_c
     loxapp3["controls"]["front"]["isSecured"] = True
     loxapp3["controls"]["duplicate"]["isSecured"] = True
     await setup_loxone_entry(mock_entry)
-    coordinator = hass.data[DOMAIN][mock_entry.entry_id]
+    coordinator = mock_entry.runtime_data
     await initial_states(hass, coordinator)
     assert hass.states.get(entity_id(hass, mock_entry, "ringing")).state == STATE_OFF
     assert not any(
@@ -409,7 +409,7 @@ async def test_two_intercoms_get_their_voice_replies_once(hass, loxapp3, mock_co
         "states": {name: "back-" + name for name in STATE_NAMES},
     }
     await setup_loxone_entry(mock_entry)
-    coordinator = hass.data[DOMAIN][mock_entry.entry_id]
+    coordinator = mock_entry.runtime_data
     await coordinator.api._fake_callback(
         {
             "front-answers": json.dumps(["Please wait", "", "Leave the parcel"]),

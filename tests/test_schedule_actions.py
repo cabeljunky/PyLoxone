@@ -10,6 +10,7 @@ from homeassistant.exceptions import HomeAssistantError
 from custom_components.loxone.miniserver import operating_mode_actions as actions
 from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.core.coordinator import LoxoneCoordinator
+from tests.fake_entries import fake_hass
 
 STRUCTURE = {"operatingModes": {"3": "Holiday", "11": "Vacation"}}
 
@@ -19,16 +20,17 @@ def _ll(control, value="", code="200"):
 
 
 def _hass(reply, entries=1):
-    hass = SimpleNamespace(data={DOMAIN: {}})
+    hass = fake_hass({})
     for i in range(entries):
         co = LoxoneCoordinator.__new__(LoxoneCoordinator)
         co.api = SimpleNamespace(structure_file=STRUCTURE, _request_bare_reply=AsyncMock(return_value=reply))
-        hass.data[DOMAIN][f"entry{i}"] = co
+        co.config_entry = SimpleNamespace(entry_id=f"entry{i}")
+        hass.config_entries.coordinators[f"entry{i}"] = co
     return hass
 
 
 def _sent(hass, entry="entry0"):
-    return hass.data[DOMAIN][entry].api._request_bare_reply.await_args.args[0]
+    return hass.config_entries.coordinators[entry].api._request_bare_reply.await_args.args[0]
 
 
 async def test_get_returns_entries_with_mode_names():
@@ -66,7 +68,7 @@ async def test_bad_input_is_refused_before_sending(data):
     hass = _hass(_ll("dev/sps/calendarcreateentry/x"))
     with pytest.raises(HomeAssistantError):
         await actions.async_handle_create_entry(hass, SimpleNamespace(data=data))
-    hass.data[DOMAIN]["entry0"].api._request_bare_reply.assert_not_awaited()
+    hass.config_entries.coordinators["entry0"].api._request_bare_reply.assert_not_awaited()
 
 
 async def test_refused_by_the_miniserver():

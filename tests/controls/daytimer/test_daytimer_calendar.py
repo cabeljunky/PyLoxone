@@ -146,7 +146,7 @@ async def test_schedule_calendars_are_set_up(hass, mock_connection, mock_entry, 
     assert hass.states.get(schedule.entity_id) is not None
     coordinator = next(e for e in calendars if e.unique_id.endswith("-operating-mode-schedule")).coordinator
     assert schedule._schedule is coordinator  # noqa: SLF001
-    assert hass.data[DOMAIN][mock_entry.entry_id].api.forward_daytimer_weather is True
+    assert mock_entry.runtime_data.api.forward_daytimer_weather is True
 
 
 

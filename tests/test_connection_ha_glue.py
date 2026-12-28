@@ -11,6 +11,7 @@ from types import SimpleNamespace
 import pytest
 
 from pyloxone_api.connection import LoxoneConnection
+from tests.fake_entries import fake_hass
 
 
 class TestTokenChangeCallback:
@@ -274,10 +275,8 @@ class TestRefreshTokenServiceRouting:
                 api=_Api(entry_id),
             )
 
-        hass = SimpleNamespace(
-            data={DOMAIN: {"entry-a": _coordinator("entry-a"),
-                           "entry-b": _coordinator("entry-b")}}
-        )
+        hass = fake_hass({"entry-a": _coordinator("entry-a"),
+                          "entry-b": _coordinator("entry-b")})
         call = SimpleNamespace(data={"config_entry_id": "entry-b"})
 
         await _async_handle_refresh_token(hass, call)
@@ -290,9 +289,8 @@ class TestRefreshTokenServiceRouting:
         from homeassistant.exceptions import HomeAssistantError
 
         from custom_components.loxone import _async_handle_refresh_token
-        from custom_components.loxone.core.const import DOMAIN
 
-        hass = SimpleNamespace(data={DOMAIN: {}})
+        hass = fake_hass({})
         call = SimpleNamespace(data={"config_entry_id": "not-loaded"})
 
         with pytest.raises(HomeAssistantError, match="not loaded"):
@@ -378,7 +376,7 @@ class TestCoordinatorTokenCleanup:
             config_entry=NS(entry_id="abc"),
             api=_FakeApi(),
         )
-        hass = NS(data={"loxone": {"abc": coordinator}})
+        hass = fake_hass({"abc": coordinator})
 
         await async_remove_entry(hass, NS(entry_id="abc"))
 
@@ -402,7 +400,7 @@ class TestCoordinatorTokenCleanup:
             config_entry=NS(entry_id="abc"),
             api=_FakeApi(),
         )
-        hass = NS(data={"loxone": {"abc": coordinator}})
+        hass = fake_hass({"abc": coordinator})
 
         await async_remove_entry(hass, NS(entry_id="abc"))
 
@@ -413,7 +411,7 @@ class TestEntityAvailability:
     """Entities follow the connection state (P5)."""
 
     def test_entity_inherits_availability_property(self):
-        from custom_components.loxone import LoxoneEntity
+        from custom_components.loxone.core.entity import LoxoneEntity
 
         # The base class must define an ``available`` property that
         # ANDs the entity flag with the connection state; the sensor
@@ -422,7 +420,7 @@ class TestEntityAvailability:
         assert hasattr(LoxoneEntity, "_connection_available")
 
     def test_connection_available_defaults_to_true_without_coordinator(self):
-        from custom_components.loxone import LoxoneEntity
+        from custom_components.loxone.core.entity import LoxoneEntity
 
         entity = LoxoneEntity.__new__(LoxoneEntity)
         entity._attr_available = True
@@ -433,7 +431,7 @@ class TestEntityAvailability:
     def test_connection_unavailable_marks_entity_unavailable(self):
         from types import SimpleNamespace as NS
 
-        from custom_components.loxone import LoxoneEntity
+        from custom_components.loxone.core.entity import LoxoneEntity
 
         class _Coordinator:
             connection_available = False
@@ -441,14 +439,14 @@ class TestEntityAvailability:
         entity = LoxoneEntity.__new__(LoxoneEntity)
         entity._attr_available = True
         entity.registry_entry = NS(config_entry_id="abc")
-        entity.hass = NS(data={"loxone": {"abc": _Coordinator()}})
+        entity.hass = fake_hass({"abc": _Coordinator()})
 
         assert entity.available is False
 
     def test_connection_available_with_value(self):
         from types import SimpleNamespace as NS
 
-        from custom_components.loxone import LoxoneEntity
+        from custom_components.loxone.core.entity import LoxoneEntity
 
         class _Coordinator:
             connection_available = True
@@ -456,7 +454,7 @@ class TestEntityAvailability:
         entity = LoxoneEntity.__new__(LoxoneEntity)
         entity._attr_available = True
         entity.registry_entry = NS(config_entry_id="abc")
-        entity.hass = NS(data={"loxone": {"abc": _Coordinator()}})
+        entity.hass = fake_hass({"abc": _Coordinator()})
 
         assert entity.available is True
 

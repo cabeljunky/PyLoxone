@@ -15,6 +15,7 @@ from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from ...core.const import DOMAIN
 from ..base import ControlEntity
 from . import first_jpeg, stream_url
+from ...core.entry import entry_coordinator
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -60,7 +61,7 @@ class LoxoneIntercomCamera(ControlEntity, Camera):
 
     def _api(self):
         entry = getattr(self, "registry_entry", None)
-        loxone = self.hass.data.get(DOMAIN, {}).get(entry.config_entry_id if entry else None)
+        loxone = entry_coordinator(self.hass, entry.config_entry_id if entry else None)
         return getattr(loxone, "api", None)
 
     async def _async_load_details(self) -> None:

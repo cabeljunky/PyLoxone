@@ -7,7 +7,7 @@ from typing import Any
 from homeassistant.components import system_health
 from homeassistant.core import HomeAssistant, callback
 
-from ..core.const import DOMAIN
+from ..core.entry import loaded_coordinators
 
 
 @callback
@@ -41,7 +41,7 @@ async def system_health_info(hass: HomeAssistant) -> dict[str, Any]:
     """
     loaded = [
         coordinator
-        for coordinator in hass.data.get(DOMAIN, {}).values()
+        for coordinator in loaded_coordinators(hass)
         if getattr(coordinator, "miniserver", None) is not None
     ]
     if not loaded:

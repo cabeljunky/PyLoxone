@@ -5,7 +5,6 @@ import datetime as dt
 from homeassistant.const import Platform
 from homeassistant.util import dt as dt_util
 
-from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.controls import SetupContext, build_control_entities
 from custom_components.loxone.controls.daytimer import mode_name, mode_names_from_list
 from tests.spec_helpers import build, loxconfig, make_control, push
@@ -87,7 +86,7 @@ def test_mode_list():
 async def test_entries_reach_the_schedule_through_the_bus(hass, mock_connection, mock_entry, setup_loxone_entry):
     """The connection forwards daytimer tables; the integration fires them as events."""
     await setup_loxone_entry(mock_entry)
-    assert hass.data[DOMAIN][mock_entry.entry_id].api.forward_daytimer_weather is True
+    assert mock_entry.runtime_data.api.forward_daytimer_weather is True
     entity = next(e for e in hass.data["entity_components"]["sensor"].entities if e.unique_id.endswith("-schedule"))
     uuid = entity.control["states"]["entriesAndDefaultValue"]
     mock_connection.feed(uuid, {"default_value": 0.0, "entries": [

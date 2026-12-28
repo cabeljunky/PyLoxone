@@ -82,7 +82,7 @@ def test_room_controller_writes_state_only_on_change():
 
 
 async def test_room_controller_added_late_picks_up_known_demand():
-    from custom_components.loxone import LoxoneEntity
+    from custom_components.loxone.core.entity import LoxoneEntity
     from custom_components.loxone.controls.i_room_controller_v2.climate import LoxoneRoomControllerV2
     from custom_components.loxone.core.const import CLIMATE_DEMAND_KEY
 
@@ -98,7 +98,7 @@ async def test_room_controller_added_late_picks_up_known_demand():
 
 
 async def test_room_controller_added_without_known_demand_keeps_default():
-    from custom_components.loxone import LoxoneEntity
+    from custom_components.loxone.core.entity import LoxoneEntity
     from custom_components.loxone.controls.i_room_controller_v2.climate import LoxoneRoomControllerV2
 
     rc = LoxoneRoomControllerV2.__new__(LoxoneRoomControllerV2)

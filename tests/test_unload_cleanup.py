@@ -19,8 +19,8 @@ from types import SimpleNamespace
 from unittest.mock import AsyncMock
 
 from custom_components.loxone import async_unload_entry
-from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.core.coordinator import LoxoneCoordinator
+from tests.fake_entries import fake_hass
 
 
 def _make_hass(coordinator, entry_id="test-entry"):
@@ -34,11 +34,7 @@ def _make_hass(coordinator, entry_id="test-entry"):
         async def async_unload_platforms(self, entry, platforms):
             return True
 
-    hass = SimpleNamespace(
-        data={DOMAIN: {entry_id: coordinator}},
-        services=_Services(),
-        config_entries=_ConfigEntries(),
-    )
+    hass = fake_hass({entry_id: coordinator}, base_entries=_ConfigEntries(), services=_Services())
     return hass, removed
 
 
@@ -106,7 +102,6 @@ def test_unload_cancels_task_before_close():
         assert order == ["close"]
         assert task.done()
         assert coordinator._listening_task is None
-        assert hass.data[DOMAIN] == {}
 
     asyncio.run(_scenario())
 

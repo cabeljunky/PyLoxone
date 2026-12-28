@@ -40,9 +40,9 @@ from homeassistant.const import EntityCategory, Platform, UnitOfPower
 
 from homeassistant.helpers.event import async_track_time_interval
 
-from ...core.const import DOMAIN
 from ..base import ControlEntity, SetupContext
 from ..spec import SensorSpec, SpecSensor, build_spec_entities, integer, number, spec_controls
+from ...core.entry import entry_coordinator
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -174,7 +174,7 @@ class NodePoller:
         if not self._entities:
             return
         entity = next(iter(self._entities))
-        coordinator = entity.hass.data.get(DOMAIN, {}).get(getattr(entity.platform.config_entry, "entry_id", None))
+        coordinator = entry_coordinator(entity.hass, getattr(entity.platform.config_entry, "entry_id", None))
         api = getattr(coordinator, "api", None)
         command = node_value_command(self.manager_uuid, self.node_uuids)
         matcher = re.compile(r'\s*\{\s*"LL"\s*:.*?"control"\s*:\s*"j?dev/sps/io/' + re.escape(self.manager_uuid)

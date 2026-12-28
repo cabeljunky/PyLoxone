@@ -30,8 +30,8 @@ from ...core.const import (
     CONF_AUDIOSERVER_PLAYBACK,
     DEFAULT_AUDIOSERVER,
     DEFAULT_AUDIOSERVER_PLAYBACK,
-    DOMAIN,
 )
+from ...core.entry import entry_coordinator
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
@@ -183,7 +183,7 @@ def setup_audioservers(coordinator, config_entry: ConfigEntry, structure: dict) 
 
 def zone_audio(hass: HomeAssistant, config_entry: ConfigEntry | None, control: dict) -> tuple[Any, Any]:
     """(metadata, commands or None) of an AudioZoneV2's Audioserver, or (None, None)."""
-    coordinator = hass.data.get(DOMAIN, {}).get(config_entry.entry_id) if config_entry is not None and hass else None
+    coordinator = entry_coordinator(hass, config_entry.entry_id) if config_entry is not None else None
     servers = getattr(coordinator, "audio_servers", None) or {}
     server = servers.get(zone_server(control, servers)) if servers else None
     return server if server is not None else (None, None)

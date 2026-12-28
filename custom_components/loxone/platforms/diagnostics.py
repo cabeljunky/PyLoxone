@@ -7,7 +7,7 @@ from typing import Any
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 
-from ..core.const import DOMAIN
+from ..core.entry import entry_coordinator
 
 
 async def async_get_config_entry_diagnostics(
@@ -16,7 +16,7 @@ async def async_get_config_entry_diagnostics(
     """Return diagnostics for a config entry."""
     # The structure file of *this* entry: with several Miniservers the
     # first loaded one used to be returned for every entry.
-    coordinator = hass.data.get(DOMAIN, {}).get(config_entry.entry_id)
+    coordinator = entry_coordinator(hass, config_entry.entry_id)
     miniserver = getattr(coordinator, "miniserver", None)
     if miniserver is None:
         return {"error": "Config entry is not loaded"}

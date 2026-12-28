@@ -7,7 +7,7 @@ import logging
 
 from homeassistant.components.sensor import SensorEntity
 
-from custom_components.loxone import LoxoneEntity
+from custom_components.loxone.core.entity import LoxoneEntity
 
 from ...core.const import CLIMATE_DEMAND_KEY, CLIMATE_EVENT
 from ...core.helpers import get_or_create_device

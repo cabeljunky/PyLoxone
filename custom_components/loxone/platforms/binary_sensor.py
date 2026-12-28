@@ -15,7 +15,7 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
 from homeassistant.const import Platform
-from .. import LoxoneEntity
+from ..core.entity import LoxoneEntity
 from ..controls import SetupContext, build_control_entities
 from ..controls.base import ControlEntity
 from ..core.helpers import (get_or_create_device)

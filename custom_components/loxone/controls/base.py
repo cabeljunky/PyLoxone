@@ -18,7 +18,7 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.components.sensor import SensorEntity
 from homeassistant.const import EntityCategory, Platform
 
-from .. import LoxoneEntity
+from ..core.entity import LoxoneEntity
 from ..core.const import DOMAIN, SENDDOMAIN
 from ..core.helpers import get_or_create_device
 

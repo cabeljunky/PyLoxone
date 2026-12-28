@@ -8,7 +8,7 @@ from typing import Any
 from homeassistant.components.fan import FanEntity, FanEntityFeature
 from homeassistant.const import STATE_UNKNOWN
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import SENDDOMAIN
 from ...core.helpers import get_or_create_device
 

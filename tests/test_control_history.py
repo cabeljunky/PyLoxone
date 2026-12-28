@@ -13,6 +13,7 @@ from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
 from custom_components.loxone import _async_handle_get_control_history
 from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.core.coordinator import LoxoneCoordinator
+from tests.fake_entries import fake_hass
 
 ENTRIES = [{"ts": 1, "what": "Mode changed", "impacts": []}]
 
@@ -20,7 +21,7 @@ ENTRIES = [{"ts": 1, "what": "Mode changed", "impacts": []}]
 def _setup(history: AsyncMock):
     coordinator = LoxoneCoordinator.__new__(LoxoneCoordinator)
     coordinator.api = SimpleNamespace(get_control_history=history)
-    return SimpleNamespace(data={DOMAIN: {"a": coordinator}})
+    return fake_hass({"a": coordinator})
 
 
 def _call(**data):
@@ -57,7 +58,7 @@ async def test_an_entity_with_several_aspects_asks_for_the_control(
     """The wallbox select has the unique ID "<uuid>-mode"; the action needs "<uuid>"."""
     await setup_loxone_entry(mock_entry)
     history = AsyncMock(return_value=ENTRIES)
-    hass.data[DOMAIN][mock_entry.entry_id].api.get_control_history = history
+    mock_entry.runtime_data.api.get_control_history = history
 
     response = await hass.services.async_call(
         DOMAIN,
@@ -81,7 +82,7 @@ async def test_an_entity_without_state_attributes_keeps_its_unique_id(
 
     await setup_loxone_entry(mock_entry)
     history = AsyncMock(return_value=ENTRIES)
-    hass.data[DOMAIN][mock_entry.entry_id].api.get_control_history = history
+    mock_entry.runtime_data.api.get_control_history = history
     entity_id = "light.bedroom_standalone_dimmer"
     assert "uuid" not in hass.states.get(entity_id).attributes
 

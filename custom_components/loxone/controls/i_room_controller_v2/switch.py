@@ -8,7 +8,7 @@ from functools import cached_property
 from homeassistant.components.switch import SwitchEntity
 from homeassistant.const import EntityCategory
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import SENDDOMAIN
 from ...core.helpers import get_or_create_device
 

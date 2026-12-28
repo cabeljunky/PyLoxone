@@ -19,7 +19,7 @@ from homeassistant.helpers.dispatcher import async_dispatcher_send
 from homeassistant.util import dt as dt_util
 from pytest_homeassistant_custom_component.common import async_fire_time_changed
 
-from custom_components.loxone import connection_state_signal
+from custom_components.loxone.core.entity import connection_state_signal
 from custom_components.loxone.core.helpers import get_miniserver_type
 from custom_components.loxone.platforms.update import (
     MINISERVER_UPDATE_TYPES,
@@ -245,7 +245,7 @@ async def test_follows_a_firmware_update_on_reconnect(hass, firmware):
     # The Miniserver was updated; on the reconnect the integration takes over the
     # new structure file (see ``LoxoneCoordinator.refresh_miniserver``) and then
     # announces the connection state.
-    miniserver = hass.data["loxone"][firmware.entry.entry_id].miniserver
+    miniserver = firmware.entry.runtime_data.miniserver
     miniserver.lox_config.json["softwareVersion"] = [17, 3, 11, 12]
     async_dispatcher_send(hass, connection_state_signal(firmware.entry.entry_id))
     await hass.async_block_till_done()

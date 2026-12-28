@@ -34,7 +34,7 @@ from homeassistant.util import dt as dt_util
 from pyloxone_audio import selection as audio_selection
 from pyloxone_audio.native import AudioCommandError, AudioRepeatMode, audio_mode_supported, audio_player_id
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import DEFAULT_AUDIO_ZONE_V2_PLAY_STATE, DOMAIN, SENDDOMAIN
 from ...core.helpers import get_or_create_device
 from . import announcement as audio_announcement

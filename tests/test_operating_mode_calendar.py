@@ -6,7 +6,6 @@ from unittest.mock import AsyncMock
 
 from homeassistant.util import dt as dt_util
 
-from custom_components.loxone.core.const import DOMAIN
 
 ENTRIES = [
     {"uuid": "e1", "name": "Christmas", "operatingMode": 3, "calMode": 0, "calModeAttr": "12/25"},
@@ -23,7 +22,7 @@ async def _setup(hass, monkeypatch, mock_entry, setup_loxone_entry, reply=_reply
 
     monkeypatch.setattr(LoxoneConnection, "_request_bare_reply", AsyncMock(side_effect=reply), raising=True)
     await setup_loxone_entry(mock_entry)
-    api = hass.data[DOMAIN][mock_entry.entry_id].api
+    api = mock_entry.runtime_data.api
     api.structure_file.setdefault("operatingModes", {"3": "Holiday", "11": "Vacation"})
     entity = next(iter(hass.data["entity_components"]["calendar"].entities))
     await entity.coordinator.async_refresh()

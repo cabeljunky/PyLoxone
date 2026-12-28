@@ -4,7 +4,6 @@ from __future__ import annotations
 
 from homeassistant.core import callback
 
-from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.core.router import MessageRouter, build_subscription_index
 
 
@@ -167,10 +166,10 @@ async def test_live_message_reaches_a_routed_entity_exactly_once(
     hass, mock_connection, mock_entry, setup_loxone_entry
 ):
     """The path of a live message: message_callback -> router -> handler."""
-    from custom_components.loxone import LoxoneEntity
+    from custom_components.loxone.core.entity import LoxoneEntity
 
     await setup_loxone_entry(mock_entry)
-    router = hass.data[DOMAIN][mock_entry.entry_id].router
+    router = mock_entry.runtime_data.router
     routed = [e for e in router.subscribers if hasattr(e, "uuidAction")]
     assert routed, "no routed entity in the fixture"
 
@@ -200,7 +199,7 @@ async def test_unloading_the_entry_leaves_an_empty_router(
     hass, mock_connection, mock_entry, setup_loxone_entry
 ):
     await setup_loxone_entry(mock_entry)
-    router = hass.data[DOMAIN][mock_entry.entry_id].router
+    router = mock_entry.runtime_data.router
     assert router.subscribers
 
     assert await hass.config_entries.async_unload(mock_entry.entry_id)
@@ -217,7 +216,7 @@ async def test_entity_that_cannot_be_routed_still_gets_bus_messages(
     from tests.test_handler_subscription import _bus_entities
 
     await setup_loxone_entry(mock_entry)
-    router = hass.data[DOMAIN][mock_entry.entry_id].router
+    router = mock_entry.runtime_data.router
     on_bus = [e for e in _bus_entities(hass) if e not in router.subscribers]
     assert on_bus, "the fixture has no entity that stays on the bus"
 

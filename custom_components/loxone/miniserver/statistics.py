@@ -42,6 +42,7 @@ from homeassistant.util import dt as dt_util
 
 from ..core.const import DOMAIN
 from ..core.helpers import clean_unit
+from ..core.entry import loaded_coordinators
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -197,7 +198,7 @@ def _resolve(hass: HomeAssistant, call: ServiceCall) -> tuple[Any, dict]:
         uuid = match.group(0) if match else entry.unique_id
     if not uuid:
         raise ServiceValidationError("Give entity_id or uuid")
-    for coordinator in hass.data.get(DOMAIN, {}).values():
+    for coordinator in loaded_coordinators(hass):
         if not isinstance(coordinator, LoxoneCoordinator):
             continue
         entry_id = call.data.get("config_entry_id")

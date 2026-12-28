@@ -169,7 +169,7 @@ async def test_entities_send_the_expected_commands(hass, mock_connection, mock_e
     # sends no states. Feed numeric-looking states of this test's own structure
     # copy (LightControllerV2 circuits sit in subControls). Enum, text and JSON
     # states are left out: feeding them a number breaks the entity.
-    coordinator = hass.data[DOMAIN][mock_entry.entry_id]
+    coordinator = mock_entry.runtime_data
     feed_values: dict[str, float] = {}
 
     def _collect(node) -> None:

@@ -176,7 +176,7 @@ async def test_reconnect_brings_the_new_firmware_version(
     await setup_loxone_entry(mock_entry)
     assert _miniserver_device(hass, mock_entry).sw_version == "17.3.11.10"
 
-    api = hass.data["loxone"][mock_entry.entry_id].api
+    api = mock_entry.runtime_data.api
     api.structure_file = {**api.structure_file, "softwareVersion": [17, 4, 2, 5]}
     captured["on_state"]("disconnected")
     captured["on_state"]("connected")

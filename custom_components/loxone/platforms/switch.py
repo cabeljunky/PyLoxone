@@ -15,7 +15,6 @@ from homeassistant.helpers.entity_platform import AddEntitiesCallback
 from homeassistant.helpers.typing import ConfigType, DiscoveryInfoType
 
 from homeassistant.const import Platform
-from ..core.const import DOMAIN
 from ..controls import SetupContext, build_control_entities
 from ..miniserver import get_miniserver_from_hass
 
@@ -41,7 +40,7 @@ async def async_setup_entry(
     miniserver = get_miniserver_from_hass(hass, config_entry)
     loxconfig = miniserver.lox_config.json
     entities = []
-    diagnostics = getattr(hass.data[DOMAIN][config_entry.entry_id], "audio_diagnostics", None)
+    diagnostics = getattr(config_entry.runtime_data, "audio_diagnostics", None)
     if diagnostics is not None:
         entities.append(AudioDiagnosticsSwitch(config_entry, diagnostics))
 

@@ -7,61 +7,89 @@ https://github.com/JoDehli/PyLoxone
 
 import asyncio
 import logging
-import re
-from functools import cached_property, partial
+from functools import partial
 
 import homeassistant.components.group as group
 import voluptuous as vol
 import websockets
 from homeassistant.config_entries import ConfigEntry
-from homeassistant.const import (CONF_HOST, CONF_PASSWORD, CONF_PORT,
-                                 CONF_USERNAME,
-                                 EVENT_HOMEASSISTANT_STARTED,
-                                 EVENT_HOMEASSISTANT_STOP)
+from homeassistant.const import (
+    CONF_HOST,
+    CONF_PASSWORD,
+    CONF_PORT,
+    CONF_USERNAME,
+    EVENT_HOMEASSISTANT_STARTED,
+    EVENT_HOMEASSISTANT_STOP,
+)
 from homeassistant.core import HomeAssistant, SupportsResponse
-from homeassistant.exceptions import (ConfigEntryAuthFailed, ConfigEntryError,
-                                      ConfigEntryNotReady, HomeAssistantError)
+from homeassistant.exceptions import ConfigEntryAuthFailed, ConfigEntryError, ConfigEntryNotReady, HomeAssistantError
 from homeassistant.helpers import area_registry as ar
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.device_registry import DeviceEntry
-from homeassistant.helpers.dispatcher import (async_dispatcher_connect,
-                                              async_dispatcher_send)
-from homeassistant.helpers.entity import Entity
+from homeassistant.helpers.dispatcher import async_dispatcher_send
 from homeassistant.setup import async_setup_component
+from pyloxone_api.exceptions import (
+    LoxoneAuthEscalatedError,
+    LoxoneCommandError,
+    LoxoneConnectionClosedOk,
+    LoxoneConnectionError,
+    LoxoneOutOfServiceException,
+    LoxonePublicKeyMismatchError,
+    LoxoneRemoteConnectDeniedError,
+    LoxoneServiceUnAvailableError,
+    LoxoneTimeOutError,
+    LoxoneTokenError,
+    LoxoneTwoStepError,
+    LoxoneUnauthorisedError,
+)
 
-from .core.const import (ATTR_AREA_CREATE, ATTR_CODE, ATTR_DEVICE,
-                    ATTR_UUID, ATTR_VALUE, CONF_IRC_OVERRIDE_HOURS,
-                    CONF_IRC_SETPOINT_MODE, CONF_SCHEDULE_CALENDARS,
-                    CONF_LIGHTCONTROLLER_SUBCONTROLS_GEN, CONF_SCENE_GEN,
-                    CONF_SCENE_GEN_DELAY, CONF_VERIFY_SSL, DEFAULT,
-                    DEFAULT_DELAY_SCENE, DEFAULT_IRC_OVERRIDE_HOURS,
-                    DEFAULT_IRC_SETPOINT_MODE, DEFAULT_PORT,
-                    DEFAULT_SCHEDULE_CALENDARS, DEFAULT_VERIFY_SSL,
-                    DOMAIN, EVENT, LOXONE_PLATFORMS,
-                    SECUREDSENDDOMAIN, SENDDOMAIN, SERVICE_REFRESH_TOKEN, cfmt,
-                    normalize_lox_format)
-from .core.coordinator import (LoxoneCoordinator, clear_stored_token,
-                          is_user_blocked, is_user_disabled,
-                          user_block_retry_delay)
-from .core.router import MessageRouter
-from .core.issues import (create_public_key_issue, create_remote_connect_issue,
-                     delete_all_issues, delete_public_key_issue,
-                     delete_remote_connect_issue, update_https_issues)
+from .core.const import (
+    ATTR_AREA_CREATE,
+    ATTR_CODE,
+    ATTR_DEVICE,
+    ATTR_UUID,
+    ATTR_VALUE,
+    CONF_IRC_OVERRIDE_HOURS,
+    CONF_IRC_SETPOINT_MODE,
+    CONF_LIGHTCONTROLLER_SUBCONTROLS_GEN,
+    CONF_SCENE_GEN,
+    CONF_SCENE_GEN_DELAY,
+    CONF_SCHEDULE_CALENDARS,
+    CONF_VERIFY_SSL,
+    DEFAULT,
+    DEFAULT_DELAY_SCENE,
+    DEFAULT_IRC_OVERRIDE_HOURS,
+    DEFAULT_IRC_SETPOINT_MODE,
+    DEFAULT_PORT,
+    DEFAULT_SCHEDULE_CALENDARS,
+    DEFAULT_VERIFY_SSL,
+    DOMAIN,
+    EVENT,
+    LOXONE_PLATFORMS,
+    SECUREDSENDDOMAIN,
+    SENDDOMAIN,
+    SERVICE_REFRESH_TOKEN,
+)
+from .core.coordinator import (
+    LoxoneCoordinator,
+    clear_stored_token,
+    is_user_blocked,
+    is_user_disabled,
+    user_block_retry_delay,
+)
+from .core.entity import connection_state_signal
+from .core.entry import LoxoneConfigEntry, entry_coordinator, loaded_coordinators
 from .core.helpers import is_placeholder_value_table
+from .core.issues import (
+    create_public_key_issue,
+    create_remote_connect_issue,
+    delete_all_issues,
+    delete_public_key_issue,
+    delete_remote_connect_issue,
+    update_https_issues,
+)
 from .miniserver import get_miniserver_from_hass
-from pyloxone_api.exceptions import (LoxoneAuthEscalatedError,
-                                      LoxoneCommandError,
-                                      LoxoneConnectionClosedOk,
-                                      LoxoneConnectionError,
-                                      LoxoneOutOfServiceException,
-                                      LoxonePublicKeyMismatchError,
-                                      LoxoneRemoteConnectDeniedError,
-                                      LoxoneServiceUnAvailableError,
-                                      LoxoneTimeOutError,
-                                      LoxoneTokenError,
-                                      LoxoneTwoStepError,
-                                      LoxoneUnauthorisedError)
 
 REQUIREMENTS = ["websockets", "pycryptodome", "numpy"]
 
@@ -99,7 +127,7 @@ UNEXPECTED_FAILURE_RELOAD_DELAY = 30
 async def _async_handle_refresh_token(hass: HomeAssistant, call) -> None:
     """Refresh the token for exactly the selected Loxone entry."""
     entry_id = call.data.get("config_entry_id")
-    coordinator = hass.data.get(DOMAIN, {}).get(entry_id)
+    coordinator = entry_coordinator(hass, entry_id)
     config_entry = getattr(coordinator, "config_entry", None)
     if (
         coordinator is None
@@ -132,11 +160,6 @@ def entry_platforms(structure: dict | None) -> list:
     has_camera = any(isinstance(c, dict) and c.get("type") == "Intercom" and c.get("securedDetails")
                      for c in controls.values())
     return [p for p in LOXONE_PLATFORMS if p is not Platform.CAMERA or has_camera]
-
-
-def connection_state_signal(entry_id: str) -> str:
-    """Dispatcher signal sent when the entry's connection goes up or down."""
-    return f"{DOMAIN}_connection_state_{entry_id}"
 
 
 # Consecutive 4003 blocks per entry (entry_id -> count). Kept in hass.data
@@ -180,11 +203,7 @@ def _async_listen_once_until_unload(
 
 
 def _loaded_coordinators(hass: HomeAssistant) -> list[LoxoneCoordinator]:
-    return [
-        co
-        for co in hass.data.get(DOMAIN, {}).values()
-        if isinstance(co, LoxoneCoordinator)
-    ]
+    return [co for co in loaded_coordinators(hass) if isinstance(co, LoxoneCoordinator)]
 
 
 def _coordinator_for_uuid(
@@ -214,7 +233,7 @@ def _resolve_command_target(
         entity = er.async_get(hass).async_get(entity_id)
         if entity is None:
             raise HomeAssistantError(f"Unknown entity '{entity_id}'")
-        coordinator = hass.data.get(DOMAIN, {}).get(entity.config_entry_id)
+        coordinator = entry_coordinator(hass, entity.config_entry_id)
         if not isinstance(coordinator, LoxoneCoordinator):
             raise HomeAssistantError(
                 f"The Loxone entry of '{entity_id}' is not loaded"
@@ -364,15 +383,7 @@ async def async_remove_entry(hass, config_entry) -> None:
         delete_all_issues(hass, config_entry)
     except Exception as err:  # noqa: BLE001 - cleanup must not block the removal
         _LOGGER.warning("Removing the repair issues failed: %s", err)
-    coordinator = None
-    for co in getattr(hass.data.get(DOMAIN, {}), "values", lambda: [])():
-        if (
-            hasattr(co, "config_entry")
-            and co.config_entry.entry_id == config_entry.entry_id
-        ):
-            coordinator = co
-            break
-
+    coordinator = entry_coordinator(hass, config_entry.entry_id)
     if coordinator is None or getattr(coordinator, "api", None) is None:
         return
 
@@ -390,15 +401,7 @@ async def async_remove_entry(hass, config_entry) -> None:
 
 async def async_unload_entry(hass, config_entry):
     """Completely unloads the Loxone integration and closes all connections."""
-    # Get the Miniserver instance from hass.data
-    coordinator = None
-    for co in getattr(hass.data.get(DOMAIN, {}), "values", lambda: [])():
-        if (
-            hasattr(co, "config_entry")
-            and co.config_entry.entry_id == config_entry.entry_id
-        ):
-            coordinator = co
-            break
+    coordinator = entry_coordinator(hass, config_entry.entry_id)
 
     # Connection close. Cancel the supervisor task first: it may be
     # sleeping in backoff between retries, which api.close() alone
@@ -424,8 +427,6 @@ async def async_unload_entry(hass, config_entry):
             await coordinator.async_cleanup()
         except Exception as err:  # noqa: BLE001
             _LOGGER.warning("Error closing connection: %s", err, exc_info=True)
-
-        hass.data[DOMAIN].pop(config_entry.entry_id, None)
     platforms = getattr(coordinator, "platforms", None) or LOXONE_PLATFORMS
 
     # Services are not removed here: the integration-wide ones are
@@ -440,7 +441,6 @@ async def async_unload_entry(hass, config_entry):
 
 async def async_setup(hass, config):
     """Set up integration-wide services and optional YAML import."""
-    hass.data.setdefault(DOMAIN, {})
     service_schema = vol.Schema(
         {
             vol.Required("config_entry_id"): cv.string,
@@ -620,10 +620,7 @@ async def create_group_for_loxone_entities(hass, entities, name, object_id):
         )
 
 
-async def async_setup_entry(hass, config_entry):
-    if DOMAIN not in hass.data:
-        hass.data[DOMAIN] = {}
-
+async def async_setup_entry(hass: HomeAssistant, config_entry: LoxoneConfigEntry) -> bool:
     if not config_entry.options:
         await async_set_options(hass, config_entry)
 
@@ -734,7 +731,7 @@ async def async_setup_entry(hass, config_entry):
     delete_public_key_issue(hass, config_entry)
     update_https_issues(hass, config_entry, coordinator.api)
 
-    hass.data.setdefault(DOMAIN, {})[config_entry.entry_id] = coordinator
+    config_entry.runtime_data = coordinator
 
     def _update_miniserver_device() -> None:
         """Register the Miniserver itself as a device (firmware, serial
@@ -1276,157 +1273,3 @@ ANALOG_SENSOR_DEVICE_TYPES = frozenset({"Sensor analog_sensor", "analog_sensor",
 DIGITAL_SENSOR_DEVICE_TYPES = frozenset({"digital", "presence", "smoke", "digital_sensor"})
 
 
-class LoxoneEntity(Entity):
-    """
-    @DynamicAttrs
-    """
-
-    def __init__(self, **kwargs):
-        for key in kwargs:
-            if not hasattr(self, key):
-                if key == "name":
-                    self._attr_name = kwargs[key]
-                else:
-                    setattr(self, key, kwargs[key])
-            else:
-                # A control attribute that cannot be set is skipped, never
-                # fatal: one odd control in the structure file must not
-                # take down the entity setup (this used to sys.exit the
-                # whole Home Assistant process). ``kwargs`` instead of
-                # ``self.name``: the name may not be set yet.
-                try:
-                    setattr(self, key, kwargs[key])
-                except AttributeError:
-                    _LOGGER.error(
-                        "Could not set %s for %s", key, kwargs.get("name")
-                    )
-                except Exception:
-                    _LOGGER.exception(
-                        "Could not set %s for %s", key, kwargs.get("name")
-                    )
-
-        self.listener = None
-
-        # Initialize base extra state attributes with common Loxone fields
-        self._attr_extra_state_attributes = {
-            "uuid": kwargs.get("uuidAction", ""),
-            "platform": "loxone",
-        }
-
-        # Add optional common attributes from Loxone JSON if they exist
-        if "room" in kwargs and kwargs["room"]:
-            self._attr_extra_state_attributes["room"] = kwargs["room"]
-        if "cat" in kwargs and kwargs["cat"]:
-            self._attr_extra_state_attributes["category"] = kwargs["cat"]
-
-    async def async_added_to_hass(self):
-        """Subscribe to device events."""
-        # ``async_on_remove`` unsubscribes when the entity is removed
-        # (unload / reload); otherwise every reload would leave one
-        # stale ``event_handler`` per entity on the bus.
-        router = self._message_router()
-        subscribed = (
-            router.uuids_for(getattr(self, "uuidAction", None))
-            if router is not None and self._message_routing
-            else None
-        )
-        if subscribed is not None:
-            # Routed: never also on the bus, or every message arrives twice.
-            self.async_on_remove(router.subscribe(self, subscribed))
-        else:
-            self.listener = self.hass.bus.async_listen(EVENT, self.event_handler)
-            self.async_on_remove(self.listener)
-        # Rewrite the state when the connection goes up or down, so
-        # ``available`` follows it without waiting for the next value.
-        registry_entry = getattr(self, "registry_entry", None)
-        if registry_entry is not None and registry_entry.config_entry_id:
-            self.async_on_remove(
-                async_dispatcher_connect(
-                    self.hass,
-                    connection_state_signal(registry_entry.config_entry_id),
-                    self.async_write_ha_state,
-                )
-            )
-
-    async def async_will_remove_from_hass(self):
-        """Disconnect callbacks."""
-        self.listener = None
-
-    async def event_handler(self, e):
-        pass
-
-    # False: the entity listens to ``loxone_event`` itself, because its handler
-    # reads keys the structure file does not list for its control.
-    _message_routing = True
-
-    def _message_router(self) -> MessageRouter | None:
-        """Return the router of this entity's config entry, or ``None``.
-
-        ``None`` when the entity has no registry entry yet or the entry has
-        no coordinator (tests); the entity then stays on the bus.
-        """
-        try:
-            coordinator = self.hass.data.get(DOMAIN, {}).get(
-                self.registry_entry.config_entry_id
-            )
-        except AttributeError:
-            return None
-        return getattr(coordinator, "router", None)
-
-    def _connection_available(self) -> bool:
-        """Return False while the Loxone connection is down.
-
-        Reads the flag the ``run()`` supervisor maintains on the
-        coordinator (see ``_on_connection_state`` in ``__init__.py``).
-        Returns True when the coordinator cannot be determined (entity
-        not yet added, no registry entry) so availability is never
-        blocked by a lookup failure.
-        """
-        try:
-            coordinator = self.hass.data.get(DOMAIN, {}).get(
-                self.registry_entry.config_entry_id
-            )
-        except AttributeError:
-            # Not added to hass yet (or no registry entry available).
-            return True
-        if coordinator is None:
-            return True
-        return coordinator.connection_available
-
-    @property
-    def available(self) -> bool:
-        """Return True if the entity is available and the connection is up."""
-        return self._attr_available and self._connection_available()
-
-    @cached_property
-    def name(self):
-        return self._attr_name
-
-    # @name.setter
-    # def name(self, n):
-    #     self._attr_name = n
-
-    @staticmethod
-    def _clean_unit(lox_format):
-        lox_format = normalize_lox_format(lox_format)
-        search = re.search(cfmt, lox_format, flags=re.X)
-        if search:
-            unit = lox_format.replace(search.group(0).strip(), "").strip()
-            if unit == "%%":
-                unit = unit.replace("%%", "%")
-            return unit
-        else:
-            return lox_format
-
-    @staticmethod
-    def _get_format(lox_format):
-        lox_format = normalize_lox_format(lox_format)
-        search = re.search(cfmt, lox_format, flags=re.X)
-        if search:
-            return search.group(0).strip()
-        return None
-
-    @cached_property
-    def unique_id(self) -> str:
-        """Return a unique ID."""
-        return self.uuidAction

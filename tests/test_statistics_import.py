@@ -79,7 +79,7 @@ async def test_import_action(hass, mock_connection, mock_entry, setup_loxone_ent
             return _binary((since, 1.0), (since + 3600, 2.0))
         return _binary((since, 0.5))
 
-    mock_connection_api = hass.data["loxone"][mock_entry.entry_id].api
+    mock_connection_api = mock_entry.runtime_data.api
     mock_connection_api.scheme = "https"
     with patch.object(si.StatisticsClient, "get", get), \
             patch("homeassistant.components.recorder.statistics.async_add_external_statistics") as add:
@@ -98,7 +98,7 @@ async def test_import_action(hass, mock_connection, mock_entry, setup_loxone_ent
 async def test_unencrypted_is_refused(hass, mock_connection, mock_entry, setup_loxone_entry):
     await setup_loxone_entry(mock_entry)
     hass.config.components.add("recorder")
-    hass.data["loxone"][mock_entry.entry_id].api.scheme = "http"
+    mock_entry.runtime_data.api.scheme = "http"
     with pytest.raises(ServiceValidationError, match="allow_unencrypted"):
         await hass.services.async_call("loxone", "import_statistics", {"uuid": UUID}, blocking=True,
                                        return_response=True)
@@ -107,7 +107,7 @@ async def test_unencrypted_is_refused(hass, mock_connection, mock_entry, setup_l
 async def test_control_without_statistics(hass, mock_connection, mock_entry, setup_loxone_entry):
     await setup_loxone_entry(mock_entry)
     hass.config.components.add("recorder")
-    other = next(uuid for uuid in hass.data["loxone"][mock_entry.entry_id].api.structure_file["controls"]
+    other = next(uuid for uuid in mock_entry.runtime_data.api.structure_file["controls"]
                  if uuid != UUID)
     with pytest.raises(ServiceValidationError, match="no accumulated statistics"):
         await hass.services.async_call("loxone", "import_statistics", {"uuid": other}, blocking=True,

@@ -14,12 +14,11 @@ from unittest.mock import AsyncMock
 import pytest
 from homeassistant.exceptions import HomeAssistantError
 
-from custom_components.loxone import (LoxoneEntity, _coordinator_for_uuid,
-                                      _resolve_command_target,
-                                      async_unload_entry)
-from custom_components.loxone.core.const import DOMAIN
+from custom_components.loxone import _coordinator_for_uuid, _resolve_command_target, async_unload_entry
+from custom_components.loxone.core.entity import LoxoneEntity
 from custom_components.loxone.core.coordinator import (LoxoneCoordinator,
                                                   _collect_control_uuids)
+from tests.fake_entries import fake_hass
 
 
 def _coordinator(entry_id: str, controls: dict) -> LoxoneCoordinator:
@@ -31,9 +30,7 @@ def _coordinator(entry_id: str, controls: dict) -> LoxoneCoordinator:
 
 
 def _hass(*coordinators):
-    return SimpleNamespace(
-        data={DOMAIN: {co.config_entry.entry_id: co for co in coordinators}}
-    )
+    return fake_hass({co.config_entry.entry_id: co for co in coordinators})
 
 
 def test_collect_control_uuids_includes_subcontrols():
@@ -96,12 +93,12 @@ def test_unload_keeps_shared_services():
             async def async_unload_platforms(self, entry, platforms):
                 return True
 
-        hass = SimpleNamespace(
-            data={DOMAIN: {"a": co}},
+        hass = fake_hass(
+            {"a": co},
+            base_entries=_ConfigEntries(),
             services=SimpleNamespace(
                 async_remove=lambda domain, service: removed.append(service)
             ),
-            config_entries=_ConfigEntries(),
         )
         assert await async_unload_entry(hass, co.config_entry) is True
 
@@ -133,7 +130,7 @@ def test_entity_listener_is_removed_with_the_entity():
 def test_entity_follows_the_connection_state_signal(monkeypatch):
     """Connection changes reach loaded entities through a dispatcher
     signal of their entry instead of one task per registry entry."""
-    import custom_components.loxone as loxone
+    import custom_components.loxone.core.entity as loxone
 
     connected = []
 
@@ -148,8 +145,9 @@ def test_entity_follows_the_connection_state_signal(monkeypatch):
     entity.async_on_remove = on_remove.append
     entity.registry_entry = SimpleNamespace(config_entry_id="entry-a")
     entity.async_write_ha_state = lambda: None
-    entity.hass = SimpleNamespace(
-        bus=SimpleNamespace(async_listen=lambda event, handler: "unsub-bus")
+    entity.hass = fake_hass(
+        {},
+        bus=SimpleNamespace(async_listen=lambda event, handler: "unsub-bus"),
     )
 
     asyncio.run(entity.async_added_to_hass())
@@ -271,7 +269,7 @@ def test_diagnostics_returns_the_requested_entry():
 
     co_a = _loaded_coordinator("a", "A", "House A")
     co_b = _loaded_coordinator("b", "B", "House B")
-    hass = SimpleNamespace(data={DOMAIN: {"a": co_a, "b": co_b}})
+    hass = fake_hass({"a": co_a, "b": co_b})
 
     result = asyncio.run(
         async_get_config_entry_diagnostics(hass, SimpleNamespace(entry_id="b"))
@@ -287,22 +285,20 @@ def test_diagnostics_returns_the_requested_entry():
 def test_system_health_lists_every_miniserver():
     from custom_components.loxone.platforms.system_health import system_health_info
 
-    one = SimpleNamespace(data={DOMAIN: {"a": _loaded_coordinator("a", "A", "House A")}})
+    one = fake_hass({"a": _loaded_coordinator("a", "A", "House A")})
     assert asyncio.run(system_health_info(one))["Project Name"] == "House A"
 
-    two = SimpleNamespace(
-        data={
-            DOMAIN: {
-                "a": _loaded_coordinator("a", "A", "House A"),
-                "b": _loaded_coordinator("b", "B", "House B"),
-            }
+    two = fake_hass(
+        {
+            "a": _loaded_coordinator("a", "A", "House A"),
+            "b": _loaded_coordinator("b", "B", "House B"),
         }
     )
     info = asyncio.run(system_health_info(two))
     assert info["Project Name (A)"] == "House A"
     assert info["Project Name (B)"] == "House B"
 
-    none_loaded = SimpleNamespace(data={DOMAIN: {}})
+    none_loaded = fake_hass({})
     assert asyncio.run(system_health_info(none_loaded))["Project Name"] == "Unavailable"
 
 

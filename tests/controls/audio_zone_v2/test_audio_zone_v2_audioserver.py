@@ -20,6 +20,8 @@ from custom_components.loxone.controls.audio_zone_v2.audioserver import (
 from custom_components.loxone.platforms.config_flow import validate_loxone_setup
 from custom_components.loxone.core.const import CONF_AUDIOSERVER, CONF_AUDIOSERVER_HOST, CONF_AUDIOSERVER_PLAYBACK, DOMAIN
 from custom_components.loxone.controls.audio_zone_v2.media_player import LoxoneAudioZoneV2, audio_zone_entity
+from tests.fake_entries import fake_hass
+from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 ENTRY_ID = "entry-1"
 CONTROL = {
@@ -61,8 +63,8 @@ def _entry(**options):
 
 def _hass(coordinator):
     sent = []
-    hass = SimpleNamespace(
-        data={DOMAIN: {ENTRY_ID: coordinator}},
+    hass = fake_hass(
+        {ENTRY_ID: coordinator},
         bus=SimpleNamespace(async_fire=lambda domain, data: sent.append(data["value"])),
     )
     return hass, sent
@@ -181,6 +183,8 @@ async def test_diagnostics_keep_the_structure_file(hass):
     structure = {"controls": {}}
     coordinator = SimpleNamespace(miniserver=SimpleNamespace(lox_config=SimpleNamespace(json=structure)),
                                   audio_diagnostics=None)
-    hass.data[DOMAIN] = {ENTRY_ID: coordinator}
+    entry = MockConfigEntry(domain=DOMAIN, entry_id=ENTRY_ID)
+    entry.add_to_hass(hass)
+    entry.runtime_data = coordinator
     result = await async_get_config_entry_diagnostics(hass, _entry())
     assert result == {"LoxAPP3.json": structure}

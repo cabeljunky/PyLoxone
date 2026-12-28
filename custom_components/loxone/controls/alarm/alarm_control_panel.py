@@ -5,7 +5,7 @@ from __future__ import annotations
 from homeassistant.components.alarm_control_panel import AlarmControlPanelEntity, AlarmControlPanelState
 from homeassistant.components.alarm_control_panel.const import AlarmControlPanelEntityFeature, CodeFormat
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import SECUREDSENDDOMAIN, SENDDOMAIN
 from ...core.helpers import get_or_create_device
 

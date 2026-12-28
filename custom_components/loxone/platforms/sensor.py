@@ -43,7 +43,7 @@ from ..core.helpers import (clean_unit, get_datetime_from_loxone, get_device,
                       get_or_create_device, parse_sensor_keyword_rules,
                       temperature_unit_from_format)
 from ..miniserver import get_miniserver_from_hass
-from custom_components.loxone import LoxoneEntity
+from custom_components.loxone.core.entity import LoxoneEntity
 from custom_components.loxone import miniserver
 
 NEW_SENSOR = "sensors"

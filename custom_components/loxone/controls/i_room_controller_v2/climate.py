@@ -13,7 +13,7 @@ from homeassistant.components.climate.const import ClimateEntityFeature, HVACAct
 from homeassistant.exceptions import ServiceValidationError
 from homeassistant.util import dt as dt_util
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import (
     CLIMATE_DEMAND_KEY,
     CLIMATE_EVENT,

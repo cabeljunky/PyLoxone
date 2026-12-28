@@ -79,7 +79,7 @@ async def test_camera(hass, monkeypatch, mock_connection, mock_entry, setup_loxo
     monkeypatch.setattr(LoxoneConnection, "is_connected", property(lambda self: True), raising=False)
     await setup_loxone_entry(mock_entry)
     await hass.async_block_till_done()
-    api = hass.data["loxone"][mock_entry.entry_id].api
+    api = mock_entry.runtime_data.api
     host = api.url.split(":")[0]
     aioclient_mock.get(f"http://{host}/jpg/image.jpg", content=JPEG, headers={"Content-Type": "image/jpeg"})
     camera = er.async_get(hass).async_get_entity_id("camera", "loxone", f"{UUID}-camera")

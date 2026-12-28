@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import logging
 
-from custom_components.loxone import LoxoneEntity
+from custom_components.loxone.core.entity import LoxoneEntity
 
 
 class _Entity(LoxoneEntity):

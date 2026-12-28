@@ -11,8 +11,8 @@ from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
                                      LoxoneTimeOutError)
 
 from custom_components.loxone import _async_handle_get_control_notes
-from custom_components.loxone.core.const import DOMAIN
 from custom_components.loxone.core.coordinator import LoxoneCoordinator
+from tests.fake_entries import fake_hass
 
 STRUCTURE = {
     "controls": {
@@ -29,7 +29,7 @@ def _setup(notes: AsyncMock):
     coordinator = LoxoneCoordinator.__new__(LoxoneCoordinator)
     coordinator.api = SimpleNamespace(get_control_notes=notes, structure_file=STRUCTURE)
     coordinator._control_uuids = frozenset({"ctrl-a", "ctrl-a/AI1", "ctrl-b"})
-    return SimpleNamespace(data={DOMAIN: {"a": coordinator}})
+    return fake_hass({"a": coordinator})
 
 
 def _call(**data):

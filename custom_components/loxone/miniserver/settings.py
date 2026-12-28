@@ -22,9 +22,8 @@ from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.helpers.update_coordinator import CoordinatorEntity, DataUpdateCoordinator, UpdateFailed
 from pyloxone_api.exceptions import LoxoneCommandError, LoxoneConnectionError, LoxoneTimeOutError
 
-from .. import connection_state_signal
+from ..core.entity import connection_state_signal
 from . import operating_modes as oms
-from ..core.const import DOMAIN
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
@@ -70,7 +69,7 @@ class MiniserverConfigCoordinator(DataUpdateCoordinator[dict[str, str | None]]):
 
     @property
     def api(self):
-        loxone = self.hass.data.get(DOMAIN, {}).get(self.config_entry.entry_id)
+        loxone = getattr(self.config_entry, "runtime_data", None)
         return getattr(loxone, "api", None)
 
     async def _async_update_data(self) -> dict[str, str | None]:

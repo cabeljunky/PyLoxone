@@ -8,7 +8,7 @@ from abc import ABC
 from homeassistant.components.climate import ClimateEntity
 from homeassistant.components.climate.const import ClimateEntityFeature, HVACAction, HVACMode
 
-from ... import LoxoneEntity
+from ...core.entity import LoxoneEntity
 from ...core.const import CONF_HVAC_AUTO_MODE, SENDDOMAIN
 from ...core.helpers import _celsius_to, get_or_create_device, temperature_unit_from_format
 

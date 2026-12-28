@@ -17,6 +17,7 @@ from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
 
 from . import operating_modes as oms
 from ..core.const import DOMAIN
+from ..core.entry import loaded_coordinators
 
 ATTR_CONFIG_ENTRY_ID = "config_entry_id"
 ATTR_ENTRY_UUID = "entry_uuid"
@@ -34,7 +35,7 @@ def _coordinator(hass: HomeAssistant, call):
 
     loaded = {
         entry_id: co
-        for entry_id, co in hass.data.get(DOMAIN, {}).items()
+        for entry_id, co in ((co.config_entry.entry_id, co) for co in loaded_coordinators(hass))
         if isinstance(co, LoxoneCoordinator)
     }
     entry_id = call.data.get(ATTR_CONFIG_ENTRY_ID)

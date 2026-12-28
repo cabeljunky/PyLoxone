@@ -29,9 +29,9 @@ from homeassistant.util import dt as dt_util
 from pyloxone_api.exceptions import (LoxoneCommandError, LoxoneConnectionError,
                                      LoxoneTimeOutError)
 
-from .. import connection_state_signal
+from ..core.entity import connection_state_signal
 from ..miniserver import operating_modes as oms
-from ..core.const import CONF_SCHEDULE_CALENDARS, DEFAULT_SCHEDULE_CALENDARS, DOMAIN
+from ..core.const import CONF_SCHEDULE_CALENDARS, DEFAULT_SCHEDULE_CALENDARS
 from ..controls import SetupContext, build_control_entities
 from ..controls.daytimer import OPERATING_MODE_SCHEDULE
 from ..miniserver import get_miniserver_from_hass
@@ -101,7 +101,7 @@ class OperatingModeScheduleCoordinator(DataUpdateCoordinator[list[dict]]):
 
     @property
     def api(self):
-        loxone = self.hass.data.get(DOMAIN, {}).get(self.config_entry.entry_id)
+        loxone = getattr(self.config_entry, "runtime_data", None)
         return getattr(loxone, "api", None)
 
     @property

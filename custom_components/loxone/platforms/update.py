@@ -31,7 +31,7 @@ from homeassistant.helpers.update_coordinator import (
     DataUpdateCoordinator,
 )
 
-from .. import connection_state_signal
+from ..core.entity import connection_state_signal
 from ..miniserver import get_miniserver_from_hass
 
 if TYPE_CHECKING:

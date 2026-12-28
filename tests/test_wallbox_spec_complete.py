@@ -14,6 +14,7 @@ from custom_components.loxone.controls import wallbox_manager
 from custom_components.loxone.controls.wallbox2 import update_mode_command
 from custom_components.loxone.controls.wallbox_manager import node_value_command, parse_node_values
 from tests.spec_helpers import build, make_control, push
+from pytest_homeassistant_custom_component.common import MockConfigEntry
 
 BOX = "wb000000-0000-0000-ffff000000000010"
 MANAGER = "wb000000-0000-0000-ffff000000000011"
@@ -112,7 +113,9 @@ async def test_node_entities_are_polled(hass):
                                          "w-1": {"assigned": 3, "used": 2.5, "limitedBy": 3, "demand": 1,
                                                  "priority": 0}}}})
     api = Mock(is_connected=True, _request_bare_reply=AsyncMock(return_value=reply))
-    hass.data[DOMAIN] = {"entry": Mock(api=api)}
+    entry = MockConfigEntry(domain=DOMAIN, entry_id="entry")
+    entry.add_to_hass(hass)
+    entry.runtime_data = Mock(api=api)
     entities = [used, sensors["node-w-1-limitedby"], sensors["node-g-1-fuse"], flags["node-w-1-demand"],
                 flags["node-w-1-priority"]]
     for entity in entities:

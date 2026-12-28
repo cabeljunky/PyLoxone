@@ -26,7 +26,8 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers.dispatcher import async_dispatcher_connect
 from homeassistant.helpers.entity import Entity, EntityCategory
 
-from ... import connection_state_signal, intercom_state_signal
+from ... import intercom_state_signal
+from ...core.entity import connection_state_signal
 from ...core.const import DOMAIN
 from ...core.helpers import parse_control_lock
 from .device import intercom_devices
@@ -564,7 +565,7 @@ def device_numbers(device):
 
 
 def _devices(hass, entry):
-    return list(intercom_devices(hass.data[DOMAIN][entry.entry_id], entry))
+    return list(intercom_devices(entry.runtime_data, entry))
 
 
 def devices_by_action(hass, entry):

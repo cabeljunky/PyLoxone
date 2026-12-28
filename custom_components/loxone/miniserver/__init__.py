@@ -22,7 +22,7 @@ NEW_COVERS = "covers"
 @callback
 def get_miniserver_from_hass(hass, config_entry) -> MiniServer:
     """Return the Miniserver for this specific config entry."""
-    return hass.data[DOMAIN][config_entry.entry_id].miniserver
+    return config_entry.runtime_data.miniserver
 
 
 @dataclass
